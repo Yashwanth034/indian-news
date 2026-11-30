@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T06:12:26.924630+00:00",
-  "count": 14,
+  "generated_at": "2026-11-30T06:22:34.934613+00:00",
+  "count": 17,
   "stories": [
     {
       "event_id": "2e5e66df611a73a5ecfa16ec",
@@ -55,7 +55,7 @@
         "corroboration: 2 independent source groups -> high confidence",
         "event term: 'earthquake' in title weight 82",
         "scale: state scope (ladakh)",
-        "recency: breaking (1.3h ago) +8",
+        "recency: breaking (1.5h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 82, stack 30, score 82 -> IMMEDIATE"
@@ -122,6 +122,90 @@
       "enrichment": "article"
     },
     {
+      "event_id": "8fa7380d443ecab19c33aafc",
+      "story_id": "8fa7380d443ecab19c33aafc",
+      "headline": "No tsunami threat to India after magnitude 7.1 earthquake strikes Alaska’s Rat Islands",
+      "title": "No tsunami threat to India after magnitude 7.1 earthquake strikes Alaska’s Rat Islands",
+      "summary": "A magnitude 7.1 earthquake struck Alaska's Rat Islands on Monday, prompting a local tsunami warning for parts of the Aleutian Islands. Hyderabad-based INCOIS confirmed that the tremor posed no tsunami threat to India or the Indian Ocean region.",
+      "url": "https://telanganatoday.com/no-tsunami-threat-to-india-incois",
+      "source": "Telangana Today",
+      "primary_source": false,
+      "tier": 2,
+      "category": "weather-disasters",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 99.2,
+      "priority_score": 82.0,
+      "priority_level": "IMMEDIATE",
+      "max_delay_minutes": null,
+      "event_time": "2026-11-30T06:18:50+00:00",
+      "published_at": "2026-11-30T06:18:50+00:00",
+      "effective_at": "2026-11-30T06:18:50+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "telangana-today": {
+          "kind": "independent",
+          "source_ids": [
+            "telangana-today"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'earthquake'",
+        "major: significance event 'earthquake'",
+        "major: marker 'confirmed'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (telangana-today) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'earthquake' in title weight 82",
+        "event term: 'earthquake' in summary weight 49.2",
+        "scale: state scope (telangana)",
+        "recency: breaking (0.1h ago) +8",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national significance (local/state event)",
+        "dominant event 82, stack 45, score 82 -> IMMEDIATE"
+      ],
+      "geo_scope": "local",
+      "state": "telangana",
+      "national_significance": true,
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "A magnitude 7.1 earthquake struck Alaska's Rat Islands on Monday, prompting a local tsunami warning for parts of the Aleutian Islands.",
+          "Hyderabad-based INCOIS confirmed that the tremor posed no tsunami threat to India or the Indian Ocean region."
+        ],
+        "body": [],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "A magnitude 7.1 earthquake struck Alaska's Rat Islands on Monday, prompting a local tsunami warning for parts of the Aleutian Islands.",
+            "source": "Telangana Today",
+            "item_id": "8fa7380d443ecab19c33aafc",
+            "composed": false
+          },
+          {
+            "text": "Hyderabad-based INCOIS confirmed that the tremor posed no tsunami threat to India or the Indian Ocean region.",
+            "source": "Telangana Today",
+            "item_id": "8fa7380d443ecab19c33aafc",
+            "composed": false
+          }
+        ],
+        "source": "Telangana Today",
+        "corroborating": [],
+        "url": "https://telanganatoday.com/no-tsunami-threat-to-india-incois"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
+      "enrichment": "rss"
+    },
+    {
       "event_id": "cc360ed3934ef41fb873204d",
       "story_id": "cc360ed3934ef41fb873204d",
       "headline": "Earthquake of magnitude 5.5 strikes Leh",
@@ -175,7 +259,7 @@
         "event term: 'earthquake' in summary weight 49.2",
         "scale: national scope",
         "scale: multi-state (3 states)",
-        "recency: breaking (0.7h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -297,7 +381,7 @@
         "event term: 'national security' in title weight 70",
         "event term: 'national security' in summary weight 42",
         "scale: national scope",
-        "recency: breaking (0.4h ago) +8",
+        "recency: breaking (0.6h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 70, stack 45, score 70 -> URGENT"
@@ -382,7 +466,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'national security' in title weight 70",
         "scale: national scope",
-        "recency: breaking (2.1h ago) +8",
+        "recency: breaking (2.3h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 70, stack 28.8, score 70 -> URGENT"
@@ -500,7 +584,7 @@
         "event term: 'loc' in title weight 62",
         "event term: 'loc' in summary weight 37.2",
         "scale: national scope",
-        "recency: fresh (3.8h ago) +4",
+        "recency: fresh (4.0h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 62, stack 45, score 62 -> URGENT"
@@ -615,7 +699,7 @@
         "corroboration: 2 independent source groups -> high confidence",
         "event term: 'election' in title weight 58",
         "scale: national scope",
-        "recency: fresh (4.1h ago) +4",
+        "recency: fresh (4.3h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 58, stack 28.4, score 58 -> HIGH"
@@ -695,6 +779,234 @@
       "enrichment": "article"
     },
     {
+      "event_id": "6e23f7b15db428ed8dd4f2ea",
+      "story_id": "6e23f7b15db428ed8dd4f2ea",
+      "headline": "Kolkata Corporation : Supreme Court Asks HC To Decide Delimitation Challenge Within 6 Weeks; Stays Election Notification Till Then",
+      "title": "Kolkata Corporation : Supreme Court Asks HC To Decide Delimitation Challenge Within 6 Weeks; Stays Election Notification Till Then",
+      "summary": "",
+      "url": "https://www.livelaw.in/top-stories/kolkata-corporation-supreme-court-asks-hc-to-decide-delimitation-challenge-within-6-weeks-stays-election-notification-till-then-560541",
+      "source": "LiveLaw",
+      "primary_source": false,
+      "tier": 3,
+      "category": "courts-law",
+      "secondary_categories": [
+        "national-politics"
+      ],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 58.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-11-30T06:21:54+00:00",
+      "published_at": "2026-11-30T06:21:54+00:00",
+      "effective_at": "2026-11-30T06:21:54+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "live-law": {
+          "kind": "independent",
+          "source_ids": [
+            "live-law"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.1 >= 1.1",
+        "major: significance event 'Election'",
+        "category: courts-law (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (live-law) +1",
+        "source: specialist (live-law) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'election' in title weight 58",
+        "event term: 'supreme court' in title weight 44",
+        "scale: state scope (west bengal)",
+        "recency: breaking (0.0h ago) +8",
+        "category: courts-law (importance 1.1) +2.4",
+        "geo: national significance (local/state event)",
+        "dominant event 58, stack 45, score 58 -> HIGH"
+      ],
+      "geo_scope": "local",
+      "state": "west bengal",
+      "national_significance": true,
+      "article_sentences": [
+        "To ensure a faster decision on the challenge to the delimitation of the Kolkata Municipal Corporation, the Supreme Court on Monday ordered the shifting of the matter from the Single Bench of the High Court to the Division Bench of the Calcutta High Court.",
+        "The Court also set a timelimit of six weeks for the Division Bench to dispose of the matter.",
+        "The West Bengal State Election Commission has been restrained from notifying the Municipal Elections till the decision.",
+        "A bench of Justice Joymalya Bagchi and Justice V Mohana passed the order disposing of the petition filed by the State of West Bengal challenging the High Court Division Bench's interim order deferring the elections till the matter is decided by the Single Bench.",
+        "The bench requested the Chief Justice of the Calcutta High Court to transfer the proceedings to a Division Bench as may be considered fit and proper.",
+        "\"Proceedings be disposed of preferably within six weeks from the date of constitution of the Division Bench,\" the Supreme Court said.",
+        "The Court considered it necessary to expedite the adjudication, bearing in mind the constitutional imperative to hold local body elections within the prescribed time or as soon as possible, as well as the need to examine the validity of the delimitation exercise initiated after the dissolution of the Corporation.",
+        "The bench clarified that it had not expressed any opinion on the rival submissions and that all issues were left open for the High Court to decide in accordance with law.",
+        "It also clarified that the observations and findings in the impugned order would not be treated as final or binding on the parties.",
+        "Modifying the interim directions contained in paragraph 71 of the impugned order, the Supreme Court directed that the State Election Commission shall not issue an election notification for the Kolkata Municipal Corporation until the disposal of the writ petition challenging the delimitation exercise.",
+        "Solicitor General of India Tushar Mehta appeared for the State.",
+        "Senior Advocates Dr AM Singhvi and Bikash Ranjan Bhattacharya represented the respondents."
+      ],
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "To ensure a faster decision on the challenge to the delimitation of the Kolkata Municipal Corporation, the Supreme Court on Monday ordered the shifting of the matter from the Single Bench of the High Court to the Division Bench of the Calcutta High Court.",
+          "The Court also set a timelimit of six weeks for the Division Bench to dispose of the matter."
+        ],
+        "body": [
+          "The West Bengal State Election Commission has been restrained from notifying the Municipal Elections till the decision.",
+          "A bench of Justice Joymalya Bagchi and Justice V Mohana passed the order disposing of the petition filed by the State of West Bengal challenging the High Court Division Bench's interim order deferring the elections till the matter is decided by the Single Bench.",
+          "The bench requested the Chief Justice of the Calcutta High Court to transfer the proceedings to a Division Bench as may be considered fit and proper.",
+          "\"Proceedings be disposed of preferably within six weeks from the date of constitution of the Division Bench,\" the Supreme Court said.",
+          "The Court considered it necessary to expedite the adjudication, bearing in mind the constitutional imperative to hold local body elections within the prescribed time or as soon as possible, as well as the need to examine the validity of the delimitation exercise initiated after the dissolution of the Corporation.",
+          "The bench clarified that it had not expressed any opinion on the rival submissions and that all issues were left open for the High Court to decide in accordance with law.",
+          "It also clarified that the observations and findings in the impugned order would not be treated as final or binding on the parties.",
+          "Modifying the interim directions contained in paragraph 71 of the impugned order, the Supreme Court directed that the State Election Commission shall not issue an election notification for the Kolkata Municipal Corporation until the disposal of the writ petition challenging the delimitation exercise."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "To ensure a faster decision on the challenge to the delimitation of the Kolkata Municipal Corporation, the Supreme Court on Monday ordered the shifting of the matter from the Single Bench of the High Court to the Division Bench of the Calcutta High Court.",
+            "source": "LiveLaw",
+            "item_id": "6e23f7b15db428ed8dd4f2ea:article",
+            "composed": false
+          },
+          {
+            "text": "The bench requested the Chief Justice of the Calcutta High Court to transfer the proceedings to a Division Bench as may be considered fit and proper.",
+            "source": "LiveLaw",
+            "item_id": "6e23f7b15db428ed8dd4f2ea:article",
+            "composed": false
+          },
+          {
+            "text": "Modifying the interim directions contained in paragraph 71 of the impugned order, the Supreme Court directed that the State Election Commission shall not issue an election notification for the Kolkata Municipal Corporation until the disposal of the writ petition challenging the delimitation exercise.",
+            "source": "LiveLaw",
+            "item_id": "6e23f7b15db428ed8dd4f2ea:article",
+            "composed": false
+          }
+        ],
+        "source": "LiveLaw",
+        "corroborating": [],
+        "url": "https://www.livelaw.in/top-stories/kolkata-corporation-supreme-court-asks-hc-to-decide-delimitation-challenge-within-6-weeks-stays-election-notification-till-then-560541"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
+      "enrichment": "article"
+    },
+    {
+      "event_id": "50fd5c86ed2cbffa18c89ac2",
+      "story_id": "50fd5c86ed2cbffa18c89ac2",
+      "headline": "Assam MAC SKAC Election 2026: Polling Begins Across 11 Districts, 7.46 Lakh Voters to Decide 291 Candidates",
+      "title": "Assam MAC SKAC Election 2026: Polling Begins Across 11 Districts, 7.46 Lakh Voters to Decide 291 Candidates",
+      "summary": "",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-mac-skac-election-2026-polling-begins-across-11-districts-746-lakh-voters-to-decide-291-candidates",
+      "source": "The Sentinel (Assam)",
+      "primary_source": false,
+      "tier": 3,
+      "category": "national-politics",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 92.0,
+      "priority_score": 58.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-11-30T06:11:09+00:00",
+      "published_at": "2026-11-30T06:11:09+00:00",
+      "effective_at": "2026-11-30T06:11:09.998000+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "sentinel-assam": {
+          "kind": "independent",
+          "source_ids": [
+            "sentinel-assam"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.1 >= 1.1",
+        "major: significance event 'Election'",
+        "category: national-politics (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (sentinel-assam) +1",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'election' in title weight 58",
+        "scale: state scope (assam)",
+        "recency: breaking (0.2h ago) +8",
+        "category: national-politics (importance 1.1) +2.4",
+        "geo: national significance (local/state event)",
+        "dominant event 58, stack 19.4, score 58 -> HIGH"
+      ],
+      "geo_scope": "state",
+      "state": "assam",
+      "national_significance": true,
+      "article_sentences": [
+        "Guwahati: Polling for the Assam MAC SKAC Election 2026 began at 7:30 AM on Monday, November 30, across parts of 11 Upper Assam districts, with 7,46,302 eligible voters set to decide the fate of 291 candidates contesting 72 constituencies in the Mising Autonomous Council (MAC) and Sonowal Kachari Autonomous Council (SKAC) elections.",
+        "According to the election figures provided, voting is scheduled to continue until 3:00 PM, with polling extended until 4:00 PM in select districts.",
+        "The elections cover parts of Biswanath, Charaideo, Dhemaji, Dibrugarh, Golaghat, Jorhat, Lakhimpur, Majuli, Sivasagar, Sonitpur and Tinsukia districts.",
+        "The Assam State Election Commission (SEC) is conducting the elections.",
+        "A total of 7,46,302 eligible voters are registered to participate in the two council elections.",
+        "Of these, 5,94,052 voters belong to the MAC electorate, while 1,52,250 are registered for the SKAC election.",
+        "The two councils together have 72 constituencies.",
+        "The MAC accounts for 40 constituencies across 11 districts, while the SKAC covers 32 constituencies across seven districts.",
+        "172 candidates are contesting MAC seats and 119 are contesting SKAC seats.",
+        "The combined figure excludes several candidates who have already been elected unopposed.",
+        "Election authorities have established 1,299 polling stations, including 989 for the MAC elections and 310 for the SKAC polls.",
+        "A total of 5,196 presiding and polling officers have been deployed to manage the voting process."
+      ],
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "Guwahati: Polling for the Assam MAC SKAC Election 2026 began at 7:30 AM on Monday, November 30, across parts of 11 Upper Assam districts, with 7,46,302 eligible voters set to decide the fate of 291 candidates contesting 72 constituencies in the Mising Autonomous Council (MAC) and Sonowal Kachari Autonomous Council (SKAC) elections.",
+          "According to the election figures provided, voting is scheduled to continue until 3:00 PM, with polling extended until 4:00 PM in select districts."
+        ],
+        "body": [
+          "The elections cover parts of Biswanath, Charaideo, Dhemaji, Dibrugarh, Golaghat, Jorhat, Lakhimpur, Majuli, Sivasagar, Sonitpur and Tinsukia districts.",
+          "The Assam State Election Commission (SEC) is conducting the elections.",
+          "A total of 7,46,302 eligible voters are registered to participate in the two council elections.",
+          "Of these, 5,94,052 voters belong to the MAC electorate, while 1,52,250 are registered for the SKAC election.",
+          "The two councils together have 72 constituencies.",
+          "The MAC accounts for 40 constituencies across 11 districts, while the SKAC covers 32 constituencies across seven districts.",
+          "172 candidates are contesting MAC seats and 119 are contesting SKAC seats.",
+          "The combined figure excludes several candidates who have already been elected unopposed."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "Guwahati: Polling for the Assam MAC SKAC Election 2026 began at 7:30 AM on Monday, November 30, across parts of 11 Upper Assam districts, with 7,46,302 eligible voters set to decide the fate of 291 candidates contesting 72 constituencies in the Mising Autonomous Council (MAC) and Sonowal Kachari Autonomous Council (SKAC) elections.",
+            "source": "The Sentinel (Assam)",
+            "item_id": "50fd5c86ed2cbffa18c89ac2:article",
+            "composed": false
+          },
+          {
+            "text": "According to the election figures provided, voting is scheduled to continue until 3:00 PM, with polling extended until 4:00 PM in select districts.",
+            "source": "The Sentinel (Assam)",
+            "item_id": "50fd5c86ed2cbffa18c89ac2:article",
+            "composed": false
+          },
+          {
+            "text": "Of these, 5,94,052 voters belong to the MAC electorate, while 1,52,250 are registered for the SKAC election.",
+            "source": "The Sentinel (Assam)",
+            "item_id": "50fd5c86ed2cbffa18c89ac2:article",
+            "composed": false
+          },
+          {
+            "text": "The MAC accounts for 40 constituencies across 11 districts, while the SKAC covers 32 constituencies across seven districts.",
+            "source": "The Sentinel (Assam)",
+            "item_id": "50fd5c86ed2cbffa18c89ac2:article",
+            "composed": false
+          }
+        ],
+        "source": "The Sentinel (Assam)",
+        "corroborating": [],
+        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-mac-skac-election-2026-polling-begins-across-11-districts-746-lakh-voters-to-decide-291-candidates"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
+      "enrichment": "article"
+    },
+    {
       "event_id": "cbd4cafe04b291c11b8b0a3a",
       "story_id": "cbd4cafe04b291c11b8b0a3a",
       "headline": "After A Century, Deepathoon Glows: Supreme Court Order, Historic Flame Lights Up Madurai",
@@ -738,7 +1050,7 @@
         "event term: 'supreme court' in summary weight 26.4",
         "event term: 'appointed' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (0.9h ago) +8",
+        "recency: breaking (1.1h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -836,7 +1148,7 @@
         "event term: 'inflation' in summary weight 21.6",
         "event term: 'final' in summary weight 6",
         "scale: national scope",
-        "recency: fresh (4.0h ago) +4",
+        "recency: fresh (4.2h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -964,7 +1276,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
-        "recency: fresh (4.1h ago) +4",
+        "recency: fresh (4.3h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 27.6, stack 45, score 45 -> HIGH"
@@ -1069,7 +1381,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
-        "recency: fresh (4.1h ago) +4",
+        "recency: fresh (4.3h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 27.6, stack 45, score 45 -> HIGH"
@@ -1163,7 +1475,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.5h ago) +8",
+        "recency: breaking (0.6h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1286,7 +1598,7 @@
         "event term: 'national security' in summary weight 42",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: fresh (4.2h ago) +4",
+        "recency: fresh (4.3h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 42, stack 30.8, score 42 -> HIGH"
@@ -1386,7 +1698,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'acquires' in title weight 40",
         "scale: national scope",
-        "recency: breaking (2.5h ago) +8",
+        "recency: breaking (2.6h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national",
         "dominant event 40, stack 29.2, score 40 -> HIGH"
@@ -1507,7 +1819,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'gdp' in title weight 38",
         "scale: national scope",
-        "recency: breaking (1.9h ago) +8",
+        "recency: breaking (2.0h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 38, stack 31.6, score 38 -> HIGH"
