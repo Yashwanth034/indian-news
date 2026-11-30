@@ -1,7 +1,100 @@
 {
-  "generated_at": "2026-11-30T13:42:23.263209+00:00",
-  "count": 16,
+  "generated_at": "2026-11-30T13:52:15.185019+00:00",
+  "count": 18,
   "stories": [
+    {
+      "event_id": "762dd93bfd0464cb31d4646f",
+      "story_id": "762dd93bfd0464cb31d4646f",
+      "headline": "Earthquake measuring 5.5 hits Ladakh",
+      "title": "Earthquake measuring 5.5 hits Ladakh",
+      "summary": "Leh/Jammu, Nov 30: A moderate-intensity earthquake, measuring 5.5 on the Richter scale, struck the Union Territory of Ladakh on Monday, the National Center for Seismology (NCS) said. The tremor was felt at 8.18 am, the NCS said in a post on X. It said the earthquake was recorded at a depth of 17 kilometres, with its epicentre located at latitude 35.395 degrees North and longitude 76.486 degrees East. An official of the local meteorological department said the earthquake was felt mainly in the extreme northern parts of Ladakh, including Turtuk and Siachen. Police said no reports of damage had been received following the earthquake.",
+      "url": "https://www.greaterkashmir.com/ladakh/earthquake-measuring-55-hits-ladakh-12853183",
+      "source": "Greater Kashmir",
+      "primary_source": false,
+      "tier": 2,
+      "category": "weather-disasters",
+      "secondary_categories": [
+        "crime-public-safety"
+      ],
+      "confidence": "low",
+      "score": 100.0,
+      "priority_score": 82.0,
+      "priority_level": "IMMEDIATE",
+      "max_delay_minutes": null,
+      "event_time": "2026-11-30T05:13:09+00:00",
+      "published_at": "2026-11-30T08:55:12+00:00",
+      "effective_at": "2026-11-30T08:55:12+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "pti": {
+          "kind": "wire",
+          "source_ids": [
+            "business-standard",
+            "greater-kashmir"
+          ],
+          "count": 2
+        }
+      },
+      "is_wire_echo": true,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'Earthquake'",
+        "major: significance event 'earthquake'",
+        "major: significance event 'earthquake'",
+        "major: significance event 'earthquake'",
+        "major: significance event 'earthquake'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (greater-kashmir) +2",
+        "source: event has 2 copies, primary source counted once",
+        "corroboration: wire echo (pti) -> no independent boost",
+        "event term: 'earthquake' in title weight 82",
+        "event term: 'earthquake' in summary weight 49.2",
+        "scale: state scope (ladakh)",
+        "recency: fresh (8.7h ago) +4",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national significance (local/state event)",
+        "dominant event 82, stack 42, score 82 -> IMMEDIATE"
+      ],
+      "geo_scope": "state",
+      "state": "ladakh",
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "Leh/Jammu, Nov 30: A moderate-intensity earthquake, measuring 5.5 on the Richter scale, struck the Union Territory of Ladakh on Monday, the National Center for Seismology (NCS) said.",
+          "The tremor was felt at 8.18 am, the NCS said in a post on X. It said the earthquake was recorded at a depth of 17 kilometres, with its epicentre located at latitude 35.395 degrees North and longitude 76.486 degrees East."
+        ],
+        "body": [
+          "An official of the local meteorological department said the earthquake was felt mainly in the extreme northern parts of Ladakh, including Turtuk and Siachen.",
+          "Police said no reports of damage had been received following the earthquake."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "Leh/Jammu, Nov 30: A moderate-intensity earthquake, measuring 5.5 on the Richter scale, struck the Union Territory of Ladakh on Monday, the National Center for Seismology (NCS) said.",
+            "source": "Greater Kashmir",
+            "item_id": "762dd93bfd0464cb31d4646f",
+            "composed": false
+          },
+          {
+            "text": "The tremor was felt at 8.18 am, the NCS said in a post on X. It said the earthquake was recorded at a depth of 17 kilometres, with its epicentre located at latitude 35.395 degrees North and longitude 76.486 degrees East.",
+            "source": "Greater Kashmir",
+            "item_id": "762dd93bfd0464cb31d4646f",
+            "composed": false
+          }
+        ],
+        "source": "Greater Kashmir",
+        "corroborating": [],
+        "url": "https://www.greaterkashmir.com/ladakh/earthquake-measuring-55-hits-ladakh-12853183"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
     {
       "event_id": "74785a5467cb9dc478f2fb84",
       "story_id": "74785a5467cb9dc478f2fb84",
@@ -47,7 +140,7 @@
         "event term: 'election' in title weight 58",
         "event term: 'election' in summary weight 34.8",
         "scale: national scope",
-        "recency: fresh (3.4h ago) +4",
+        "recency: fresh (3.5h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 58, stack 45, score 58 -> HIGH"
@@ -142,7 +235,7 @@
         "event term: 'supreme court' in summary weight 26.4",
         "event term: 'chief justice' in summary weight 25.2",
         "scale: national scope",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.3h ago) +8",
         "category: education (importance 0.9) +0",
         "geo: national",
         "dominant event 26.4, stack 45, score 45 -> HIGH"
@@ -150,7 +243,7 @@
       "geo_scope": "national",
       "state": "delhi",
       "national_significance": true,
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "New Delhi, Nov 30: The Supreme Court has asked the Centre and the states to consider a complete ban on retail sale of acid by private persons including through online and home-delivery platforms, saying that its easy availability continues to fuel acid attacks.",
@@ -218,7 +311,7 @@
         "url": "https://www.greaterkashmir.com/national/sc-asks-centre-states-to-consider-complete-ban-on-retail-sale-of-acid-by-private-persons-12854179"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
       "enrichment": "rss"
     },
     {
@@ -264,7 +357,7 @@
         "event term: 'inflation' in title weight 36",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (0.9h ago) +8",
+        "recency: breaking (1.1h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -351,7 +444,7 @@
         "event term: 'gdp' in summary weight 22.8",
         "event term: 'final' in summary weight 6",
         "scale: national scope",
-        "recency: breaking (2.9h ago) +8",
+        "recency: fresh (3.1h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 38, stack 45, score 45 -> HIGH"
@@ -435,7 +528,7 @@
         "event term: 'gdp' in summary weight 22.8",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: fresh (3.0h ago) +4",
+        "recency: fresh (3.2h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 38, stack 45, score 45 -> HIGH"
@@ -544,7 +637,7 @@
         "event term: 'gdp' in summary weight 22.8",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: fresh (3.2h ago) +4",
+        "recency: fresh (3.4h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -669,7 +762,7 @@
         "event term: 'gdp' in summary weight 22.8",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: fresh (4.3h ago) +4",
+        "recency: fresh (4.5h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 38, stack 45, score 45 -> HIGH"
@@ -792,7 +885,7 @@
         "event term: 'gdp' in summary weight 22.8",
         "event term: 'tariff' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (2.5h ago) +8",
+        "recency: breaking (2.7h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -870,6 +963,236 @@
       "enrichment": "rss"
     },
     {
+      "event_id": "936051e568c1c147b8ac243e",
+      "story_id": "936051e568c1c147b8ac243e",
+      "headline": "Supreme Court Reserves Order On Pawan Khera's Plea Against Framing of Charges In Case Over Remarks Against Narendra Modi",
+      "title": "Supreme Court Reserves Order On Pawan Khera's Plea Against Framing of Charges In Case Over Remarks Against Narendra Modi",
+      "summary": "",
+      "url": "https://www.livelaw.in/top-stories/supreme-court-reserves-order-on-pawan-kheras-plea-against-framing-of-charges-in-case-over-narendra-gautamdas-modi-remark-560656",
+      "source": "LiveLaw",
+      "primary_source": false,
+      "tier": 3,
+      "category": "courts-law",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 44.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-11-30T13:47:23+00:00",
+      "published_at": "2026-11-30T13:47:23+00:00",
+      "effective_at": "2026-11-30T13:47:23+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "live-law": {
+          "kind": "independent",
+          "source_ids": [
+            "live-law"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.1 >= 1.1",
+        "category: courts-law (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (live-law) +1",
+        "source: specialist (live-law) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'supreme court' in title weight 44",
+        "scale: national scope",
+        "recency: breaking (0.1h ago) +8",
+        "category: courts-law (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 44, stack 30.4, score 44 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "article_sentences": [
+        "The Supreme Court on Monday reserved its order on a plea filed by Congress leader Pawan Khera seeking discharge and challenging the framing of charges in a criminal case arising from his allegedly derogatory remarks against Prime Minister Narendra Modi.",
+        "A bench of Justice PS Narasimha and Justice Alok Aradhe heard Senior Advocate Abhishek Manu Singhvi for Khera, who argued that the Allahabad High Court had failed to examine the merits of his challenge to the orders rejecting discharge and framing charges against him.",
+        "Singhvi challenged the High Court's observation that Khera had chosen not to press his prayer for quashing the FIR, calling it a “non-existent imaginary finding”.",
+        "He submitted that the Supreme Court had earlier stayed proceedings and subsequently clubbed the FIRs registered in Uttar Pradesh, Varanasi and Assam.",
+        "Singhvi also assailed the High Court's approach to Khera's discharge plea, arguing that although Khera had tendered an apology at the outset and was participating in the trial, the High Court had effectively asked him to cooperate with the trial rather than examine his challenge to the rejection of discharge.",
+        "He further objected to the High Court relying on Khera's earlier unsuccessful petitions to decline relief in the present proceedings, submitting that the orders under challenge had not been examined on their merits.",
+        "On the invocation of Section 153A of the IPC, which deals with promoting enmity between groups, Singhvi argued that the remarks made by Khera could not attract the offence even remotely.",
+        "“Please read my statement.",
+        "How will this statement give rise to Section 153A (promoting enmity)?",
+        "This is North pole and South pole.",
+        "I understand that we are political opponents but you can't frame these sections.",
+        "Even by the remotest imagination you can't bring 153A into my statement,” Singhvi submitted."
+      ],
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "The Supreme Court on Monday reserved its order on a plea filed by Congress leader Pawan Khera seeking discharge and challenging the framing of charges in a criminal case arising from his allegedly derogatory remarks against Prime Minister Narendra Modi.",
+          "A bench of Justice PS Narasimha and Justice Alok Aradhe heard Senior Advocate Abhishek Manu Singhvi for Khera, who argued that the Allahabad High Court had failed to examine the merits of his challenge to the orders rejecting discharge and framing charges against him."
+        ],
+        "body": [
+          "Singhvi challenged the High Court's observation that Khera had chosen not to press his prayer for quashing the FIR, calling it a “non-existent imaginary finding”.",
+          "He submitted that the Supreme Court had earlier stayed proceedings and subsequently clubbed the FIRs registered in Uttar Pradesh, Varanasi and Assam.",
+          "Singhvi also assailed the High Court's approach to Khera's discharge plea, arguing that although Khera had tendered an apology at the outset and was participating in the trial, the High Court had effectively asked him to cooperate with the trial rather than examine his challenge to the rejection of discharge.",
+          "He further objected to the High Court relying on Khera's earlier unsuccessful petitions to decline relief in the present proceedings, submitting that the orders under challenge had not been examined on their merits.",
+          "On the invocation of Section 153A of the IPC, which deals with promoting enmity between groups, Singhvi argued that the remarks made by Khera could not attract the offence even remotely.",
+          "“Please read my statement.",
+          "How will this statement give rise to Section 153A (promoting enmity)?",
+          "This is North pole and South pole."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Uttar Pradesh"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "The Supreme Court on Monday reserved its order on a plea filed by Congress leader Pawan Khera seeking discharge and challenging the framing of charges in a criminal case arising from his allegedly derogatory remarks against Prime Minister Narendra Modi.",
+            "source": "LiveLaw",
+            "item_id": "936051e568c1c147b8ac243e:article",
+            "composed": false
+          },
+          {
+            "text": "He submitted that the Supreme Court had earlier stayed proceedings and subsequently clubbed the FIRs registered in Uttar Pradesh, Varanasi and Assam.",
+            "source": "LiveLaw",
+            "item_id": "936051e568c1c147b8ac243e:article",
+            "composed": false
+          },
+          {
+            "text": "On the invocation of Section 153A of the IPC, which deals with promoting enmity between groups, Singhvi argued that the remarks made by Khera could not attract the offence even remotely.",
+            "source": "LiveLaw",
+            "item_id": "936051e568c1c147b8ac243e:article",
+            "composed": false
+          }
+        ],
+        "source": "LiveLaw",
+        "corroborating": [],
+        "url": "https://www.livelaw.in/top-stories/supreme-court-reserves-order-on-pawan-kheras-plea-against-framing-of-charges-in-case-over-narendra-gautamdas-modi-remark-560656"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
+      "enrichment": "article"
+    },
+    {
+      "event_id": "2b5482333ff5f38794813dd4",
+      "story_id": "2b5482333ff5f38794813dd4",
+      "headline": "Supreme Court Flags Procedural Lapse In Registration Of FIR Against Ex-Tripura CM Manik Sarkar Over Speech",
+      "title": "Supreme Court Flags Procedural Lapse In Registration Of FIR Against Ex-Tripura CM Manik Sarkar Over Speech",
+      "summary": "",
+      "url": "https://www.livelaw.in/top-stories/supreme-court-former-tripura-cm-cpi-leader-manik-sarkar-plea-against-fir-over-alleged-provocative-speech-agartala-event-militant-aggressive-movement-560598",
+      "source": "LiveLaw",
+      "primary_source": false,
+      "tier": 3,
+      "category": "courts-law",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 72.0,
+      "priority_score": 44.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-11-30T13:46:13+00:00",
+      "published_at": "2026-11-30T13:46:13+00:00",
+      "effective_at": "2026-11-30T13:46:13+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "live-law": {
+          "kind": "independent",
+          "source_ids": [
+            "live-law"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.1 >= 1.1",
+        "category: courts-law (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (live-law) +1",
+        "source: specialist (live-law) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'supreme court' in title weight 44",
+        "scale: national scope",
+        "recency: breaking (0.1h ago) +8",
+        "category: courts-law (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 44, stack 30.4, score 44 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": "tripura",
+      "national_significance": true,
+      "article_sentences": [
+        "The Supreme Court today issued notice on former Tripura Chief Minister and CPI(M) leader Manik Sarkar's plea seeking quashing of an FIR registered against him over an allegedly provocative speech at a political programme in Agartala.",
+        "A bench of Justices Joymalya Bagchi and V Mohana was dealing with Sarkar's challenge to a Tripura High Court order which dismissed his plea seeking similar relief observing that the allegations required further investigation.",
+        "\"One vital point...",
+        "Section 175(3) BNSS has not been complied with.",
+        "It is an offence punishable up to 3 years.",
+        "The permission should have been taken from the Deputy Commissioner of Police before registration of FIR.",
+        "We were surprised that this was not argued before the High Court.",
+        "We are inclined to remand this matter.\"",
+        "Senior Advocate AA Rahim appeared for Sarkar.",
+        "To recap, the case arises from an FIR registered at West Agartala.",
+        "Police Station on August 16, 2026, against former Tripura Chief Minister Manik Sarkar under Sections 192, 353(1)(b) and 61(1) of the Bharatiya Nyaya Sanhita, 2023.",
+        "The FIR was based on a complaint alleging that Sarkar made a provocative statement (\"Jongi Andoloner Pothe Jabe Desh-Rajya\") during a political programme in Agartala on August 10, 2026, calling for the country and the State to take the path of a “militant/aggressive movement.” Sarkar approached the Tripura High Court under Article 226 of the Constitution, contending that his remarks had been misinterpreted and that the FIR was politically motivated and did not disclose the ingredients of the alleged offences."
+      ],
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "The Supreme Court today issued notice on former Tripura Chief Minister and CPI(M) leader Manik Sarkar's plea seeking quashing of an FIR registered against him over an allegedly provocative speech at a political programme in Agartala.",
+          "A bench of Justices Joymalya Bagchi and V Mohana was dealing with Sarkar's challenge to a Tripura High Court order which dismissed his plea seeking similar relief observing that the allegations required further investigation."
+        ],
+        "body": [
+          "\"One vital point...",
+          "Section 175(3) BNSS has not been complied with.",
+          "It is an offence punishable up to 3 years.",
+          "The permission should have been taken from the Deputy Commissioner of Police before registration of FIR.",
+          "We were surprised that this was not argued before the High Court.",
+          "We are inclined to remand this matter.\" Senior Advocate AA Rahim appeared for Sarkar.",
+          "To recap, the case arises from an FIR registered at West Agartala.",
+          "Police Station on August 16, 2026, against former Tripura Chief Minister Manik Sarkar under Sections 192, 353(1)(b) and 61(1) of the Bharatiya Nyaya Sanhita, 2023."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Agartala"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Police Station on August 16, 2026, against former Tripura Chief Minister Manik Sarkar under Sections 192, 353(1)(b) and 61(1) of the Bharatiya Nyaya Sanhita, 2023.",
+            "source": "LiveLaw",
+            "item_id": "2b5482333ff5f38794813dd4:article",
+            "composed": false
+          },
+          {
+            "text": "The Supreme Court today issued notice on former Tripura Chief Minister and CPI(M) leader Manik Sarkar's plea seeking quashing of an FIR registered against him over an allegedly provocative speech at a political programme in Agartala.",
+            "source": "LiveLaw",
+            "item_id": "2b5482333ff5f38794813dd4:article",
+            "composed": false
+          },
+          {
+            "text": "To recap, the case arises from an FIR registered at West Agartala.",
+            "source": "LiveLaw",
+            "item_id": "2b5482333ff5f38794813dd4:article",
+            "composed": false
+          }
+        ],
+        "source": "LiveLaw",
+        "corroborating": [],
+        "url": "https://www.livelaw.in/top-stories/supreme-court-former-tripura-cm-cpi-leader-manik-sarkar-plea-against-fir-over-alleged-provocative-speech-agartala-event-militant-aggressive-movement-560598"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
+      "enrichment": "article"
+    },
+    {
       "event_id": "88df6459032085fe8cb61fc2",
       "story_id": "88df6459032085fe8cb61fc2",
       "headline": "Supreme Court refuses interim relief in challenge to singing six-stanza Vande Mataram mandatory at public events",
@@ -910,7 +1233,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.5h ago) +8",
+        "recency: breaking (0.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -972,121 +1295,6 @@
       "enrichment": "article"
     },
     {
-      "event_id": "2b5482333ff5f38794813dd4",
-      "story_id": "2b5482333ff5f38794813dd4",
-      "headline": "Supreme Court Flags Procedural Lapse In Registration Of FIR Against Ex-Tripura CM Manik Sarkar Over Speech",
-      "title": "Supreme Court Flags Procedural Lapse In Registration Of FIR Against Ex-Tripura CM Manik Sarkar Over Speech",
-      "summary": "",
-      "url": "https://www.livelaw.in/top-stories/supreme-court-former-tripura-cm-cpi-leader-manik-sarkar-plea-against-fir-over-alleged-provocative-speech-agartala-event-militant-aggressive-movement-560598",
-      "source": "LiveLaw",
-      "primary_source": false,
-      "tier": 3,
-      "category": "courts-law",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 72.0,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-11-30T10:18:43+00:00",
-      "published_at": "2026-11-30T10:18:43+00:00",
-      "effective_at": "2026-11-30T10:18:43+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "live-law": {
-          "kind": "independent",
-          "source_ids": [
-            "live-law"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (live-law) +1",
-        "source: specialist (live-law) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "scale: national scope",
-        "recency: fresh (3.4h ago) +4",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 26.4, score 44 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": "tripura",
-      "national_significance": true,
-      "article_sentences": [
-        "The Supreme Court today issued notice on former Tripura Chief Minister and CPI(M) leader Manik Sarkar's plea seeking quashing of an FIR registered against him over an allegedly provocative speech at a political programme in Agartala.",
-        "A bench of Justices Joymalya Bagchi and V Mohana was dealing with Sarkar's challenge to a Tripura High Court order which dismissed his plea seeking similar relief observing that the allegations required further investigation.",
-        "\"One vital point...",
-        "Section 175(3) BNSS has not been complied with.",
-        "It is an offence punishable up to 3 years.",
-        "The permission should have been taken from the Deputy Commissioner of Police before registration of FIR.",
-        "We were surprised that this was not argued before the High Court.",
-        "We are inclined to remand this matter.\"",
-        "Senior Advocate AA Rahim appeared for Sarkar.",
-        "To recap, the case arises from an FIR registered at West Agartala.",
-        "Police Station on August 16, 2026, against former Tripura Chief Minister Manik Sarkar under Sections 192, 353(1)(b) and 61(1) of the Bharatiya Nyaya Sanhita, 2023.",
-        "The FIR was based on a complaint alleging that Sarkar made a provocative statement (\"Jongi Andoloner Pothe Jabe Desh-Rajya\") during a political programme in Agartala on August 10, 2026, calling for the country and the State to take the path of a “militant/aggressive movement.” Sarkar approached the Tripura High Court under Article 226 of the Constitution, contending that his remarks had been misinterpreted and that the FIR was politically motivated and did not disclose the ingredients of the alleged offences."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "The Supreme Court today issued notice on former Tripura Chief Minister and CPI(M) leader Manik Sarkar's plea seeking quashing of an FIR registered against him over an allegedly provocative speech at a political programme in Agartala.",
-          "A bench of Justices Joymalya Bagchi and V Mohana was dealing with Sarkar's challenge to a Tripura High Court order which dismissed his plea seeking similar relief observing that the allegations required further investigation."
-        ],
-        "body": [
-          "\"One vital point...",
-          "Section 175(3) BNSS has not been complied with.",
-          "It is an offence punishable up to 3 years.",
-          "The permission should have been taken from the Deputy Commissioner of Police before registration of FIR.",
-          "We were surprised that this was not argued before the High Court.",
-          "We are inclined to remand this matter.\" Senior Advocate AA Rahim appeared for Sarkar.",
-          "To recap, the case arises from an FIR registered at West Agartala.",
-          "Police Station on August 16, 2026, against former Tripura Chief Minister Manik Sarkar under Sections 192, 353(1)(b) and 61(1) of the Bharatiya Nyaya Sanhita, 2023."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Agartala"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Police Station on August 16, 2026, against former Tripura Chief Minister Manik Sarkar under Sections 192, 353(1)(b) and 61(1) of the Bharatiya Nyaya Sanhita, 2023.",
-            "source": "LiveLaw",
-            "item_id": "2b5482333ff5f38794813dd4:article",
-            "composed": false
-          },
-          {
-            "text": "The Supreme Court today issued notice on former Tripura Chief Minister and CPI(M) leader Manik Sarkar's plea seeking quashing of an FIR registered against him over an allegedly provocative speech at a political programme in Agartala.",
-            "source": "LiveLaw",
-            "item_id": "2b5482333ff5f38794813dd4:article",
-            "composed": false
-          },
-          {
-            "text": "To recap, the case arises from an FIR registered at West Agartala.",
-            "source": "LiveLaw",
-            "item_id": "2b5482333ff5f38794813dd4:article",
-            "composed": false
-          }
-        ],
-        "source": "LiveLaw",
-        "corroborating": [],
-        "url": "https://www.livelaw.in/top-stories/supreme-court-former-tripura-cm-cpi-leader-manik-sarkar-plea-against-fir-over-alleged-provocative-speech-agartala-event-militant-aggressive-movement-560598"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
       "event_id": "cbda64e0ea44aab9fef322e5",
       "story_id": "cbda64e0ea44aab9fef322e5",
       "headline": "Supreme Court Asks Union, States To Consider Complete Ban On Retail Sale Of Acid By Private Persons; Proposes Vicarious Liability In Case Of Misuse",
@@ -1130,7 +1338,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (3.9h ago) +4",
+        "recency: fresh (4.0h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1253,7 +1461,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'world cup' in title weight 42",
         "scale: national scope",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 42, stack 28, score 42 -> HIGH"
@@ -1378,7 +1586,7 @@
         "corroboration: wire echo (ians) -> no independent boost",
         "event term: 'epidemic' in summary weight 42",
         "scale: state scope (delhi)",
-        "recency: fresh (4.0h ago) +4",
+        "recency: fresh (4.1h ago) +4",
         "geo: national significance (local/state event)",
         "dominant event 42, stack 12, score 42 -> HIGH",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -1483,7 +1691,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariff' in title weight 40",
         "scale: national scope",
-        "recency: breaking (1.4h ago) +8",
+        "recency: breaking (1.6h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 27.6, score 40 -> HIGH"
@@ -1604,7 +1812,7 @@
         "event term: 'ipl' in summary weight 8.4",
         "scale: national scope",
         "scale: multi-state (5 states)",
-        "recency: breaking (2.3h ago) +8",
+        "recency: breaking (2.5h ago) +8",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 14, stack 38.4, score 38.4 -> HIGH"
@@ -1714,7 +1922,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'gdp' in title weight 38",
         "scale: national scope",
-        "recency: breaking (2.1h ago) +8",
+        "recency: breaking (2.3h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 38, stack 27.6, score 38 -> HIGH"
