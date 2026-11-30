@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:42:08.973635+00:00",
+  "generated_at": "2026-11-30T03:52:08.628689+00:00",
   "count": 11,
   "stories": [
     {
@@ -48,7 +48,7 @@
         "event term: 'earthquake' in title weight 82",
         "event term: 'earthquake' in summary weight 49.2",
         "scale: national scope",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.4h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -64,7 +64,7 @@
         "Sign into Unlock benefits!",
         "Looks like you are already logged in from more than 5 devices!"
       ],
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "THIS AD SUPPORTS OUR JOURNALISM.",
@@ -109,7 +109,99 @@
         "url": "https://www.thehindubusinessline.com/news/magnitude-525-earthquake-strikes-eastern-kashmir/article71759631.ece"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
+      "enrichment": "article"
+    },
+    {
+      "event_id": "293d35e6d9c420422bff29f3",
+      "story_id": "293d35e6d9c420422bff29f3",
+      "headline": "Earthquake of magnitude 5.5 hits Leh, Ladakh",
+      "title": "Earthquake of magnitude 5.5 hits Leh, Ladakh",
+      "summary": "",
+      "url": "https://economictimes.indiatimes.com/news/india/earthquake-of-magnitude-5-5-hits-leh-ladakh/articleshow/136280212.cms",
+      "source": "The Economic Times",
+      "primary_source": false,
+      "tier": 3,
+      "category": "weather-disasters",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 92.0,
+      "priority_score": 82.0,
+      "priority_level": "IMMEDIATE",
+      "max_delay_minutes": null,
+      "event_time": "2026-11-30T03:13:11+00:00",
+      "published_at": "2026-11-30T03:13:11+00:00",
+      "effective_at": "2026-11-30T03:13:11+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "indiatimes": {
+          "kind": "independent",
+          "source_ids": [
+            "economic-times"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'Earthquake'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (economic-times) +1",
+        "source: specialist (economic-times) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'earthquake' in title weight 82",
+        "scale: state scope (ladakh)",
+        "recency: breaking (0.6h ago) +8",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national significance (local/state event)",
+        "dominant event 82, stack 28, score 82 -> IMMEDIATE"
+      ],
+      "geo_scope": "state",
+      "state": "ladakh",
+      "national_significance": true,
+      "article_sentences": [
+        "There were no immediate reports of damage or casualties.",
+        "A 5.5-magnitude earthquake struck Leh in Ladakh at 8:18 am on Monday, according to the National Centre for Seismology."
+      ],
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "There were no immediate reports of damage or casualties.",
+          "A 5.5-magnitude earthquake struck Leh in Ladakh at 8:18 am on Monday, according to the National Centre for Seismology."
+        ],
+        "body": [],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Ladakh"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "A 5.5-magnitude earthquake struck Leh in Ladakh at 8:18 am on Monday, according to the National Centre for Seismology.",
+            "source": "The Economic Times",
+            "item_id": "293d35e6d9c420422bff29f3:article",
+            "composed": false
+          },
+          {
+            "text": "There were no immediate reports of damage or casualties.",
+            "source": "The Economic Times",
+            "item_id": "293d35e6d9c420422bff29f3:article",
+            "composed": false
+          }
+        ],
+        "source": "The Economic Times",
+        "corroborating": [],
+        "url": "https://economictimes.indiatimes.com/news/india/earthquake-of-magnitude-5-5-hits-leh-ladakh/articleshow/136280212.cms"
+      },
+      "group_size": 2,
+      "label": "📰 NEWS",
       "enrichment": "article"
     },
     {
@@ -157,7 +249,7 @@
         "event term: 'loc' in title weight 62",
         "event term: 'loc' in summary weight 37.2",
         "scale: national scope",
-        "recency: breaking (1.3h ago) +8",
+        "recency: breaking (1.5h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 62, stack 45, score 62 -> URGENT"
@@ -272,7 +364,7 @@
         "corroboration: 2 independent source groups -> high confidence",
         "event term: 'election' in title weight 58",
         "scale: national scope",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 58, stack 32.4, score 58 -> HIGH"
@@ -409,7 +501,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: fresh (3.5h ago) +4",
+        "recency: fresh (3.7h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 34.8, stack 45, score 45 -> HIGH"
@@ -500,128 +592,6 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "4888374221966cc0d79466cc",
-      "story_id": "4888374221966cc0d79466cc",
-      "headline": "Sensex today | Stock Market Live: Sensex, Nifty likely to open higher; GDP data, RBI policy to drive sentiment",
-      "title": "Sensex today | Stock Market Live: Sensex, Nifty likely to open higher; GDP data, RBI policy to drive sentiment",
-      "summary": "Sensex, Nifty, Share Prices Live: Positive global cues and sustained foreign fund inflows support Indian equities, while GDP data and the RBI policy decision take centre stage.",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30-november-2026/article71757997.ece",
-      "source": "The Hindu BusinessLine",
-      "primary_source": false,
-      "tier": 3,
-      "category": "economy-finance",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 67.0,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-11-30T03:23:37+00:00",
-      "published_at": "2026-11-30T03:23:37+00:00",
-      "effective_at": "2026-11-30T03:23:37+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "thehindu": {
-          "kind": "independent",
-          "source_ids": [
-            "businessline"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.2 >= 1.2",
-        "category: economy-finance (importance 1.2, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (businessline) +1",
-        "source: specialist (businessline) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'gdp' in title weight 38",
-        "event term: 'gdp' in summary weight 22.8",
-        "scale: national scope",
-        "recency: breaking (0.3h ago) +8",
-        "category: economy-finance (importance 1.2) +3.6",
-        "geo: national",
-        "dominant event 38, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "article_sentences": [
-        "Sensex Today, Nifty 50 | Stock Market Live Updates: Find here all the live updates related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 30th November 2026.",
-        "Indian equity markets are expected to open positively, with Gift Nifty at 25,870 signalling a potential 120-point gain for the Nifty, supported by positive global cues and sustained foreign institutional investor (FII) buying.",
-        "However, analysts expect markets to remain in consolidation mode as investors await the second-quarter GDP data and the RBI’s December 4 monetary policy decision.",
-        "Hariselvan Radhakrishnan of HST Wealth said the composition of economic growth, particularly consumption and private investment, will be crucial in assessing earnings prospects.",
-        "He also cautioned that higher interest rates could weigh on banking, realty and consumer stocks.",
-        "Asian markets are trading higher, tracking Wall Street’s recovery.",
-        "FIIs were aggressive buyers in November, making India the world’s best-performing market and the rupee Asia’s best-performing currency.",
-        "Investors will also monitor domestic institutional flows, crude oil prices, West Asia developments, US tariffs, technology sentiment and US non-farm payrolls data for further direction.",
-        "* Gift Nifty: At 25,870, signalling a potential 120-point positive opening for Nifty.",
-        "* FII flows: Aggressive buying in November, with foreign investor inflows expected to continue.",
-        "* Asian markets: Japan’s Nikkei 225 up over 1% and South Korea’s KOSPI up over 3%.",
-        "* Rupee movement: Appreciated to 92.99 against the US dollar, emerging as Asia’s best-performing currency in November."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "Sensex Today, Nifty 50 | Stock Market Live Updates: Find here all the live updates related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 30th November 2026.",
-          "Indian equity markets are expected to open positively, with Gift Nifty at 25,870 signalling a potential 120-point gain for the Nifty, supported by positive global cues and sustained foreign institutional investor (FII) buying."
-        ],
-        "body": [
-          "However, analysts expect markets to remain in consolidation mode as investors await the second-quarter GDP data and the RBI’s December 4 monetary policy decision.",
-          "Hariselvan Radhakrishnan of HST Wealth said the composition of economic growth, particularly consumption and private investment, will be crucial in assessing earnings prospects.",
-          "He also cautioned that higher interest rates could weigh on banking, realty and consumer stocks.",
-          "Asian markets are trading higher, tracking Wall Street’s recovery.",
-          "FIIs were aggressive buyers in November, making India the world’s best-performing market and the rupee Asia’s best-performing currency.",
-          "Investors will also monitor domestic institutional flows, crude oil prices, West Asia developments, US tariffs, technology sentiment and US non-farm payrolls data for further direction.",
-          "* Gift Nifty: At 25,870, signalling a potential 120-point positive opening for Nifty.",
-          "* FII flows: Aggressive buying in November, with foreign investor inflows expected to continue."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "November"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Sensex Today, Nifty 50 | Stock Market Live Updates: Find here all the live updates related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 30th November 2026.",
-            "source": "The Hindu BusinessLine",
-            "item_id": "4888374221966cc0d79466cc:article",
-            "composed": false
-          },
-          {
-            "text": "FIIs were aggressive buyers in November, making India the world’s best-performing market and the rupee Asia’s best-performing currency.",
-            "source": "The Hindu BusinessLine",
-            "item_id": "4888374221966cc0d79466cc:article",
-            "composed": false
-          },
-          {
-            "text": "However, analysts expect markets to remain in consolidation mode as investors await the second-quarter GDP data and the RBI’s December 4 monetary policy decision.",
-            "source": "The Hindu BusinessLine",
-            "item_id": "4888374221966cc0d79466cc:article",
-            "composed": false
-          },
-          {
-            "text": "Indian equity markets are expected to open positively, with Gift Nifty at 25,870 signalling a potential 120-point gain for the Nifty, supported by positive global cues and sustained foreign institutional investor (FII) buying.",
-            "source": "The Hindu BusinessLine",
-            "item_id": "4888374221966cc0d79466cc:article",
-            "composed": false
-          }
-        ],
-        "source": "The Hindu BusinessLine",
-        "corroborating": [],
-        "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30-november-2026/article71757997.ece"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
       "event_id": "919692343a745e2671551d6b",
       "story_id": "919692343a745e2671551d6b",
       "headline": "RBI likely to raise repo rate by 25 bps in December",
@@ -671,7 +641,7 @@
         "event term: 'inflation' in summary weight 21.6",
         "event term: 'final' in summary weight 6",
         "scale: national scope",
-        "recency: breaking (1.5h ago) +8",
+        "recency: breaking (1.7h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -799,7 +769,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 27.6, stack 45, score 45 -> HIGH"
@@ -904,7 +874,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 27.6, stack 45, score 45 -> HIGH"
@@ -1006,7 +976,7 @@
         "event term: 'gdp' in summary weight 22.8",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: fresh (3.7h ago) +4",
+        "recency: fresh (3.9h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -1076,123 +1046,6 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "f2d5e7e0ba6be85b16d7b099",
-      "story_id": "f2d5e7e0ba6be85b16d7b099",
-      "headline": "Proposed expressway route threatens to hit 100 houses, college. Supreme Court issues notice",
-      "title": "Proposed expressway route threatens to hit 100 houses, college. Supreme Court issues notice",
-      "summary": "",
-      "url": "https://indianexpress.com/article/india/patna-purnea-expressway-route-supreme-court-notice-10984007",
-      "source": "The Indian Express",
-      "primary_source": false,
-      "tier": 2,
-      "category": "courts-law",
-      "secondary_categories": [
-        "education",
-        "transport-infrastructure"
-      ],
-      "confidence": "medium",
-      "score": 70.0,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-11-29T23:50:37+00:00",
-      "published_at": "2026-11-29T23:50:37+00:00",
-      "effective_at": "2026-11-29T23:50:37+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "indian-express": {
-          "kind": "independent",
-          "source_ids": [
-            "indian-express"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (indian-express) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "scale: national scope",
-        "recency: fresh (3.9h ago) +4",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 22.4, score 44 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "article_sentences": [
-        "The Supreme Court has issued notice to the Central government, the National Highways Authority of India (NHAI), the Bihar government and others in response to a petition questioning the proposed route of upcoming Patna-Purnea Expressway.",
-        "Petitioner Amresh Jha, a Samastipur resident, had alleged that the alteration in the route could damage more than 100 households and part of a degree college and thus, defeat the spirit of a greenfield project.",
-        "In its order, the division bench of Justice Dipankar Datta and Justice Sheel Nagu, which heard the Special Leave Petition (SLP) on Saturday, directed to “issue notice” to the Centre, Bihar government, NHAI, general manager (technical), Samastipur district magistrate, Samastipur circle office, district collector, land and revenue (DCLR), and district land acquisition officer (DLAO).",
-        "The Supreme Court would hear the matter on January 13, 2027.",
-        "On June 15, The Indian Express had carried a report ‘Bihar: Residents say expressway plan altered to spare Dy CM’s aide land‘.",
-        "It said, “A row is simmering in the Sarairanjan block of Bihar’s Samastipur district over the route alignment of the central government’s ambitious Patna-Purnea Greenfield Expressway, with local residents writing to the Union Minister for Road Transport and Highways (MoRTH), Nitin Gadkari, alleging an ‘arbitrary and politically motivated’ alteration to the expressway’s original track along a five-kilometre stretch.”",
-        "Though the petitioners have not named anyone in their letter, more than two dozen home and shop owners claim that the JD(U) MLA from Sarairanjan and current Bihar Deputy Chief Minister, Vijay Kumar Choudhary, influenced the move to benefit a close associate who is also a distant relative.",
-        "Around 10.5 bighas of land belonging to the person, Vinit Ishwar alias Bobby Ishwar, and his family fell under the original alignment, records show.",
-        "While Choudhary had told.",
-        "The Indian Express that the matter fell outside his domain, Ishwar claimed his own land was being affected by the proposed alignment.",
-        "The petitioner moved the Apex Court after Patna High Court had dismissed his PIL on the matter.",
-        "The petitioner’s advocate, Gaurav Kumar, told."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "The Supreme Court has issued notice to the Central government, the National Highways Authority of India (NHAI), the Bihar government and others in response to a petition questioning the proposed route of upcoming Patna-Purnea Expressway.",
-          "Petitioner Amresh Jha, a Samastipur resident, had alleged that the alteration in the route could damage more than 100 households and part of a degree college and thus, defeat the spirit of a greenfield project."
-        ],
-        "body": [
-          "In its order, the division bench of Justice Dipankar Datta and Justice Sheel Nagu, which heard the Special Leave Petition (SLP) on Saturday, directed to “issue notice” to the Centre, Bihar government, NHAI, general manager (technical), Samastipur district magistrate, Samastipur circle office, district collector, land and revenue (DCLR), and district land acquisition officer (DLAO).",
-          "The Supreme Court would hear the matter on January 13, 2027.",
-          "On June 15, The Indian Express had carried a report ‘Bihar: Residents say expressway plan altered to spare Dy CM’s aide land‘.",
-          "It said, “A row is simmering in the Sarairanjan block of Bihar’s Samastipur district over the route alignment of the central government’s ambitious Patna-Purnea Greenfield Expressway, with local residents writing to the Union Minister for Road Transport and Highways (MoRTH), Nitin Gadkari, alleging an ‘arbitrary and politically motivated’ alteration to the expressway’s original track along a five-kilometre stretch.” Though the petitioners have not named anyone in their letter, more than two dozen home and shop owners claim that the JD(U) MLA from Sarairanjan and current Bihar Deputy Chief Minister, Vijay Kumar Choudhary, influenced the move to benefit a close associate who is also a distant relative.",
-          "Around 10.5 bighas of land belonging to the person, Vinit Ishwar alias Bobby Ishwar, and his family fell under the original alignment, records show.",
-          "While Choudhary had told.",
-          "The Indian Express that the matter fell outside his domain, Ishwar claimed his own land was being affected by the proposed alignment.",
-          "The petitioner moved the Apex Court after Patna High Court had dismissed his PIL on the matter."
-        ],
-        "bullets": [],
-        "sentences": [
-          {
-            "text": "The Supreme Court would hear the matter on January 13, 2027.",
-            "source": "The Indian Express",
-            "item_id": "f2d5e7e0ba6be85b16d7b099:article",
-            "composed": false
-          },
-          {
-            "text": "On June 15, The Indian Express had carried a report ‘Bihar: Residents say expressway plan altered to spare Dy CM’s aide land‘.",
-            "source": "The Indian Express",
-            "item_id": "f2d5e7e0ba6be85b16d7b099:article",
-            "composed": false
-          },
-          {
-            "text": "In its order, the division bench of Justice Dipankar Datta and Justice Sheel Nagu, which heard the Special Leave Petition (SLP) on Saturday, directed to “issue notice” to the Centre, Bihar government, NHAI, general manager (technical), Samastipur district magistrate, Samastipur circle office, district collector, land and revenue (DCLR), and district land acquisition officer (DLAO).",
-            "source": "The Indian Express",
-            "item_id": "f2d5e7e0ba6be85b16d7b099:article",
-            "composed": false
-          },
-          {
-            "text": "Petitioner Amresh Jha, a Samastipur resident, had alleged that the alteration in the route could damage more than 100 households and part of a degree college and thus, defeat the spirit of a greenfield project.",
-            "source": "The Indian Express",
-            "item_id": "f2d5e7e0ba6be85b16d7b099:article",
-            "composed": false
-          }
-        ],
-        "source": "The Indian Express",
-        "corroborating": [],
-        "url": "https://indianexpress.com/article/india/patna-purnea-expressway-route-supreme-court-notice-10984007"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
       "event_id": "240818d378f409bba9d4b9d8",
       "story_id": "240818d378f409bba9d4b9d8",
       "headline": "Rajnath asks DIAT to emerge as modern-day ‘Takshashila’ in defence technology",
@@ -1242,7 +1095,7 @@
         "event term: 'national security' in summary weight 42",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (1.7h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 42, stack 34.8, score 42 -> HIGH"
@@ -1296,6 +1149,127 @@
       },
       "group_size": 1,
       "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
+      "event_id": "8a5aa3acdc3767201ac678ee",
+      "story_id": "8a5aa3acdc3767201ac678ee",
+      "headline": "Premier Energies Acquires 10% Stake in Germany's RCT Space, Plans India R&D Centre",
+      "title": "Premier Energies Acquires 10% Stake in Germany's RCT Space, Plans India R&D Centre",
+      "summary": "Building on its earlier joint venture with Germany-based RCT Group to establish a battery energy storage system (BESS) manufacturing facility in Telangana, Premier Energies has entered another partnership with the group to explore the space-solar segment. Sharing the partnership details in a press release, Premier Energies said that through the partnership, it aims to acquire a 10% equity stake in RCT Space GmbH, Germany, through its subsidiary company. With this partnership, Premier Energies becomes one of the first Indian solar manufacturers to enter the space solar cell and module segment. The investment envisages a technology partnership between the two companies structured as a mix of primary and secondary transactions. Premier Energies and Germany’s RCT Group have previously collaborated through a planned joint venture for battery energy storage system ( BESS ) manufacturing. Under the share allotment-cum-shareholders agreement, Premier Battery Technologies Pvt. Ltd. (PBTPL), a subsidiary of Premier Energies, signed the agreement with RCT Nexor Energy Pvt. Ltd., formerly known as RCT Energy India Pvt. Ltd., and Premier Energies Storage Solutions Pvt. Ltd. (PESSPL), the joint venture company. Building Space-Grade Solar Cells On Existing PERC & TOPCon Production Lines Premier Energies plans to manufacture space-grade solar cells on its existing PERC and TOPCon production lines in Hyderabad. The two companies will also jointly set up a dedicated R&D centre in India for space solar based on RCT Space's patented technologies. RCT Space, a part of the Germany-based RCT Group with engineering experience of over 100 GW solar manufacturing capacity across 29 countries, develops radiation-hardened solar cells for satellite and space applications. Crystalline silicon solar cells degrade rapidly in space, losing up to 50% of their initial efficiency. RCT Space’s patented annealing method reverses 90% of this damage, resulting in higher power output. The company is also designing innovative features such as bypass diodes to simplify production and reduce the cost of space solar cells. Commenting on the partnership, Chiranjeev Singh Saluja, Managing Director, Premier Energies Limited, said, \"Space is the next frontier for solar, and Premier Energies plans to be there early. Our German partnership reflects our commitment to technology leadership and expansion into advanced applications. It combines German space-PV engineering with Indian manufacturing scale with the aim of delivering globally competitive space solar solutions to customers around the world and supporting India's self-reliance in critical technologies”. Wolfgang Jooß, Co-Founder & Managing Director, RCT Space GmbH, said: \"We are excited to extend our collaboration with Premier Energies into the space solar sector. By combining our specialised technology expertise with Premier Energies’ manufacturing capabilities, we aim to develop advanced solar solutions for the evolving requirements of the global space industry.\"",
+      "url": "https://www.saurenergy.com/solar-energy-news/premier-energies-acquires-10-stake-in-germanys-rct-space-plans-india-rd-centre-12852164",
+      "source": "Saur Energy",
+      "primary_source": false,
+      "tier": 3,
+      "category": "business-industry",
+      "secondary_categories": [
+        "energy-environment",
+        "science-space"
+      ],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 40.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-11-30T03:43:59+00:00",
+      "published_at": "2026-11-30T03:43:59+00:00",
+      "effective_at": "2026-11-30T03:43:59+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "saur-energy": {
+          "kind": "independent",
+          "source_ids": [
+            "saur-energy"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "category: business-industry (importance 1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (saur-energy) +1",
+        "source: specialist (saur-energy) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'acquires' in title weight 40",
+        "scale: national scope",
+        "recency: breaking (0.1h ago) +8",
+        "category: business-industry (importance 1) +1.2",
+        "geo: national",
+        "dominant event 40, stack 29.2, score 40 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": "telangana",
+      "national_significance": true,
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "Building on its earlier joint venture with Germany-based RCT Group to establish a battery energy storage system (BESS) manufacturing facility in Telangana, Premier Energies has entered another partnership with the group to explore the space-solar segment.",
+          "Sharing the partnership details in a press release, Premier Energies said that through the partnership, it aims to acquire a 10% equity stake in RCT Space GmbH, Germany, through its subsidiary company."
+        ],
+        "body": [
+          "With this partnership, Premier Energies becomes one of the first Indian solar manufacturers to enter the space solar cell and module segment.",
+          "The investment envisages a technology partnership between the two companies structured as a mix of primary and secondary transactions.",
+          "Premier Energies and Germany’s RCT Group have previously collaborated through a planned joint venture for battery energy storage system ( BESS ) manufacturing.",
+          "Under the share allotment-cum-shareholders agreement, Premier Battery Technologies Pvt.",
+          "(PBTPL), a subsidiary of Premier Energies, signed the agreement with RCT Nexor Energy Pvt.",
+          "Ltd., formerly known as RCT Energy India Pvt.",
+          "Ltd., and Premier Energies Storage Solutions Pvt.",
+          "(PESSPL), the joint venture company.",
+          "Building Space-Grade Solar Cells.",
+          "On Existing PERC & TOPCon Production Lines Premier Energies plans to manufacture space-grade solar cells on its existing PERC and TOPCon production lines in Hyderabad.",
+          "The two companies will also jointly set up a dedicated R&D centre in India for space solar based on RCT Space's patented technologies.",
+          "RCT Space, a part of the Germany-based RCT Group with engineering experience of over 100 GW solar manufacturing capacity across 29 countries, develops radiation-hardened solar cells for satellite and space applications.",
+          "Crystalline silicon solar cells degrade rapidly in space, losing up to 50% of their initial efficiency.",
+          "RCT Space’s patented annealing method reverses 90% of this damage, resulting in higher power output.",
+          "The company is also designing innovative features such as bypass diodes to simplify production and reduce the cost of space solar cells.",
+          "Commenting on the partnership, Chiranjeev Singh Saluja, Managing Director, Premier Energies Limited, said, \"Space is the next frontier for solar, and Premier Energies plans to be there early.",
+          "Our German partnership reflects our commitment to technology leadership and expansion into advanced applications.",
+          "It combines German space-PV engineering with Indian manufacturing scale with the aim of delivering globally competitive space solar solutions to customers around the world and supporting India's self-reliance in critical technologies”.",
+          "Wolfgang Jooß, Co-Founder & Managing Director, RCT Space GmbH, said: \"We are excited to extend our collaboration with Premier Energies into the space solar sector.",
+          "By combining our specialised technology expertise with Premier Energies’ manufacturing capabilities, we aim to develop advanced solar solutions for the evolving requirements of the global space industry.\""
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Telangana"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Sharing the partnership details in a press release, Premier Energies said that through the partnership, it aims to acquire a 10% equity stake in RCT Space GmbH, Germany, through its subsidiary company.",
+            "source": "Saur Energy",
+            "item_id": "8a5aa3acdc3767201ac678ee",
+            "composed": false
+          },
+          {
+            "text": "RCT Space, a part of the Germany-based RCT Group with engineering experience of over 100 GW solar manufacturing capacity across 29 countries, develops radiation-hardened solar cells for satellite and space applications.",
+            "source": "Saur Energy",
+            "item_id": "8a5aa3acdc3767201ac678ee",
+            "composed": false
+          },
+          {
+            "text": "Building on its earlier joint venture with Germany-based RCT Group to establish a battery energy storage system (BESS) manufacturing facility in Telangana, Premier Energies has entered another partnership with the group to explore the space-solar segment.",
+            "source": "Saur Energy",
+            "item_id": "8a5aa3acdc3767201ac678ee",
+            "composed": false
+          },
+          {
+            "text": "On Existing PERC & TOPCon Production Lines Premier Energies plans to manufacture space-grade solar cells on its existing PERC and TOPCon production lines in Hyderabad.",
+            "source": "Saur Energy",
+            "item_id": "8a5aa3acdc3767201ac678ee",
+            "composed": false
+          }
+        ],
+        "source": "Saur Energy",
+        "corroborating": [],
+        "url": "https://www.saurenergy.com/solar-energy-news/premier-energies-acquires-10-stake-in-germanys-rct-space-plans-india-rd-centre-12852164"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
       "enrichment": "rss"
     }
   ]
