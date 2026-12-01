@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T03:32:53.928878+00:00",
-  "count": 4,
+  "generated_at": "2026-12-01T03:42:27.074759+00:00",
+  "count": 7,
   "stories": [
     {
       "event_id": "67d7926faf4efdcf01b94fc3",
@@ -60,7 +60,7 @@
         "event term: 'floods' in summary weight 38.4",
         "event term: 'gdp' in summary weight 22.8",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (1.1h ago) +8",
+        "recency: breaking (1.3h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 64, stack 45, score 64 -> URGENT"
@@ -139,6 +139,203 @@
       "enrichment": "rss"
     },
     {
+      "event_id": "7a564584832eff55a3073870",
+      "story_id": "7a564584832eff55a3073870",
+      "headline": "Election Commission set to visit Manipur on December 10-11",
+      "title": "Election Commission set to visit Manipur on December 10-11",
+      "summary": "",
+      "url": "https://indianexpress.com/article/india/election-commission-set-to-visit-manipur-on-december-10-11-10985668",
+      "source": "The Indian Express",
+      "primary_source": false,
+      "tier": 2,
+      "category": "national-politics",
+      "secondary_categories": [],
+      "confidence": "high",
+      "score": 100.0,
+      "priority_score": 58.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-11-30T12:16:58+00:00",
+      "published_at": "2026-11-30T22:44:03+00:00",
+      "effective_at": "2026-11-30T22:44:03+00:00",
+      "independent_source_groups": 2,
+      "source_groups": {
+        "pti": {
+          "kind": "wire",
+          "source_ids": [
+            "business-standard"
+          ],
+          "count": 1
+        },
+        "indian-express": {
+          "kind": "independent",
+          "source_ids": [
+            "indian-express"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: corroborated by 2 independent sources",
+        "major: category importance 1.1 >= 1.1",
+        "major: significance event 'Election'",
+        "category: national-politics (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (indian-express) +2",
+        "source: event has 2 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
+        "event term: 'election' in title weight 58",
+        "scale: state scope (manipur)",
+        "recency: fresh (15.4h ago) +4",
+        "category: national-politics (importance 1.1) +2.4",
+        "geo: national significance (local/state event)",
+        "dominant event 58, stack 22.4, score 58 -> HIGH"
+      ],
+      "geo_scope": "state",
+      "state": "manipur",
+      "national_significance": true,
+      "article_sentences": [
+        "The Election Commission is set to visit Manipur on December 10 and December 11 to review preparations for the upcoming state Assembly elections, an official said Monday.",
+        "This would be the first visit by the ECI, comprising CEC Gyanesh Kumar, Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi, for the upcoming poll cycle in five states.",
+        "Polls are expected early 2027 in Manipur, Goa, Punjab, UP and Uttarakhand.",
+        "ECI, along with senior officers, would start the review process with Manipur.",
+        "While the term of the UP Assembly ends on May 22 next year, the terms of the Manipur Assembly and those of three other states will end on different dates in March 2027."
+      ],
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "The Election Commission is set to visit Manipur on December 10 and December 11 to review preparations for the upcoming state Assembly elections, an official said Monday.",
+          "This would be the first visit by the ECI, comprising CEC Gyanesh Kumar, Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi, for the upcoming poll cycle in five states."
+        ],
+        "body": [
+          "ECI, along with senior officers, would start the review process with Manipur.",
+          "While the term of the UP Assembly ends on May 22 next year, the terms of the Manipur Assembly and those of three other states will end on different dates in March 2027."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Manipur"
+          },
+          {
+            "icon": "➡️",
+            "label": "Next",
+            "text": "Polls are expected early 2027 in Manipur, Goa, Punjab, UP and Uttarakhand."
+          }
+        ],
+        "sentences": [
+          {
+            "text": "While the term of the UP Assembly ends on May 22 next year, the terms of the Manipur Assembly and those of three other states will end on different dates in March 2027.",
+            "source": "The Indian Express",
+            "item_id": "7a564584832eff55a3073870:article",
+            "composed": false
+          },
+          {
+            "text": "The Election Commission is set to visit Manipur on December 10 and December 11 to review preparations for the upcoming state Assembly elections, an official said Monday.",
+            "source": "The Indian Express",
+            "item_id": "7a564584832eff55a3073870:article",
+            "composed": false
+          },
+          {
+            "text": "Polls are expected early 2027 in Manipur, Goa, Punjab, UP and Uttarakhand.",
+            "source": "The Indian Express",
+            "item_id": "7a564584832eff55a3073870:article",
+            "composed": false
+          }
+        ],
+        "source": "The Indian Express",
+        "corroborating": [],
+        "url": "https://indianexpress.com/article/india/election-commission-set-to-visit-manipur-on-december-10-11-10985668"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "article"
+    },
+    {
+      "event_id": "a058843d9019971ff3b44874",
+      "story_id": "a058843d9019971ff3b44874",
+      "headline": "Sensex Today | Stock Market Live Updates: Indian rupee below 92 for first time since March 11, 2026",
+      "title": "Sensex Today | Stock Market Live Updates: Indian rupee below 92 for first time since March 11, 2026",
+      "summary": "With that, the Nifty is now just 220 points away from surpassing its previous high of 26,373, which it had surged to at the start of the year. The market today will react to a very strong GDP print for Q2, and some strong industrial output data as well, which also raises questions on what will the RBI do on Friday in its monetary policy.",
+      "url": "https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-banks-record-high-auto-tata-steel-chemicals-apl-delta-sml-zee-share-price-liveblog-20044888.htm",
+      "source": "CNBC-TV18",
+      "primary_source": false,
+      "tier": 3,
+      "category": "economy-finance",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 55.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-01T03:31:57+00:00",
+      "published_at": "2026-12-01T03:31:57+00:00",
+      "effective_at": "2026-12-01T03:31:57+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "network18": {
+          "kind": "independent",
+          "source_ids": [
+            "cnbc-tv18"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.2 >= 1.2",
+        "category: economy-finance (importance 1.2, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (cnbc-tv18) +1",
+        "source: specialist (cnbc-tv18) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'monetary policy' in summary weight 24",
+        "event term: 'gdp' in summary weight 22.8",
+        "scale: national scope",
+        "recency: breaking (0.2h ago) +8",
+        "category: economy-finance (importance 1.2) +3.6",
+        "geo: national",
+        "dominant event 24, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "With that, the Nifty is now just 220 points away from surpassing its previous high of 26,373, which it had surged to at the start of the year.",
+          "The market today will react to a very strong GDP print for Q2, and some strong industrial output data as well, which also raises questions on what will the RBI do on Friday in its monetary policy."
+        ],
+        "body": [],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "The market today will react to a very strong GDP print for Q2, and some strong industrial output data as well, which also raises questions on what will the RBI do on Friday in its monetary policy.",
+            "source": "CNBC-TV18",
+            "item_id": "a058843d9019971ff3b44874",
+            "composed": false
+          },
+          {
+            "text": "With that, the Nifty is now just 220 points away from surpassing its previous high of 26,373, which it had surged to at the start of the year.",
+            "source": "CNBC-TV18",
+            "item_id": "a058843d9019971ff3b44874",
+            "composed": false
+          }
+        ],
+        "source": "CNBC-TV18",
+        "corroborating": [],
+        "url": "https://www.cnbctv18.com/market/stock-market-live-updates-sensex-nifty-50-today-banks-record-high-auto-tata-steel-chemicals-apl-delta-sml-zee-share-price-liveblog-20044888.htm"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
       "event_id": "60af635e19a7408f2ec22d73",
       "story_id": "60af635e19a7408f2ec22d73",
       "headline": "Buzzing stocks: Tata Sons IPO plan, PC Jeweller QIP, Zydus acquisition; 11 other stocks in focus",
@@ -181,7 +378,7 @@
         "event term: 'acquisition' in title weight 42",
         "event term: 'acquisition' in summary weight 25.2",
         "scale: national scope",
-        "recency: breaking (1.3h ago) +8",
+        "recency: breaking (1.4h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -292,7 +489,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 26.4, stack 45, score 45 -> HIGH"
@@ -353,6 +550,123 @@
       "enrichment": "rss"
     },
     {
+      "event_id": "dc075fc708d39441423c6a0a",
+      "story_id": "dc075fc708d39441423c6a0a",
+      "headline": "India’s textiles, leather goods and marine products face risks from higher US tariffs",
+      "title": "India’s textiles, leather goods and marine products face risks from higher US tariffs",
+      "summary": "Linscott flags frozen shrimp, agriculture and toys as vulnerable if no deal; USTR proposes up to 25% duties with comments due by January 5, 2027",
+      "url": "https://www.thehindubusinessline.com/economy/indias-textiles-leather-goods-and-marine-products-face-risks-from-higher-us-tariffs/article71763675.ece",
+      "source": "The Hindu BusinessLine",
+      "primary_source": false,
+      "tier": 3,
+      "category": "economy-finance",
+      "secondary_categories": [
+        "agriculture-rural"
+      ],
+      "confidence": "medium",
+      "score": 55.0,
+      "priority_score": 40.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-01T03:27:58+00:00",
+      "published_at": "2026-12-01T03:27:58+00:00",
+      "effective_at": "2026-12-01T03:27:58+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "businessline"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.2 >= 1.2",
+        "category: economy-finance (importance 1.2, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (businessline) +1",
+        "source: specialist (businessline) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'tariffs' in title weight 40",
+        "scale: national scope",
+        "recency: breaking (0.2h ago) +8",
+        "category: economy-finance (importance 1.2) +3.6",
+        "geo: national",
+        "dominant event 40, stack 31.6, score 40 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "article_sentences": [
+        "India’s textiles, leather goods and marine products, particularly frozen shrimp, could face significant risks from higher US tariffs if New Delhi and Washington fail to conclude a trade agreement, Mark Linscott, Senior Advisor at the US-India Strategic Partnership Forum, said.",
+        "He also identified certain agricultural products and the toy industry as sectors to watch, noting that these could face higher duties in the absence of an agreement.",
+        "“The sectors I think that would be most likely vulnerable if there is not an agreement would be textiles, leather goods, marine products, frozen shrimp, perhaps some additional agriculture products,” Linscott told ANI.",
+        "He said a large percentage of trade was already excluded from the proposed Section 301 tariffs, either because the goods were covered under separate US trade measures, including Section 232 duties on steel, aluminium and automobiles, or attracted lower.",
+        "Most Favoured Nation (MFN) rates.",
+        "“If India is successful in negotiating even more exceptions, that could be a much better position competitively,” he said.",
+        "The development comes as the US Trade Representative (USTR) proposed tariffs of up to 25 per cent on Indian goods on November 25, following an investigation into structural excess capacity and production in manufacturing sectors.",
+        "It indicated that the rate could be lowered to 17 per cent if India reaches an Agreement on Reciprocal Trade with Washington addressing the findings.",
+        "Linscott said the proposed 25 per cent rate would be significantly higher than duties faced by several competing Asian economies, including Indonesia, Malaysia and Thailand, which were at 18 per cent.",
+        "He said Vietnam could face a rate of 35 per cent, while China could have a rate of 20 per cent under its trade truce with the US.",
+        "Turning to the negotiations, Linscott said the two sides were “closer than they have ever been”, with the US negotiating team, led by Chief Negotiator Brendan Lynch and his deputy, in New Delhi to resolve the remaining issues.",
+        "“It’s very clear what the scope of this agreement will be."
+      ],
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "India’s textiles, leather goods and marine products, particularly frozen shrimp, could face significant risks from higher US tariffs if New Delhi and Washington fail to conclude a trade agreement, Mark Linscott, Senior Advisor at the US-India Strategic Partnership Forum, said.",
+          "He also identified certain agricultural products and the toy industry as sectors to watch, noting that these could face higher duties in the absence of an agreement."
+        ],
+        "body": [
+          "“The sectors I think that would be most likely vulnerable if there is not an agreement would be textiles, leather goods, marine products, frozen shrimp, perhaps some additional agriculture products,” Linscott told ANI.",
+          "He said a large percentage of trade was already excluded from the proposed Section 301 tariffs, either because the goods were covered under separate US trade measures, including Section 232 duties on steel, aluminium and automobiles, or attracted lower.",
+          "Most Favoured Nation (MFN) rates.",
+          "“If India is successful in negotiating even more exceptions, that could be a much better position competitively,” he said.",
+          "The development comes as the US Trade Representative (USTR) proposed tariffs of up to 25 per cent on Indian goods on November 25, following an investigation into structural excess capacity and production in manufacturing sectors.",
+          "It indicated that the rate could be lowered to 17 per cent if India reaches an Agreement on Reciprocal Trade with Washington addressing the findings.",
+          "Linscott said the proposed 25 per cent rate would be significantly higher than duties faced by several competing Asian economies, including Indonesia, Malaysia and Thailand, which were at 18 per cent.",
+          "He said Vietnam could face a rate of 35 per cent, while China could have a rate of 20 per cent under its trade truce with the US."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "He said a large percentage of trade was already excluded from the proposed Section 301 tariffs, either because the goods were covered under separate US trade measures, including Section 232 duties on steel, aluminium and automobiles, or attracted lower.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "dc075fc708d39441423c6a0a:article",
+            "composed": false
+          },
+          {
+            "text": "Linscott said the proposed 25 per cent rate would be significantly higher than duties faced by several competing Asian economies, including Indonesia, Malaysia and Thailand, which were at 18 per cent.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "dc075fc708d39441423c6a0a:article",
+            "composed": false
+          },
+          {
+            "text": "He said Vietnam could face a rate of 35 per cent, while China could have a rate of 20 per cent under its trade truce with the US.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "dc075fc708d39441423c6a0a:article",
+            "composed": false
+          },
+          {
+            "text": "The development comes as the US Trade Representative (USTR) proposed tariffs of up to 25 per cent on Indian goods on November 25, following an investigation into structural excess capacity and production in manufacturing sectors.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "dc075fc708d39441423c6a0a:article",
+            "composed": false
+          }
+        ],
+        "source": "The Hindu BusinessLine",
+        "corroborating": [],
+        "url": "https://www.thehindubusinessline.com/economy/indias-textiles-leather-goods-and-marine-products-face-risks-from-higher-us-tariffs/article71763675.ece"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "article"
+    },
+    {
       "event_id": "c6fc0a4c51609f9459b3b26d",
       "story_id": "c6fc0a4c51609f9459b3b26d",
       "headline": "Indian shares to open muted after November rally; strong GDP growth supports sentiment",
@@ -394,7 +708,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'gdp' in title weight 38",
         "scale: national scope",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.8h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 38, stack 31.6, score 38 -> HIGH"
