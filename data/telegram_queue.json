@@ -1,98 +1,7 @@
 {
-  "generated_at": "2026-12-02T10:04:01.240336+00:00",
+  "generated_at": "2026-12-02T10:12:25.447220+00:00",
   "count": 15,
   "stories": [
-    {
-      "event_id": "fff8525a56d6b818b430d1cc",
-      "story_id": "fff8525a56d6b818b430d1cc",
-      "headline": "COVID-19, seven years on: How a mysterious outbreak in Wuhan became a pandemic that changed the world",
-      "title": "COVID-19, seven years on: How a mysterious outbreak in Wuhan became a pandemic that changed the world",
-      "summary": "Seven years after COVID-19 emerged in Wuhan, the pandemic claimed over seven million lives globally. Early warnings, secrecy, and lockdowns marked its onset, as whistleblower Dr. Li Wenliang faced repression. Despite strict measures, the virus spread rapidly, reshaping the world and leaving lasting impacts.",
-      "url": "https://www.downtoearth.org.in/health/covid-19-seven-years-on-how-a-mysterious-outbreak-in-wuhan-became-a-pandemic-that-changed-the-world",
-      "source": "Down To Earth",
-      "primary_source": false,
-      "tier": 3,
-      "category": "health",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 60.0,
-      "priority_score": 82.0,
-      "priority_level": "IMMEDIATE",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-02T07:21:03+00:00",
-      "published_at": "2026-12-02T07:21:03+00:00",
-      "effective_at": "2026-12-02T07:21:03.820000+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "downtoearth": {
-          "kind": "independent",
-          "source_ids": [
-            "downtoearth"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "major: significance event 'pandemic'",
-        "major: significance event 'pandemic'",
-        "category: health (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (downtoearth) +1",
-        "source: specialist (downtoearth) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'pandemic' in title weight 82",
-        "event term: 'pandemic' in summary weight 49.2",
-        "scale: national scope",
-        "recency: breaking (2.7h ago) +8",
-        "category: health (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 82, stack 45, score 82 -> IMMEDIATE"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "Seven years after COVID-19 emerged in Wuhan, the pandemic claimed over seven million lives globally.",
-          "Early warnings, secrecy, and lockdowns marked its onset, as whistleblower Dr. Li Wenliang faced repression."
-        ],
-        "body": [
-          "Despite strict measures, the virus spread rapidly, reshaping the world and leaving lasting impacts."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Wuhan"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Seven years after COVID-19 emerged in Wuhan, the pandemic claimed over seven million lives globally.",
-            "source": "Down To Earth",
-            "item_id": "fff8525a56d6b818b430d1cc",
-            "composed": false
-          },
-          {
-            "text": "Despite strict measures, the virus spread rapidly, reshaping the world and leaving lasting impacts.",
-            "source": "Down To Earth",
-            "item_id": "fff8525a56d6b818b430d1cc",
-            "composed": false
-          }
-        ],
-        "source": "Down To Earth",
-        "corroborating": [],
-        "url": "https://www.downtoearth.org.in/health/covid-19-seven-years-on-how-a-mysterious-outbreak-in-wuhan-became-a-pandemic-that-changed-the-world"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "rss"
-    },
     {
       "event_id": "20f35df41dbfbde0c381e00d",
       "story_id": "20f35df41dbfbde0c381e00d",
@@ -105,7 +14,7 @@
       "tier": 2,
       "category": "international-affairs",
       "secondary_categories": [],
-      "confidence": "medium",
+      "confidence": "high",
       "score": 94.0,
       "priority_score": 82.0,
       "priority_level": "IMMEDIATE",
@@ -113,12 +22,19 @@
       "event_time": "2026-12-02T06:22:25+00:00",
       "published_at": "2026-12-02T06:22:25+00:00",
       "effective_at": "2026-12-02T06:22:25+00:00",
-      "independent_source_groups": 1,
+      "independent_source_groups": 2,
       "source_groups": {
         "thehindu": {
           "kind": "independent",
           "source_ids": [
             "the-hindu"
+          ],
+          "count": 1
+        },
+        "sentinel-assam": {
+          "kind": "independent",
+          "source_ids": [
+            "sentinel-assam"
           ],
           "count": 1
         }
@@ -127,17 +43,19 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
+        "major: corroborated by 2 independent sources",
         "major: category importance 1.1 >= 1.1",
         "category: international-affairs (importance 1.1, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
         "source: tier 2 (the-hindu) +2",
-        "corroboration: single independent source -> medium confidence",
+        "source: event has 2 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
         "event term: 'war' in title weight 82",
         "scale: national scope",
-        "recency: fresh (3.7h ago) +4",
+        "recency: fresh (3.8h ago) +4",
         "category: international-affairs (importance 1.1) +2.4",
         "geo: national",
-        "dominant event 82, stack 22.4, score 82 -> IMMEDIATE"
+        "dominant event 82, stack 28.4, score 82 -> IMMEDIATE"
       ],
       "geo_scope": "national",
       "state": null,
@@ -211,6 +129,97 @@
       "enrichment": "article"
     },
     {
+      "event_id": "fff8525a56d6b818b430d1cc",
+      "story_id": "fff8525a56d6b818b430d1cc",
+      "headline": "COVID-19, seven years on: How a mysterious outbreak in Wuhan became a pandemic that changed the world",
+      "title": "COVID-19, seven years on: How a mysterious outbreak in Wuhan became a pandemic that changed the world",
+      "summary": "Seven years after COVID-19 emerged in Wuhan, the pandemic claimed over seven million lives globally. Early warnings, secrecy, and lockdowns marked its onset, as whistleblower Dr. Li Wenliang faced repression. Despite strict measures, the virus spread rapidly, reshaping the world and leaving lasting impacts.",
+      "url": "https://www.downtoearth.org.in/health/covid-19-seven-years-on-how-a-mysterious-outbreak-in-wuhan-became-a-pandemic-that-changed-the-world",
+      "source": "Down To Earth",
+      "primary_source": false,
+      "tier": 3,
+      "category": "health",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 60.0,
+      "priority_score": 82.0,
+      "priority_level": "IMMEDIATE",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-02T07:21:03+00:00",
+      "published_at": "2026-12-02T07:21:03+00:00",
+      "effective_at": "2026-12-02T07:21:03.820000+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "downtoearth": {
+          "kind": "independent",
+          "source_ids": [
+            "downtoearth"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.1 >= 1.1",
+        "major: significance event 'pandemic'",
+        "major: significance event 'pandemic'",
+        "category: health (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (downtoearth) +1",
+        "source: specialist (downtoearth) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'pandemic' in title weight 82",
+        "event term: 'pandemic' in summary weight 49.2",
+        "scale: national scope",
+        "recency: breaking (2.9h ago) +8",
+        "category: health (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 82, stack 45, score 82 -> IMMEDIATE"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "Seven years after COVID-19 emerged in Wuhan, the pandemic claimed over seven million lives globally.",
+          "Early warnings, secrecy, and lockdowns marked its onset, as whistleblower Dr. Li Wenliang faced repression."
+        ],
+        "body": [
+          "Despite strict measures, the virus spread rapidly, reshaping the world and leaving lasting impacts."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Wuhan"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Seven years after COVID-19 emerged in Wuhan, the pandemic claimed over seven million lives globally.",
+            "source": "Down To Earth",
+            "item_id": "fff8525a56d6b818b430d1cc",
+            "composed": false
+          },
+          {
+            "text": "Despite strict measures, the virus spread rapidly, reshaping the world and leaving lasting impacts.",
+            "source": "Down To Earth",
+            "item_id": "fff8525a56d6b818b430d1cc",
+            "composed": false
+          }
+        ],
+        "source": "Down To Earth",
+        "corroborating": [],
+        "url": "https://www.downtoearth.org.in/health/covid-19-seven-years-on-how-a-mysterious-outbreak-in-wuhan-became-a-pandemic-that-changed-the-world"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
       "event_id": "7d2e8a9164918e2d9a5d60ca",
       "story_id": "7d2e8a9164918e2d9a5d60ca",
       "headline": "CM Vijay to move Supreme Court against order dismissing his plea to reject election petition, Madras HC told",
@@ -257,7 +266,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'election' in summary weight 34.8",
         "scale: national scope",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 58, stack 45, score 58 -> HIGH"
@@ -376,7 +385,7 @@
         "event term: 'election' in title weight 58",
         "event term: 'election' in summary weight 34.8",
         "scale: state scope (tamil nadu)",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 58, stack 44.4, score 58 -> HIGH"
@@ -483,7 +492,7 @@
         "event term: 'gdp' in summary weight 22.8",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (0.3h ago) +8",
+        "recency: breaking (0.4h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 49.2, stack 45, score 49.2 -> HIGH"
@@ -641,7 +650,7 @@
         "event term: 'appointed' in title weight 36",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (2.5h ago) +8",
+        "recency: breaking (2.6h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -765,7 +774,7 @@
         "event term: 'nationwide strike' in title weight 44",
         "event term: 'nationwide strike' in summary weight 26.4",
         "scale: state scope (delhi)",
-        "recency: breaking (1.3h ago) +8",
+        "recency: breaking (1.4h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -875,7 +884,7 @@
         "event term: 'gdp' in summary weight 22.8",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (2.9h ago) +8",
+        "recency: fresh (3.0h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -1003,7 +1012,7 @@
         "event term: 'tariff' in summary weight 24",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (4.3h ago) +4",
+        "recency: fresh (4.4h ago) +4",
         "category: business-industry (importance 1) +1.2",
         "geo: national",
         "dominant event 25.2, stack 45, score 45 -> HIGH"
@@ -1214,7 +1223,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: fresh (5.3h ago) +4",
+        "recency: fresh (5.5h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1300,7 +1309,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.7h ago) +8",
+        "recency: breaking (0.8h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1417,7 +1426,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (3.5h ago) +4",
+        "recency: fresh (3.6h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1526,7 +1535,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (4.6h ago) +4",
+        "recency: fresh (4.7h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1635,7 +1644,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (5.4h ago) +4",
+        "recency: fresh (5.6h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1755,7 +1764,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'monetary policy' in title weight 40",
         "scale: national scope",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.3h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 27.6, score 40 -> HIGH"
@@ -1777,7 +1786,7 @@
         "\"Given the broad-based inflationary pressures being experienced from heightened food inflation and the CPI prints coming beyond the upper tolerance band of 6 per cent, it is likely to make the MPC make another modest policy rate increase of 25 bps,\" he said.",
         "The risk of a higher policy rate increase is currently low owing to recent strengthening of the rupee, Banerjee added."
       ],
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "Mumbai: The Reserve Bank's Monetary Policy Committee (MPC) began its three-day meeting on Wednesday, with experts expecting the central bank is likely to raise its benchmark repo rate by at least 25 basis points amid elevated inflation.",
@@ -1825,7 +1834,7 @@
         "url": "https://english.mathrubhumi.com/news/money/rbi-monetary-policy-review-repo-rate-hike-likely-ptilpi81g6o"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
       "enrichment": "article"
     }
   ]
