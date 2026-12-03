@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T14:52:07.397157+00:00",
-  "count": 17,
+  "generated_at": "2026-12-03T15:02:52.025307+00:00",
+  "count": 16,
   "stories": [
     {
       "event_id": "ce3e4284c8a6a38de863b56b",
@@ -49,7 +49,7 @@
         "event term: 'terror attack' in title weight 84",
         "event term: 'terror attack' in summary weight 50.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: fresh (4.6h ago) +4",
+        "recency: fresh (4.8h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national significance (local/state event)",
         "dominant event 84, stack 41.8, score 84 -> IMMEDIATE"
@@ -126,7 +126,7 @@
         "defence-security",
         "education"
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "score": 100.0,
       "priority_score": 64.0,
       "priority_level": "URGENT",
@@ -139,13 +139,12 @@
         "pti": {
           "kind": "wire",
           "source_ids": [
-            "deccan-chronicle",
             "greater-kashmir"
           ],
-          "count": 2
+          "count": 1
         }
       },
-      "is_wire_echo": true,
+      "is_wire_echo": false,
       "status": "queued",
       "reasons": [
         "major: geo national significance",
@@ -162,14 +161,13 @@
         "category: weather-disasters (importance 1.4, urgent=True)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
         "source: tier 2 (greater-kashmir) +2",
-        "source: event has 2 copies, primary source counted once",
-        "corroboration: wire echo (pti) -> no independent boost",
+        "corroboration: single independent source -> medium confidence",
         "event term: 'flood' in title weight 64",
         "event term: 'flood' in summary weight 38.4",
         "event term: 'floods' in summary weight 38.4",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: national scope",
-        "recency: fresh (3.9h ago) +4",
+        "recency: fresh (4.1h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 64, stack 45, score 64 -> URGENT"
@@ -281,7 +279,7 @@
         "event term: 'election' in title weight 58",
         "event term: 'election' in summary weight 34.8",
         "scale: state scope (andhra pradesh)",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.4h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 58, stack 44.4, score 58 -> HIGH"
@@ -299,7 +297,7 @@
         "Gram panchayat elections were conducted in three phases on November 26 and 29, and on December 2, with results declared on the respective polling days.",
         "The repolling ordered at 12 polling stations covering three gram panchayats in the third phase was also completed on Thursday, paving the way for the withdrawal of the MCC."
       ],
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "The State Election Commission has lifted the Model Code of Conduct (MCC) across Andhra Pradesh with effect from 1 p.m. on Thursday following completion of the second ordinary elections to the rural and urban local bodies.",
@@ -352,7 +350,7 @@
         "url": "https://www.thehindu.com/news/national/andhra-pradesh/state-election-commission-lifts-model-code-of-conduct-across-andhra-pradesh/article71772682.ece"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
       "enrichment": "article"
     },
     {
@@ -403,7 +401,7 @@
         "event term: 'election' in title weight 58",
         "event term: 'election' in summary weight 34.8",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.8h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 58, stack 44.4, score 58 -> HIGH"
@@ -491,7 +489,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'election' in title weight 58",
         "scale: state scope (punjab)",
-        "recency: fresh (3.2h ago) +4",
+        "recency: fresh (3.4h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 58, stack 16.4, score 58 -> HIGH"
@@ -612,7 +610,7 @@
         "event term: 'gdp' in summary weight 22.8",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (1.4h ago) +8",
+        "recency: breaking (1.6h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 49.2, stack 45, score 49.2 -> HIGH"
@@ -740,7 +738,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in summary weight 49.2",
         "scale: national scope",
-        "recency: fresh (3.5h ago) +4",
+        "recency: fresh (3.7h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 49.2, stack 24.8, score 49.2 -> HIGH"
@@ -802,139 +800,6 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "ebbbb0a57446c1f3a5de00ef",
-      "story_id": "ebbbb0a57446c1f3a5de00ef",
-      "headline": "India-Canada deal could double bilateral trade",
-      "title": "India-Canada deal could double bilateral trade",
-      "summary": "The proposed trade agreement between India and Canada could help double bilateral trade to $70 billion by 2030 by creating new opportunities for deeper economic cooperation, Canada's Minister of International Trade Maninder Sidhu said on Thursday.Ahead of his two-day visit to Mumbai and New Delhi, he said, \"India and the United Arab Emirates are two of the most dynamic markets in the world, with economies collectively worth over USD 6 trillion, and Canadian businesses are ready to grow there.\"His visit is set to take forward negotiations for the proposed Comprehensive Economic Partnership Agreement (CEPA).Following his India visit, the Canadian minister will travel to the United Arab Emirates (UAE).\"This week, I'll be in both countries to open more doors for our businesses and help drive more investment in Canada. With India, our seventh round of negotiations brings us closer to a CEPA that would give Canadian businesses greater access to over 1.4 billion consumers and help double our bilateral trade to USD 70 billion by 2030,\" he added.According to a Canadian government readout, Sidhu will interact with Indian and Canadian businesses in Mumbai and Delhi to strengthen commercial partnerships.He is also scheduled to meet Commerce Minister Piyush Goyal to push forward negotiations, with both countries aiming to conclude the CEPA by the end of this year.Three days ago, Commerce Secretary Rajesh Agrawal said discussions on the proposed free trade agreement between the two countries had reached an advanced stage.India and Canada concluded the sixth round of CEPA negotiations on November 20. Discussions covered several key areas, including trade in goods and services, rules of origin, trade remedies, intellectual property and investment promotion.The proposed agreement is expected to create fresh opportunities for trade and investment, strengthen diversified and resilient supply chains, and deepen economic ties between the two countries.Bilateral trade between India and Canada in goods and services stood at around $30 billion in 2025. Both countries believe there is considerable scope to expand their trade and investment partnership.India-Canada ties improveRelations between the two countries have improved after deteriorating sharply in 2023, when then Canadian Prime Minister Justin Trudeau alleged a potential Indian link to the killing of Sikh separatist Hardeep Singh Nijjar.India rejected the allegation as \"absurd\". In October 2024, New Delhi recalled its high commissioner Sanjay Kumar Verma and five other diplomats after Ottawa sought to link them to the Nijjar case. India also expelled an equal number of Canadian diplomats.Relations began to recover following Liberal Party leader Mark Carney's victory in the parliamentary election in April last year. Subsequently, both countries appointed high commissioners to each other's capitals and agreed to revive several bilateral mechanisms to advance cooperation across different sectors.The relationship gained further momentum following Canadian Prime Minister Carney's visit to India in March.Sidhu's UAE visitDuring his UAE visit, Sidhu is set to participate in Abu Dhabi Finance Week as part of Canada's efforts to diversify trade and advance investment priorities in high-growth sectors, including infrastructure, energy, critical minerals and artificial intelligence.The visit follows the Crown Prince of Abu Dhabi's visit to Canada and the signing of the Canada-UAE CEPA in October 2026.Concluded in a record 47 days, the agreement will reduce or eliminate tariffs on more than 99% of Canada's existing exports to the UAE once fully implemented.",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-could-double-bilateral-trade-to-70-billion-by-2030-canadian-minister-sidhu/articleshow/136419237.cms",
-      "source": "The Economic Times",
-      "primary_source": false,
-      "tier": 3,
-      "category": "business-industry",
-      "secondary_categories": [
-        "national-politics",
-        "economy-finance",
-        "international-affairs",
-        "technology-digital",
-        "transport-infrastructure",
-        "energy-environment"
-      ],
-      "confidence": "medium",
-      "score": 100.0,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-03T13:55:25+00:00",
-      "published_at": "2026-12-03T13:55:25+00:00",
-      "effective_at": "2026-12-03T13:55:25+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "indiatimes": {
-          "kind": "independent",
-          "source_ids": [
-            "economic-times"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: significance event 'election'",
-        "category: business-industry (importance 1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (economic-times) +1",
-        "source: specialist (economic-times) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'election' in summary weight 34.8",
-        "event term: 'tariffs' in summary weight 24",
-        "event term: 'appointed' in summary weight 21.6",
-        "scale: national scope",
-        "scale: multi-state (2 states)",
-        "recency: breaking (0.9h ago) +8",
-        "category: business-industry (importance 1) +1.2",
-        "geo: national",
-        "dominant event 34.8, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "The proposed trade agreement between India and Canada could help double bilateral trade to $70 billion by 2030 by creating new opportunities for deeper economic cooperation, Canada's Minister of International Trade Maninder Sidhu said on Thursday.",
-          "Ahead of his two-day visit to Mumbai and New Delhi, he said, \"India and the United Arab Emirates are two of the most dynamic markets in the world, with economies collectively worth over USD 6 trillion, and Canadian businesses are ready to grow there.\" His visit is set to take forward negotiations for the proposed Comprehensive Economic Partnership Agreement (CEPA)."
-        ],
-        "body": [
-          "Following his India visit, the Canadian minister will travel to the United Arab Emirates (UAE).\" This week, I'll be in both countries to open more doors for our businesses and help drive more investment in Canada.",
-          "With India, our seventh round of negotiations brings us closer to a CEPA that would give Canadian businesses greater access to over 1.4 billion consumers and help double our bilateral trade to USD 70 billion by 2030,\" he added.",
-          "According to a Canadian government readout, Sidhu will interact with Indian and Canadian businesses in Mumbai and Delhi to strengthen commercial partnerships.",
-          "He is also scheduled to meet Commerce Minister Piyush Goyal to push forward negotiations, with both countries aiming to conclude the CEPA by the end of this year.",
-          "Three days ago, Commerce Secretary Rajesh Agrawal said discussions on the proposed free trade agreement between the two countries had reached an advanced stage.",
-          "India and Canada concluded the sixth round of CEPA negotiations on November 20.",
-          "Discussions covered several key areas, including trade in goods and services, rules of origin, trade remedies, intellectual property and investment promotion.",
-          "Both countries believe there is considerable scope to expand their trade and investment partnership.",
-          "India-Canada ties improveRelations between the two countries have improved after deteriorating sharply in 2023, when then Canadian Prime Minister Justin Trudeau alleged a potential Indian link to the killing of Sikh separatist Hardeep Singh Nijjar.",
-          "India rejected the allegation as \"absurd\".",
-          "In October 2024, New Delhi recalled its high commissioner Sanjay Kumar Verma and five other diplomats after Ottawa sought to link them to the Nijjar case.",
-          "India also expelled an equal number of Canadian diplomats.",
-          "Relations began to recover following Liberal Party leader Mark Carney's victory in the parliamentary election in April last year.",
-          "Subsequently, both countries appointed high commissioners to each other's capitals and agreed to revive several bilateral mechanisms to advance cooperation across different sectors.",
-          "The relationship gained further momentum following Canadian Prime Minister Carney's visit to India in March.",
-          "Sidhu's UAE visit.",
-          "During his UAE visit, Sidhu is set to participate in Abu Dhabi Finance Week as part of Canada's efforts to diversify trade and advance investment priorities in high-growth sectors, including infrastructure, energy, critical minerals and artificial intelligence.",
-          "The visit follows the Crown Prince of Abu Dhabi's visit to Canada and the signing of the Canada-UAE CEPA in October 2026.",
-          "Concluded in a record 47 days, the agreement will reduce or eliminate tariffs on more than 99% of Canada's existing exports to the UAE once fully implemented."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Canada"
-          },
-          {
-            "icon": "➡️",
-            "label": "Next",
-            "text": "The proposed agreement is expected to create fresh opportunities for trade and investment, strengthen diversified and resilient supply chains, and deepen economic ties between the two countries."
-          }
-        ],
-        "sentences": [
-          {
-            "text": "The visit follows the Crown Prince of Abu Dhabi's visit to Canada and the signing of the Canada-UAE CEPA in October 2026.",
-            "source": "The Economic Times",
-            "item_id": "ebbbb0a57446c1f3a5de00ef",
-            "composed": false
-          },
-          {
-            "text": "The proposed trade agreement between India and Canada could help double bilateral trade to $70 billion by 2030 by creating new opportunities for deeper economic cooperation, Canada's Minister of International Trade Maninder Sidhu said on Thursday.",
-            "source": "The Economic Times",
-            "item_id": "ebbbb0a57446c1f3a5de00ef",
-            "composed": false
-          },
-          {
-            "text": "The relationship gained further momentum following Canadian Prime Minister Carney's visit to India in March.",
-            "source": "The Economic Times",
-            "item_id": "ebbbb0a57446c1f3a5de00ef",
-            "composed": false
-          },
-          {
-            "text": "India and Canada concluded the sixth round of CEPA negotiations on November 20.",
-            "source": "The Economic Times",
-            "item_id": "ebbbb0a57446c1f3a5de00ef",
-            "composed": false
-          }
-        ],
-        "source": "The Economic Times",
-        "corroborating": [],
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-could-double-bilateral-trade-to-70-billion-by-2030-canadian-minister-sidhu/articleshow/136419237.cms"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "rss"
-    },
-    {
       "event_id": "20b0b27fc14a041f5e16cf62",
       "story_id": "20b0b27fc14a041f5e16cf62",
       "headline": "How Jio, Airtel and Vodafone Idea can make more money without hiking tariffs",
@@ -979,7 +844,7 @@
         "event term: 'tariffs' in title weight 40",
         "event term: 'tariff' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (3.2h ago) +4",
+        "recency: fresh (3.4h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -1104,7 +969,7 @@
         "event term: 'cabinet approves' in summary weight 26.4",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: fresh (3.7h ago) +4",
+        "recency: fresh (3.9h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1229,7 +1094,7 @@
         "event term: 'tariff' in summary weight 24",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (4.9h ago) +4",
+        "recency: fresh (5.1h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -1316,7 +1181,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (3.3h ago) +4",
+        "recency: fresh (3.5h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 22.4, score 44 -> HIGH"
@@ -1433,7 +1298,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (4.9h ago) +4",
+        "recency: fresh (5.1h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1559,7 +1424,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'parliament clears' in title weight 42",
         "scale: national scope",
-        "recency: breaking (1.2h ago) +8",
+        "recency: breaking (1.4h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 42, stack 30.4, score 42 -> HIGH"
@@ -1674,7 +1539,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'parliament clears' in title weight 42",
         "scale: national scope",
-        "recency: fresh (3.8h ago) +4",
+        "recency: fresh (3.9h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 42, stack 26.4, score 42 -> HIGH"
@@ -1789,7 +1654,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'takeover' in title weight 42",
         "scale: state scope (kerala)",
-        "recency: fresh (4.9h ago) +4",
+        "recency: fresh (5.1h ago) +4",
         "category: business-industry (importance 1) +1.2",
         "geo: national significance (local/state event)",
         "dominant event 42, stack 15.2, score 42 -> HIGH"
@@ -1917,7 +1782,7 @@
         "event term: 'election results' in summary weight 38.4",
         "event term: 'election' in summary weight 34.8",
         "scale: state scope (assam)",
-        "recency: fresh (3.5h ago) +4",
+        "recency: fresh (3.7h ago) +4",
         "category: technology-digital (importance 1) +1.2",
         "geo: national significance (local/state event)",
         "dominant event 38.4, stack 39.2, score 39.2 -> HIGH"
