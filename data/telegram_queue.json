@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T09:42:15.144130+00:00",
-  "count": 13,
+  "generated_at": "2026-12-03T09:52:34.691837+00:00",
+  "count": 12,
   "stories": [
     {
       "event_id": "8ffe3d760698edda38a920e6",
@@ -58,7 +58,7 @@
         "event term: 'terror attack' in title weight 84",
         "event term: 'terror attack' in summary weight 50.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: fresh (6.2h ago) +4",
+        "recency: fresh (6.4h ago) +4",
         "category: crime-public-safety (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 84, stack 45, score 84 -> IMMEDIATE"
@@ -176,7 +176,7 @@
         "event term: 'flood' in summary weight 38.4",
         "event term: 'floods' in summary weight 38.4",
         "scale: national scope",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 64, stack 45, score 64 -> URGENT"
@@ -275,7 +275,7 @@
         "event term: 'election results' in title weight 64",
         "event term: 'election' in title weight 58",
         "scale: state scope (assam)",
-        "recency: fresh (4.7h ago) +4",
+        "recency: fresh (4.9h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 64, stack 39.4, score 64 -> URGENT"
@@ -395,7 +395,7 @@
         "event term: 'election' in title weight 58",
         "event term: 'election' in summary weight 34.8",
         "scale: national scope",
-        "recency: breaking (0.9h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 58, stack 45, score 58 -> HIGH"
@@ -481,7 +481,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: fresh (3.2h ago) +4",
+        "recency: fresh (3.4h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -560,7 +560,7 @@
       "tier": 2,
       "category": "economy-finance",
       "secondary_categories": [],
-      "confidence": "low",
+      "confidence": "medium",
       "score": 64.0,
       "priority_score": 45.0,
       "priority_level": "HIGH",
@@ -573,13 +573,12 @@
         "ians": {
           "kind": "wire",
           "source_ids": [
-            "hans-india",
             "telangana-today"
           ],
-          "count": 2
+          "count": 1
         }
       },
-      "is_wire_echo": true,
+      "is_wire_echo": false,
       "status": "queued",
       "reasons": [
         "major: geo national significance",
@@ -587,13 +586,12 @@
         "category: economy-finance (importance 1.2, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
         "source: tier 2 (telangana-today) +2",
-        "source: event has 2 copies, primary source counted once",
-        "corroboration: wire echo (ians) -> no independent boost",
+        "corroboration: single independent source -> medium confidence",
         "event term: 'inflation' in title weight 36",
         "event term: 'repo rate' in summary weight 25.2",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: fresh (5.6h ago) +4",
+        "recency: fresh (5.7h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -665,6 +663,108 @@
       "enrichment": "article"
     },
     {
+      "event_id": "7258c0c96c5922362b382b37",
+      "story_id": "7258c0c96c5922362b382b37",
+      "headline": "Supreme Court refuses to entertain plea alleging ‘Ramayana’ film distorts Valmiki’s epic",
+      "title": "Supreme Court refuses to entertain plea alleging ‘Ramayana’ film distorts Valmiki’s epic",
+      "summary": "The plea alleged distortion of facts in the movie, arguing that it portrayed several characters and events contrary to the account in Valmiki Ramayana",
+      "url": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece",
+      "source": "The Hindu",
+      "primary_source": false,
+      "tier": 2,
+      "category": "courts-law",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 60.0,
+      "priority_score": 44.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-03T09:42:14+00:00",
+      "published_at": "2026-12-03T09:42:14+00:00",
+      "effective_at": "2026-12-03T09:42:14+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "the-hindu"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.1 >= 1.1",
+        "category: courts-law (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (the-hindu) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'supreme court' in title weight 44",
+        "scale: national scope",
+        "recency: breaking (0.2h ago) +8",
+        "category: courts-law (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 44, stack 26.4, score 44 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "article_sentences": [
+        "The Supreme Court on Thursday (December 3, 2026) dismissed a plea seeking a direction to the Central Board of Film Certification (CBFC) to suspend or revoke the certificate granted to the Hindi film ‘Ramayana: Rise of a Legend’, which was released in theatres on November 5.",
+        "The petition, filed by Manoj Singh Thakur, challenged the certification on the ground that the film distorted facts and portrayed several characters and events in a manner contrary to the Valmiki Ramayana, the Sanskrit epic attributed to the sage Valmiki and regarded as the original text of the Ramayana.",
+        "Appearing before a Bench of Justices Vikram Nath, Sandeep Mehta and Aparesh Kumar Singh, the counsel appearing for the petitioner submitted that the petition listed, in tabular form, nine instances in which the film was in “total contradiction” with the epic.",
+        "“They are claiming that their movie is based on Valmiki Ramayan.",
+        "It will give a wrong message because of what they are doing for commercial purposes.",
+        "They are misusing actual text and distorting facts,” the counsel argued.",
+        "The Bench, however, declined to entertain the petition.",
+        "The plea sought a direction to the Centre and the CBFC to suspend or revoke the certificate.",
+        "Alternatively, it asked for the certification to be re-examined under the Cinematograph Act, 1952 and the relevant guidelines, within a time frame fixed by the court.",
+        "It asked that this be done through a speaking order, passed after hearing both the petitioner and the makers.",
+        "The petitioner also wanted the makers directed to delete scenes and dialogues allegedly contrary to the epic, and to issue a public clarification and apology.",
+        "Failing that, he asked that they be made to carry a clear and prominent disclaimer on all versions, platforms and publicity material."
+      ],
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "The Supreme Court on Thursday (December 3, 2026) dismissed a plea seeking a direction to the Central Board of Film Certification (CBFC) to suspend or revoke the certificate granted to the Hindi film ‘Ramayana: Rise of a Legend’, which was released in theatres on November 5.",
+          "The petition, filed by Manoj Singh Thakur, challenged the certification on the ground that the film distorted facts and portrayed several characters and events in a manner contrary to the Valmiki Ramayana, the Sanskrit epic attributed to the sage Valmiki and regarded as the original text of the Ramayana."
+        ],
+        "body": [
+          "Appearing before a Bench of Justices Vikram Nath, Sandeep Mehta and Aparesh Kumar Singh, the counsel appearing for the petitioner submitted that the petition listed, in tabular form, nine instances in which the film was in “total contradiction” with the epic.",
+          "“They are claiming that their movie is based on Valmiki Ramayan.",
+          "It will give a wrong message because of what they are doing for commercial purposes.",
+          "They are misusing actual text and distorting facts,” the counsel argued.",
+          "The Bench, however, declined to entertain the petition.",
+          "The plea sought a direction to the Centre and the CBFC to suspend or revoke the certificate.",
+          "Alternatively, it asked for the certification to be re-examined under the Cinematograph Act, 1952 and the relevant guidelines, within a time frame fixed by the court.",
+          "It asked that this be done through a speaking order, passed after hearing both the petitioner and the makers."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "The Supreme Court on Thursday (December 3, 2026) dismissed a plea seeking a direction to the Central Board of Film Certification (CBFC) to suspend or revoke the certificate granted to the Hindi film ‘Ramayana: Rise of a Legend’, which was released in theatres on November 5.",
+            "source": "The Hindu",
+            "item_id": "7258c0c96c5922362b382b37:article",
+            "composed": false
+          },
+          {
+            "text": "Alternatively, it asked for the certification to be re-examined under the Cinematograph Act, 1952 and the relevant guidelines, within a time frame fixed by the court.",
+            "source": "The Hindu",
+            "item_id": "7258c0c96c5922362b382b37:article",
+            "composed": false
+          }
+        ],
+        "source": "The Hindu",
+        "corroborating": [],
+        "url": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece"
+      },
+      "group_size": 2,
+      "label": "⚡ JUST IN",
+      "enrichment": "article"
+    },
+    {
       "event_id": "c9be48d5592c4d5d45f86f75",
       "story_id": "c9be48d5592c4d5d45f86f75",
       "headline": "Karnataka Cabinet clears repeal of anti-conversion law, defers decision on cattle slaughter Act",
@@ -702,7 +802,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'cabinet clears' in title weight 44",
         "scale: state scope (karnataka)",
-        "recency: breaking (1.2h ago) +8",
+        "recency: breaking (1.4h ago) +8",
         "geo: state",
         "dominant event 44, stack 16, score 44 -> HIGH",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -827,7 +927,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (1.7h ago) +8",
+        "recency: breaking (1.9h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -889,216 +989,6 @@
       "enrichment": "article"
     },
     {
-      "event_id": "c0ddbdac8d402fb0ed0b83df",
-      "story_id": "c0ddbdac8d402fb0ed0b83df",
-      "headline": "Supreme Court dismisses plea seeking to suspend certification of movie 'Ramayana: Rise of a Legend'",
-      "title": "Supreme Court dismisses plea seeking to suspend certification of movie 'Ramayana: Rise of a Legend'",
-      "summary": "The plea alleged distortion of facts in the movie, arguing that it portrayed several characters and events contrary to the account in Valmiki Ramayana",
-      "url": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece",
-      "source": "The Hindu",
-      "primary_source": false,
-      "tier": 2,
-      "category": "courts-law",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 60.0,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-03T07:43:47+00:00",
-      "published_at": "2026-12-03T07:43:47+00:00",
-      "effective_at": "2026-12-03T07:43:47+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "thehindu": {
-          "kind": "independent",
-          "source_ids": [
-            "the-hindu"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (the-hindu) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "scale: national scope",
-        "recency: breaking (2.0h ago) +8",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 26.4, score 44 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "article_sentences": [
-        "The Supreme Court on Thursday (December 3, 2026) dismissed a plea seeking a direction to the Central Board of Film Certification to suspend or revoke the certification of Ranbir Kapoor-starrer Ramayana: Rise of a Legend.",
-        "The plea, which alleged distortion of facts in the movie, came up for hearing before a bench of Justices Vikram Nath, Sandeep Mehta and Aparesh Kumar Singh.",
-        "During the hearing, counsel appearing for petitioner Manoj Singh Thakur argued that the film portrayed several characters and events contrary to the account in Valmiki Ramayana.",
-        "He alleged that Ravana was depicted as a messiah and Surpanakha as disguising herself as Sita.",
-        "The counsel further claimed that the film contained nine instances that contradicted the Valmiki Ramayana.",
-        "The bench dismissed the plea.",
-        "Ramayana: Part 1, which is titled \"Ramayana: Rise of a Legend\" in overseas markets, is directed by Nitesh Tiwari and produced by Namit Malhotra.",
-        "It brings the epic to the big screen with Ranbir Kapoor as Lord Rama, Sai Pallavi as Sita, and Yash as Ravana.",
-        "The cast includes Sunny Deol, Ravie Dubey, Lara Dutta, Arun Govil, Kajal Aggarwal, Rakul Preet Singh and Vivek Oberoi.",
-        "The film was released in theatres on November 5."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "The Supreme Court on Thursday (December 3, 2026) dismissed a plea seeking a direction to the Central Board of Film Certification to suspend or revoke the certification of Ranbir Kapoor-starrer Ramayana: Rise of a Legend.",
-          "The plea, which alleged distortion of facts in the movie, came up for hearing before a bench of Justices Vikram Nath, Sandeep Mehta and Aparesh Kumar Singh."
-        ],
-        "body": [
-          "During the hearing, counsel appearing for petitioner Manoj Singh Thakur argued that the film portrayed several characters and events contrary to the account in Valmiki Ramayana.",
-          "He alleged that Ravana was depicted as a messiah and Surpanakha as disguising herself as Sita.",
-          "The counsel further claimed that the film contained nine instances that contradicted the Valmiki Ramayana.",
-          "The bench dismissed the plea.",
-          "Ramayana: Part 1, which is titled \"Ramayana: Rise of a Legend\" in overseas markets, is directed by Nitesh Tiwari and produced by Namit Malhotra.",
-          "It brings the epic to the big screen with Ranbir Kapoor as Lord Rama, Sai Pallavi as Sita, and Yash as Ravana.",
-          "The cast includes Sunny Deol, Ravie Dubey, Lara Dutta, Arun Govil, Kajal Aggarwal, Rakul Preet Singh and Vivek Oberoi.",
-          "The film was released in theatres on November 5."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Valmiki Ramayana"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "The Supreme Court on Thursday (December 3, 2026) dismissed a plea seeking a direction to the Central Board of Film Certification to suspend or revoke the certification of Ranbir Kapoor-starrer Ramayana: Rise of a Legend.",
-            "source": "The Hindu",
-            "item_id": "c0ddbdac8d402fb0ed0b83df:article",
-            "composed": false
-          },
-          {
-            "text": "The film was released in theatres on November 5.",
-            "source": "The Hindu",
-            "item_id": "c0ddbdac8d402fb0ed0b83df:article",
-            "composed": false
-          },
-          {
-            "text": "During the hearing, counsel appearing for petitioner Manoj Singh Thakur argued that the film portrayed several characters and events contrary to the account in Valmiki Ramayana.",
-            "source": "The Hindu",
-            "item_id": "c0ddbdac8d402fb0ed0b83df:article",
-            "composed": false
-          },
-          {
-            "text": "Ramayana: Part 1, which is titled \"Ramayana: Rise of a Legend\" in overseas markets, is directed by Nitesh Tiwari and produced by Namit Malhotra.",
-            "source": "The Hindu",
-            "item_id": "c0ddbdac8d402fb0ed0b83df:article",
-            "composed": false
-          }
-        ],
-        "source": "The Hindu",
-        "corroborating": [],
-        "url": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece"
-      },
-      "group_size": 2,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
-      "event_id": "40c4227c7672d8044917623e",
-      "story_id": "40c4227c7672d8044917623e",
-      "headline": "'Congress Misled The Country': PM Modi's Explosive Shah Bano Reference In Rajya Sabha",
-      "title": "'Congress Misled The Country': PM Modi's Explosive Shah Bano Reference In Rajya Sabha",
-      "summary": "Prime Minister Narendra Modi launched a sharp attack on the Congress party in the Rajya Sabha, invoking the Shah Bano case and the Muslim Women (Protection of Rights on Divorce) Act, 1986. Accusing the Congress government of misleading Parliament and the country, PM Modi alleged that the legislation undermined the rights of Muslim women following the Supreme Court's verdict in the Shah Bano case. He also criticised the Congress for opposing the Modi government's legislation against triple talaq, arguing that the party's stance reflected a consistent approach towards women's rights. Linking the 1986 legislation and the triple talaq debate to the Opposition's resistance to the Constitution Amendment Bill, PM Modi expressed hope that the Congress would reconsider its position, adding that he had faith in Leader of the Opposition Mallikarjun Kharge.",
-      "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/congress-misled-the-country-pm-modis-explosive-shah-bano-reference-in-rajya-sabha-570868-2026-12-03",
-      "source": "Business Today",
-      "primary_source": false,
-      "tier": 3,
-      "category": "national-politics",
-      "secondary_categories": [
-        "courts-law"
-      ],
-      "confidence": "medium",
-      "score": 100.0,
-      "priority_score": 43.6,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-03T06:50:36+00:00",
-      "published_at": "2026-12-03T06:50:36+00:00",
-      "effective_at": "2026-12-03T06:50:36+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "indiatoday": {
-          "kind": "independent",
-          "source_ids": [
-            "business-today"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: national-politics (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (business-today) +1",
-        "source: specialist (business-today) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in summary weight 26.4",
-        "event term: 'verdict' in summary weight 13.2",
-        "scale: national scope",
-        "recency: breaking (2.9h ago) +8",
-        "category: national-politics (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 26.4, stack 43.6, score 43.6 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "Prime Minister Narendra Modi launched a sharp attack on the Congress party in the Rajya Sabha, invoking the Shah Bano case and the Muslim Women (Protection of Rights on Divorce) Act, 1986.",
-          "Accusing the Congress government of misleading Parliament and the country, PM Modi alleged that the legislation undermined the rights of Muslim women following the Supreme Court's verdict in the Shah Bano case."
-        ],
-        "body": [
-          "He also criticised the Congress for opposing the Modi government's legislation against triple talaq, arguing that the party's stance reflected a consistent approach towards women's rights.",
-          "Linking the 1986 legislation and the triple talaq debate to the Opposition's resistance to the Constitution Amendment Bill, PM Modi expressed hope that the Congress would reconsider its position, adding that he had faith in Leader of the Opposition Mallikarjun Kharge."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Leader"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Linking the 1986 legislation and the triple talaq debate to the Opposition's resistance to the Constitution Amendment Bill, PM Modi expressed hope that the Congress would reconsider its position, adding that he had faith in Leader of the Opposition Mallikarjun Kharge.",
-            "source": "Business Today",
-            "item_id": "40c4227c7672d8044917623e",
-            "composed": false
-          },
-          {
-            "text": "Prime Minister Narendra Modi launched a sharp attack on the Congress party in the Rajya Sabha, invoking the Shah Bano case and the Muslim Women (Protection of Rights on Divorce) Act, 1986.",
-            "source": "Business Today",
-            "item_id": "40c4227c7672d8044917623e",
-            "composed": false
-          }
-        ],
-        "source": "Business Today",
-        "corroborating": [],
-        "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/congress-misled-the-country-pm-modis-explosive-shah-bano-reference-in-rajya-sabha-570868-2026-12-03"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "rss"
-    },
-    {
       "event_id": "cf20ce7cccf6fa305e9bdb60",
       "story_id": "cf20ce7cccf6fa305e9bdb60",
       "headline": "India’s telecom sector moves beyond tariff hikes to deeper subscriber monetisation: Crisil",
@@ -1142,7 +1032,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariff' in title weight 40",
         "scale: national scope",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 31.6, score 40 -> HIGH"
@@ -1262,7 +1152,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariff' in title weight 40",
         "scale: national scope",
-        "recency: breaking (2.1h ago) +8",
+        "recency: breaking (2.2h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 31.6, score 40 -> HIGH"
@@ -1336,31 +1226,33 @@
       "enrichment": "article"
     },
     {
-      "event_id": "2815807720dabcf85a36576e",
-      "story_id": "2815807720dabcf85a36576e",
-      "headline": "India and US Advance Trade Talks Amid Pressure to Lower Tariffs",
-      "title": "India and US Advance Trade Talks Amid Pressure to Lower Tariffs",
-      "summary": "",
-      "url": "https://www.sentinelassam.com/more-news/national-news/india-and-us-advance-trade-talks-amid-pressure-to-lower-tariffs",
-      "source": "The Sentinel (Assam)",
+      "event_id": "40c4227c7672d8044917623e",
+      "story_id": "40c4227c7672d8044917623e",
+      "headline": "'Congress Misled The Country': PM Modi's Explosive Shah Bano Reference In Rajya Sabha",
+      "title": "'Congress Misled The Country': PM Modi's Explosive Shah Bano Reference In Rajya Sabha",
+      "summary": "Prime Minister Narendra Modi launched a sharp attack on the Congress party in the Rajya Sabha, invoking the Shah Bano case and the Muslim Women (Protection of Rights on Divorce) Act, 1986. Accusing the Congress government of misleading Parliament and the country, PM Modi alleged that the legislation undermined the rights of Muslim women following the Supreme Court's verdict in the Shah Bano case. He also criticised the Congress for opposing the Modi government's legislation against triple talaq, arguing that the party's stance reflected a consistent approach towards women's rights. Linking the 1986 legislation and the triple talaq debate to the Opposition's resistance to the Constitution Amendment Bill, PM Modi expressed hope that the Congress would reconsider its position, adding that he had faith in Leader of the Opposition Mallikarjun Kharge.",
+      "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/congress-misled-the-country-pm-modis-explosive-shah-bano-reference-in-rajya-sabha-570868-2026-12-03",
+      "source": "Business Today",
       "primary_source": false,
       "tier": 3,
-      "category": "economy-finance",
-      "secondary_categories": [],
+      "category": "national-politics",
+      "secondary_categories": [
+        "courts-law"
+      ],
       "confidence": "medium",
-      "score": 55.0,
-      "priority_score": 40.0,
+      "score": 100.0,
+      "priority_score": 39.6,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-03T05:34:03+00:00",
-      "published_at": "2026-12-03T05:34:03+00:00",
-      "effective_at": "2026-12-03T05:34:03.750000+00:00",
+      "event_time": "2026-12-03T06:50:36+00:00",
+      "published_at": "2026-12-03T06:50:36+00:00",
+      "effective_at": "2026-12-03T06:50:36+00:00",
       "independent_source_groups": 1,
       "source_groups": {
-        "sentinel-assam": {
+        "indiatoday": {
           "kind": "independent",
           "source_ids": [
-            "sentinel-assam"
+            "business-today"
           ],
           "count": 1
         }
@@ -1369,81 +1261,61 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
-        "major: category importance 1.2 >= 1.2",
-        "category: economy-finance (importance 1.2, urgent=False)",
+        "major: category importance 1.1 >= 1.1",
+        "category: national-politics (importance 1.1, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (sentinel-assam) +1",
+        "source: tier 3 (business-today) +1",
+        "source: specialist (business-today) +5",
         "corroboration: single independent source -> medium confidence",
-        "event term: 'tariffs' in title weight 40",
+        "event term: 'supreme court' in summary weight 26.4",
+        "event term: 'verdict' in summary weight 13.2",
         "scale: national scope",
-        "recency: fresh (4.1h ago) +4",
-        "category: economy-finance (importance 1.2) +3.6",
+        "recency: fresh (3.0h ago) +4",
+        "category: national-politics (importance 1.1) +2.4",
         "geo: national",
-        "dominant event 40, stack 22.6, score 40 -> HIGH"
+        "dominant event 26.4, stack 39.6, score 39.6 -> HIGH"
       ],
       "geo_scope": "national",
       "state": null,
       "national_significance": true,
-      "article_sentences": [
-        "NEW DELHI: India and the United States on Wednesday concluded another round of negotiations on the proposed bilateral trade agreement (BTA), as New Delhi faces mounting pressure to secure lower tariff rates for its exports and avoid the possibility of higher duties under Washington's manufacturing overcapacity investigations.",
-        "A US delegation led by Brendan Lynch, the chief negotiator for the proposed India-US trade pact, held discussions in New Delhi this week with senior officials from the commerce ministry on the first tranche of the agreement.",
-        "Lynch also met representatives from other government departments, including the Ministry of External Affairs (MEA), on Tuesday as part of the ongoing negotiations.",
-        "The latest round of talks assumes significance as Indian exports could face tariffs of up to 25 per cent if a deal is not concluded, while a successful agreement could help secure a lower tariff rate of 17 per cent for Indian goods entering the US market.",
-        "While details of the discussions were not immediately available, both sides have indicated that negotiations are progressing.",
-        "On Tuesday, MEA spokesperson Randhir Jaiswal said the proposed India-US BTA had reached an advanced stage, adding that New Delhi and Washington were working towards a balanced and mutually beneficial agreement."
-      ],
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "NEW DELHI: India and the United States on Wednesday concluded another round of negotiations on the proposed bilateral trade agreement (BTA), as New Delhi faces mounting pressure to secure lower tariff rates for its exports and avoid the possibility of higher duties under Washington's manufacturing overcapacity investigations.",
-          "A US delegation led by Brendan Lynch, the chief negotiator for the proposed India-US trade pact, held discussions in New Delhi this week with senior officials from the commerce ministry on the first tranche of the agreement."
+          "Prime Minister Narendra Modi launched a sharp attack on the Congress party in the Rajya Sabha, invoking the Shah Bano case and the Muslim Women (Protection of Rights on Divorce) Act, 1986.",
+          "Accusing the Congress government of misleading Parliament and the country, PM Modi alleged that the legislation undermined the rights of Muslim women following the Supreme Court's verdict in the Shah Bano case."
         ],
         "body": [
-          "Lynch also met representatives from other government departments, including the Ministry of External Affairs (MEA), on Tuesday as part of the ongoing negotiations.",
-          "The latest round of talks assumes significance as Indian exports could face tariffs of up to 25 per cent if a deal is not concluded, while a successful agreement could help secure a lower tariff rate of 17 per cent for Indian goods entering the US market.",
-          "While details of the discussions were not immediately available, both sides have indicated that negotiations are progressing.",
-          "On Tuesday, MEA spokesperson Randhir Jaiswal said the proposed India-US BTA had reached an advanced stage, adding that New Delhi and Washington were working towards a balanced and mutually beneficial agreement."
+          "He also criticised the Congress for opposing the Modi government's legislation against triple talaq, arguing that the party's stance reflected a consistent approach towards women's rights.",
+          "Linking the 1986 legislation and the triple talaq debate to the Opposition's resistance to the Constitution Amendment Bill, PM Modi expressed hope that the Congress would reconsider its position, adding that he had faith in Leader of the Opposition Mallikarjun Kharge."
         ],
         "bullets": [
           {
             "icon": "📍",
             "label": "Location",
-            "text": "New Delhi"
+            "text": "Leader"
           }
         ],
         "sentences": [
           {
-            "text": "The latest round of talks assumes significance as Indian exports could face tariffs of up to 25 per cent if a deal is not concluded, while a successful agreement could help secure a lower tariff rate of 17 per cent for Indian goods entering the US market.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "2815807720dabcf85a36576e:article",
+            "text": "Linking the 1986 legislation and the triple talaq debate to the Opposition's resistance to the Constitution Amendment Bill, PM Modi expressed hope that the Congress would reconsider its position, adding that he had faith in Leader of the Opposition Mallikarjun Kharge.",
+            "source": "Business Today",
+            "item_id": "40c4227c7672d8044917623e",
             "composed": false
           },
           {
-            "text": "NEW DELHI: India and the United States on Wednesday concluded another round of negotiations on the proposed bilateral trade agreement (BTA), as New Delhi faces mounting pressure to secure lower tariff rates for its exports and avoid the possibility of higher duties under Washington's manufacturing overcapacity investigations.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "2815807720dabcf85a36576e:article",
-            "composed": false
-          },
-          {
-            "text": "A US delegation led by Brendan Lynch, the chief negotiator for the proposed India-US trade pact, held discussions in New Delhi this week with senior officials from the commerce ministry on the first tranche of the agreement.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "2815807720dabcf85a36576e:article",
-            "composed": false
-          },
-          {
-            "text": "On Tuesday, MEA spokesperson Randhir Jaiswal said the proposed India-US BTA had reached an advanced stage, adding that New Delhi and Washington were working towards a balanced and mutually beneficial agreement.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "2815807720dabcf85a36576e:article",
+            "text": "Prime Minister Narendra Modi launched a sharp attack on the Congress party in the Rajya Sabha, invoking the Shah Bano case and the Muslim Women (Protection of Rights on Divorce) Act, 1986.",
+            "source": "Business Today",
+            "item_id": "40c4227c7672d8044917623e",
             "composed": false
           }
         ],
-        "source": "The Sentinel (Assam)",
+        "source": "Business Today",
         "corroborating": [],
-        "url": "https://www.sentinelassam.com/more-news/national-news/india-and-us-advance-trade-talks-amid-pressure-to-lower-tariffs"
+        "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/congress-misled-the-country-pm-modis-explosive-shah-bano-reference-in-rajya-sabha-570868-2026-12-03"
       },
       "group_size": 1,
       "label": "📰 NEWS",
-      "enrichment": "article"
+      "enrichment": "rss"
     }
   ]
 }
