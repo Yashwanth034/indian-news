@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T06:12:09.387940+00:00",
-  "count": 12,
+  "generated_at": "2026-12-04T06:22:10.875675+00:00",
+  "count": 14,
   "stories": [
     {
       "event_id": "7c10fcc65b2d491d9544c1e8",
@@ -46,7 +46,7 @@
         "event term: 'election results' in title weight 64",
         "event term: 'election' in title weight 58",
         "scale: state scope (assam)",
-        "recency: breaking (2.7h ago) +8",
+        "recency: breaking (2.9h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 64, stack 43.4, score 64 -> URGENT"
@@ -120,6 +120,129 @@
       "enrichment": "article"
     },
     {
+      "event_id": "b519f6e790923e3a834e2569",
+      "story_id": "b519f6e790923e3a834e2569",
+      "headline": "RBI bites the bullet; raises repo rate by 50 bps; hikes growth, inflation forecasts",
+      "title": "RBI bites the bullet; raises repo rate by 50 bps; hikes growth, inflation forecasts",
+      "summary": "In a decisive move to tackle rising inflation, the Reserve Bank of India has increased the policy repo rate by 50 basis points to 6%. This action comes after inflation rates surpassed the critical threshold of 6%. Governor Sanjay Malhotra expressed concerns over the trajectory of the rate hiking cycle due to persistent core inflation issues. In a silver lining, GDP growth forecasts have been adjusted upward to 7.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-bites-the-bullet-raises-repo-rate-by-50-bps-hikes-growth-inflation-forecasts/articleshow/136441198.cms",
+      "source": "Times of India",
+      "primary_source": false,
+      "tier": 2,
+      "category": "economy-finance",
+      "secondary_categories": [],
+      "confidence": "high",
+      "score": 99.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-04T04:15:51+00:00",
+      "published_at": "2026-12-04T05:09:36+00:00",
+      "effective_at": "2026-12-04T05:09:36+00:00",
+      "independent_source_groups": 6,
+      "source_groups": {
+        "network18": {
+          "kind": "independent",
+          "source_ids": [
+            "cnbc-tv18"
+          ],
+          "count": 1
+        },
+        "indiatoday": {
+          "kind": "independent",
+          "source_ids": [
+            "business-today"
+          ],
+          "count": 1
+        },
+        "ht-media": {
+          "kind": "independent",
+          "source_ids": [
+            "mint"
+          ],
+          "count": 1
+        },
+        "indiatimes": {
+          "kind": "independent",
+          "source_ids": [
+            "times-of-india"
+          ],
+          "count": 1
+        },
+        "ians": {
+          "kind": "wire",
+          "source_ids": [
+            "telangana-today"
+          ],
+          "count": 1
+        },
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "the-hindu"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: corroborated by 6 independent sources",
+        "major: category importance 1.2 >= 1.2",
+        "category: economy-finance (importance 1.2, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (times-of-india) +2",
+        "source: event has 6 copies, primary source counted once",
+        "corroboration: 6 independent source groups -> high confidence",
+        "event term: 'repo rate' in title weight 42",
+        "event term: 'inflation' in title weight 36",
+        "event term: 'repo rate' in summary weight 25.2",
+        "event term: 'gdp' in summary weight 22.8",
+        "event term: 'inflation' in summary weight 21.6",
+        "scale: national scope",
+        "recency: breaking (2.1h ago) +8",
+        "category: economy-finance (importance 1.2) +3.6",
+        "geo: national",
+        "dominant event 42, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "In a decisive move to tackle rising inflation, the Reserve Bank of India has increased the policy repo rate by 50 basis points to 6%.",
+          "This action comes after inflation rates surpassed the critical threshold of 6%."
+        ],
+        "body": [
+          "Governor Sanjay Malhotra expressed concerns over the trajectory of the rate hiking cycle due to persistent core inflation issues.",
+          "In a silver lining, GDP growth forecasts have been adjusted upward to 7."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "In a decisive move to tackle rising inflation, the Reserve Bank of India has increased the policy repo rate by 50 basis points to 6%.",
+            "source": "Times of India",
+            "item_id": "b519f6e790923e3a834e2569",
+            "composed": false
+          },
+          {
+            "text": "In a silver lining, GDP growth forecasts have been adjusted upward to 7.",
+            "source": "Times of India",
+            "item_id": "b519f6e790923e3a834e2569",
+            "composed": false
+          }
+        ],
+        "source": "Times of India",
+        "corroborating": [],
+        "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-bites-the-bullet-raises-repo-rate-by-50-bps-hikes-growth-inflation-forecasts/articleshow/136441198.cms"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
       "event_id": "734beda384798980f629e9ad",
       "story_id": "734beda384798980f629e9ad",
       "headline": "Oppose political motives behind delimitation bill: Arjun Singh Raju",
@@ -174,7 +297,7 @@
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
         "scale: multi-state (3 states)",
-        "recency: fresh (9.8h ago) +4",
+        "recency: fresh (9.9h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 34.8, stack 45, score 45 -> HIGH"
@@ -285,7 +408,7 @@
       "event_time": "2026-12-02T09:45:26+00:00",
       "published_at": "2026-12-04T04:57:46+00:00",
       "effective_at": "2026-12-04T04:57:46+00:00",
-      "independent_source_groups": 7,
+      "independent_source_groups": 6,
       "source_groups": {
         "forbes-india": {
           "kind": "independent",
@@ -323,13 +446,6 @@
           ],
           "count": 2
         },
-        "indiatimes": {
-          "kind": "independent",
-          "source_ids": [
-            "times-of-india"
-          ],
-          "count": 1
-        },
         "thehindu": {
           "kind": "independent",
           "source_ids": [
@@ -342,13 +458,13 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
-        "major: corroborated by 7 independent sources",
+        "major: corroborated by 6 independent sources",
         "major: category importance 1.2 >= 1.2",
         "category: economy-finance (importance 1.2, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
         "source: tier 2 (greater-kashmir) +2",
-        "source: event has 11 copies, primary source counted once",
-        "corroboration: 7 independent source groups -> high confidence",
+        "source: event has 10 copies, primary source counted once",
+        "corroboration: 6 independent source groups -> high confidence",
         "event term: 'repo rate' in title weight 42",
         "event term: 'inflation' in title weight 36",
         "event term: 'repo rate' in summary weight 25.2",
@@ -356,7 +472,7 @@
         "event term: 'gdp' in summary weight 22.8",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: 44.4h old, no boost",
+        "recency: 44.6h old, no boost",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -466,7 +582,7 @@
         "event term: 'monetary policy' in summary weight 24",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (1.7h ago) +8",
+        "recency: breaking (1.9h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -549,7 +665,7 @@
         "event term: 'monetary policy' in title weight 40",
         "event term: 'monetary policy' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (2.3h ago) +8",
+        "recency: breaking (2.5h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -678,7 +794,7 @@
         "event term: 'ceasefire' in summary weight 24",
         "event term: 'law passed' in summary weight 25.2",
         "scale: national scope",
-        "recency: fresh (3.0h ago) +4",
+        "recency: fresh (3.2h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -834,7 +950,7 @@
         "event term: 'lac' in summary weight 37.2",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: fresh (4.2h ago) +4",
+        "recency: fresh (4.4h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -946,7 +1062,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.5h ago) +8",
+        "recency: breaking (0.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1047,7 +1163,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.9h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1176,7 +1292,7 @@
         "event term: 'supreme court' in summary weight 26.4",
         "event term: 'final' in summary weight 6",
         "scale: state scope (jammu and kashmir)",
-        "recency: fresh (4.5h ago) +4",
+        "recency: fresh (4.6h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 40.4, score 44 -> HIGH"
@@ -1293,7 +1409,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'parliament clears' in title weight 42",
         "scale: national scope",
-        "recency: breaking (2.8h ago) +8",
+        "recency: breaking (2.9h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 42, stack 30.4, score 42 -> HIGH"
@@ -1413,7 +1529,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: state scope (delhi)",
-        "recency: fresh (3.7h ago) +4",
+        "recency: fresh (3.9h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 34.8, stack 40.4, score 40.4 -> HIGH"
@@ -1463,6 +1579,93 @@
         "source": "Greater Kashmir",
         "corroborating": [],
         "url": "https://www.greaterkashmir.com/national/judicial-passivity-as-dangerous-as-overreach-when-constitutional-limits-threatened-justice-nagarathna-12864497"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
+      "event_id": "64a01b57b53fc40b01bd33f1",
+      "story_id": "64a01b57b53fc40b01bd33f1",
+      "headline": "Daily weather tracker: Heavy snowfall warning in Kashmir; Tamil Nadu and Puducherry face heavy rainfall warnings",
+      "title": "Daily weather tracker: Heavy snowfall warning in Kashmir; Tamil Nadu and Puducherry face heavy rainfall warnings",
+      "summary": "The IMD warns of heavy snowfall in Kashmir and rainfall in Tamil Nadu and Puducherry due to active weather systems. Northern India braces for temperature drops, while gusty winds and thunderstorms are expected in affected regions.",
+      "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-heavy-snowfall-warning-in-kashmir-tamil-nadu-and-puducherry-face-heavy-rainfall-warnings",
+      "source": "Down To Earth",
+      "primary_source": false,
+      "tier": 3,
+      "category": "weather-disasters",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 40.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-04T05:12:35+00:00",
+      "published_at": "2026-12-04T05:12:35+00:00",
+      "effective_at": "2026-12-04T05:12:35.098000+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "downtoearth": {
+          "kind": "independent",
+          "source_ids": [
+            "downtoearth"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (downtoearth) +1",
+        "source: specialist (downtoearth) +5",
+        "corroboration: single independent source -> medium confidence",
+        "scale: national scope",
+        "scale: multi-state (2 states)",
+        "recency: breaking (1.2h ago) +8",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national",
+        "dominant event 0, stack 40, score 40 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "The IMD warns of heavy snowfall in Kashmir and rainfall in Tamil Nadu and Puducherry due to active weather systems.",
+          "Northern India braces for temperature drops, while gusty winds and thunderstorms are expected in affected regions."
+        ],
+        "body": [],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Kashmir"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "The IMD warns of heavy snowfall in Kashmir and rainfall in Tamil Nadu and Puducherry due to active weather systems.",
+            "source": "Down To Earth",
+            "item_id": "64a01b57b53fc40b01bd33f1",
+            "composed": false
+          },
+          {
+            "text": "Northern India braces for temperature drops, while gusty winds and thunderstorms are expected in affected regions.",
+            "source": "Down To Earth",
+            "item_id": "64a01b57b53fc40b01bd33f1",
+            "composed": false
+          }
+        ],
+        "source": "Down To Earth",
+        "corroborating": [],
+        "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-heavy-snowfall-warning-in-kashmir-tamil-nadu-and-puducherry-face-heavy-rainfall-warnings"
       },
       "group_size": 1,
       "label": "📰 NEWS",
