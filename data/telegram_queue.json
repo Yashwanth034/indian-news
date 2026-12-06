@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T17:41:58.684015+00:00",
-  "count": 6,
+  "generated_at": "2026-12-06T17:51:56.004294+00:00",
+  "count": 7,
   "stories": [
     {
       "event_id": "1ec9c199c0014c21508596d2",
@@ -45,7 +45,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'terror attack' in title weight 84",
         "scale: national scope",
-        "recency: fresh (4.3h ago) +4",
+        "recency: fresh (4.5h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 84, stack 24.8, score 84 -> IMMEDIATE"
@@ -119,6 +119,114 @@
       "enrichment": "article"
     },
     {
+      "event_id": "31c81c44dc403f08a1f43b60",
+      "story_id": "31c81c44dc403f08a1f43b60",
+      "headline": "Magnitude 3.5 earthquake hits West Bengal’s Alipurduar, tremors felt across north Bengal",
+      "title": "Magnitude 3.5 earthquake hits West Bengal’s Alipurduar, tremors felt across north Bengal",
+      "summary": "",
+      "url": "https://indianexpress.com/article/cities/kolkata/magnitude-3-5-earthquake-hits-west-bengals-alipurduar-tremors-felt-across-north-bengal-10994325",
+      "source": "The Indian Express",
+      "primary_source": false,
+      "tier": 2,
+      "category": "weather-disasters",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 57.0,
+      "priority_score": 82.0,
+      "priority_level": "IMMEDIATE",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-06T17:03:44+00:00",
+      "published_at": "2026-12-06T17:03:44+00:00",
+      "effective_at": "2026-12-06T17:03:44+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "indian-express": {
+          "kind": "independent",
+          "source_ids": [
+            "indian-express"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'earthquake'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (indian-express) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'earthquake' in title weight 82",
+        "scale: state scope (west bengal)",
+        "recency: breaking (0.8h ago) +8",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national significance (local/state event)",
+        "dominant event 82, stack 24, score 82 -> IMMEDIATE"
+      ],
+      "geo_scope": "state",
+      "state": "west bengal",
+      "national_significance": true,
+      "article_sentences": [
+        "The tremor followed a magnitude 3.0 earthquake in neighbouring Assam’s Kokrajhar, across the state border, at 3.02 pm on December 5.",
+        "A magnitude 2.5 earthquake was also recorded in Bhutan on December 2.",
+        "An earthquake of magnitude 3.5 struck West Bengal’s Alipurduar at 5.18 pm on Sunday, with tremors felt in the district and across north Bengal.",
+        "The epicentre was located in Alipurduar, roughly 96 km east-southeast of Siliguri."
+      ],
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "The tremor followed a magnitude 3.0 earthquake in neighbouring Assam’s Kokrajhar, across the state border, at 3.02 pm on December 5.",
+          "A magnitude 2.5 earthquake was also recorded in Bhutan on December 2."
+        ],
+        "body": [
+          "An earthquake of magnitude 3.5 struck West Bengal’s Alipurduar at 5.18 pm on Sunday, with tremors felt in the district and across north Bengal.",
+          "The epicentre was located in Alipurduar, roughly 96 km east-southeast of Siliguri."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Bhutan"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "A magnitude 2.5 earthquake was also recorded in Bhutan on December 2.",
+            "source": "The Indian Express",
+            "item_id": "31c81c44dc403f08a1f43b60:article",
+            "composed": false
+          },
+          {
+            "text": "The tremor followed a magnitude 3.0 earthquake in neighbouring Assam’s Kokrajhar, across the state border, at 3.02 pm on December 5.",
+            "source": "The Indian Express",
+            "item_id": "31c81c44dc403f08a1f43b60:article",
+            "composed": false
+          },
+          {
+            "text": "An earthquake of magnitude 3.5 struck West Bengal’s Alipurduar at 5.18 pm on Sunday, with tremors felt in the district and across north Bengal.",
+            "source": "The Indian Express",
+            "item_id": "31c81c44dc403f08a1f43b60:article",
+            "composed": false
+          },
+          {
+            "text": "The epicentre was located in Alipurduar, roughly 96 km east-southeast of Siliguri.",
+            "source": "The Indian Express",
+            "item_id": "31c81c44dc403f08a1f43b60:article",
+            "composed": false
+          }
+        ],
+        "source": "The Indian Express",
+        "corroborating": [],
+        "url": "https://indianexpress.com/article/cities/kolkata/magnitude-3-5-earthquake-hits-west-bengals-alipurduar-tremors-felt-across-north-bengal-10994325"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "article"
+    },
+    {
       "event_id": "609fc3525b41cdf19f8a0f0c",
       "story_id": "609fc3525b41cdf19f8a0f0c",
       "headline": "Mamata Banerjee moves Supreme Court against law excluding CJI from Election Commissioner selection panel",
@@ -172,7 +280,7 @@
         "event term: 'election' in title weight 58",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (4.0h ago) +4",
+        "recency: fresh (4.1h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 58, stack 45, score 58 -> HIGH"
@@ -288,7 +396,7 @@
         "event term: 'earthquake' in summary weight 49.2",
         "scale: national scope",
         "scale: multi-state (3 states)",
-        "recency: breaking (1.8h ago) +8",
+        "recency: breaking (1.9h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 49.2, stack 36, score 49.2 -> HIGH"
@@ -399,7 +507,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in summary weight 49.2",
         "scale: national scope",
-        "recency: breaking (2.0h ago) +8",
+        "recency: breaking (2.2h ago) +8",
         "geo: national",
         "dominant event 49.2, stack 24, score 49.2 -> HIGH",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -473,33 +581,31 @@
       "enrichment": "article"
     },
     {
-      "event_id": "ef81bbe532fb1071e32df7d2",
-      "story_id": "ef81bbe532fb1071e32df7d2",
-      "headline": "PM Modi’s 2026 Wrapped: 7.9% GDP growth, India-EU trade deal",
-      "title": "PM Modi’s 2026 Wrapped: 7.9% GDP growth, India-EU trade deal",
-      "summary": "He highlighted a range of domestic achievements and international engagements over the past year, powered by a 7.9% GDP growth rate recorded in the second quarter of the 2026-27 fiscal year",
-      "url": "https://www.thehindubusinessline.com/economy/pm-modis-2026-wrapped-79-gdp-growth-india-eu-trade-deal/article71783547.ece",
-      "source": "The Hindu BusinessLine",
+      "event_id": "e8a7665dc606954ad8d80503",
+      "story_id": "e8a7665dc606954ad8d80503",
+      "headline": "Ladakh delivers bold message at ballot box: Only concrete steps, not cosmetics, will work in Union Territory",
+      "title": "Ladakh delivers bold message at ballot box: Only concrete steps, not cosmetics, will work in Union Territory",
+      "summary": "More than the victory of the Congress, the election results showed that the region, otherwise split along Buddhist and Muslim identities, have unified and voted in one pattern",
+      "url": "https://www.thehindu.com/news/national/ladakh/ladakh-delivers-bold-message-at-ballot-boxonly-concrete-steps-not-cosmetics-will-work-in-union-territory/article71784617.ece",
+      "source": "The Hindu",
       "primary_source": false,
-      "tier": 3,
-      "category": "economy-finance",
-      "secondary_categories": [
-        "international-affairs"
-      ],
+      "tier": 2,
+      "category": "national-politics",
+      "secondary_categories": [],
       "confidence": "medium",
-      "score": 100.0,
-      "priority_score": 45.0,
+      "score": 62.0,
+      "priority_score": 44.4,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-06T11:46:52+00:00",
-      "published_at": "2026-12-06T11:46:52+00:00",
-      "effective_at": "2026-12-06T11:46:52+00:00",
+      "event_time": "2026-12-06T17:38:48+00:00",
+      "published_at": "2026-12-06T17:38:48+00:00",
+      "effective_at": "2026-12-06T17:38:48+00:00",
       "independent_source_groups": 1,
       "source_groups": {
         "thehindu": {
           "kind": "independent",
           "source_ids": [
-            "businessline"
+            "the-hindu"
           ],
           "count": 1
         }
@@ -508,95 +614,81 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
-        "major: category importance 1.2 >= 1.2",
-        "category: economy-finance (importance 1.2, urgent=False)",
+        "major: category importance 1.1 >= 1.1",
+        "major: significance event 'election'",
+        "category: national-politics (importance 1.1, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (businessline) +1",
-        "source: specialist (businessline) +5",
+        "source: tier 2 (the-hindu) +2",
         "corroboration: single independent source -> medium confidence",
-        "event term: 'gdp' in title weight 38",
-        "event term: 'gdp' in summary weight 22.8",
-        "scale: national scope",
-        "recency: fresh (5.9h ago) +4",
-        "category: economy-finance (importance 1.2) +3.6",
-        "geo: national",
-        "dominant event 38, stack 45, score 45 -> HIGH"
+        "event term: 'election results' in summary weight 38.4",
+        "event term: 'election' in summary weight 34.8",
+        "scale: state scope (ladakh)",
+        "recency: breaking (0.2h ago) +8",
+        "category: national-politics (importance 1.1) +2.4",
+        "geo: national significance (local/state event)",
+        "dominant event 38.4, stack 44.4, score 44.4 -> HIGH"
       ],
-      "geo_scope": "national",
-      "state": null,
+      "geo_scope": "state",
+      "state": "ladakh",
       "national_significance": true,
       "article_sentences": [
-        "Prime Minister Narendra Modi on Sunday shared ‘2026 Wrapped’ on social media platform with 7.9 per cent GDP growth rate in July-September quarter and record-high export figures under the ‘Made in India’ initiative as key achievement.",
-        "He highlighted a range of domestic achievements and international engagements over the past year, powered by a 7.9 per cent GDP growth rate recorded in the second quarter of the 2026-27 fiscal year and record-high export figures under the ‘Made in India’ initiative.",
-        "On energy and nuclear, he said that he country achieved 300 GW of non-fossil fuel power capacity, reached criticality on its 500 MWe Prototype Fast Breeder Reactor — fulfilling a seven-decade nuclear ambition — and maintained uninterrupted energy supplies under its ‘Urja Suraksha’ (energy security) operations amid global instability.",
-        "Modi highlighted that Indian Railways commenced commercial operations of the country’s first Vande Bharat sleeper train and launched the world’s most powerful broad-gauge hydrogen-powered train, both this year.",
-        "On India’s global footprint in 2026, Modi described the conclusion of the India-European Union trade talks — involving 27 nations after nearly two decades of negotiations — as the “mother of all deals.",
-        "The India-EU trade deal is expected to be signed this month.",
-        "He noted India’s hosting of major international gatherings, including the BRICS Summit 2026 and the world’s largest AI Summit, alongside the country being named ‘Destination of the Year 2027’.",
-        "On the internal security and social welfare fronts, Modi said India achieved zero Naxal-affected districts after six decades, and 50 crore citizens had been lifted out of poverty over the last 12 years.",
-        "He mentioned the 33 per cent women’s reservation in Lok Sabha and state assemblies as a major milestone for women’s empowerment.",
-        "In the strategic, technology, and infrastructure sectors, the post underscored several firsts: Space and Semiconductors: India launched its first private-sector orbital rocket and exported its first commercially manufactured ‘Made in India’ semiconductor chips.",
-        "The prime minister celebrated India becoming the first three-time Men’s T20 World Cup champions, reaching the milestone of 100 chess Grandmasters, and recording its highest-ever medal tally of 114 at the Asian Para Games."
+        "Voters wait in a queue to cast their votes during the General Elections to Ladakh Autonomous Hill Development Council, in Leh on Friday, December 4, 2026.",
+        "A bold message was delivered at the ballot box in the cold desert region of Ladakh on Sunday (December 6, 2026): only concrete steps, not cosmetics, will work in the sensitive, seven-year-old Union Territory (UT) bordering India’s rival China.",
+        "The BJP’s poor performance in the Ladakh Autonomous Hill Development Council (LAHDC) elections, where it won just 20 seats against Congress’ 50 out of a total of 100 constituencies, is a commentary on the handling of the region by the BJP-led Centre and the local bureaucracy.",
+        "Sign in to unlock member-only benefits!",
+        "Looks like you are already logged in from more than 5 devices!"
       ],
-      "public_label": "📰 NEWS",
+      "public_label": "⚡ JUST IN",
       "briefing": {
         "opening": [
-          "Prime Minister Narendra Modi on Sunday shared ‘2026 Wrapped’ on social media platform with 7.9 per cent GDP growth rate in July-September quarter and record-high export figures under the ‘Made in India’ initiative as key achievement.",
-          "He highlighted a range of domestic achievements and international engagements over the past year, powered by a 7.9 per cent GDP growth rate recorded in the second quarter of the 2026-27 fiscal year and record-high export figures under the ‘Made in India’ initiative."
+          "Voters wait in a queue to cast their votes during the General Elections to Ladakh Autonomous Hill Development Council, in Leh on Friday, December 4, 2026.",
+          "A bold message was delivered at the ballot box in the cold desert region of Ladakh on Sunday (December 6, 2026): only concrete steps, not cosmetics, will work in the sensitive, seven-year-old Union Territory (UT) bordering India’s rival China."
         ],
         "body": [
-          "On energy and nuclear, he said that he country achieved 300 GW of non-fossil fuel power capacity, reached criticality on its 500 MWe Prototype Fast Breeder Reactor — fulfilling a seven-decade nuclear ambition — and maintained uninterrupted energy supplies under its ‘Urja Suraksha’ (energy security) operations amid global instability.",
-          "Modi highlighted that Indian Railways commenced commercial operations of the country’s first Vande Bharat sleeper train and launched the world’s most powerful broad-gauge hydrogen-powered train, both this year.",
-          "On India’s global footprint in 2026, Modi described the conclusion of the India-European Union trade talks — involving 27 nations after nearly two decades of negotiations — as the “mother of all deals.",
-          "He noted India’s hosting of major international gatherings, including the BRICS Summit 2026 and the world’s largest AI Summit, alongside the country being named ‘Destination of the Year 2027’.",
-          "On the internal security and social welfare fronts, Modi said India achieved zero Naxal-affected districts after six decades, and 50 crore citizens had been lifted out of poverty over the last 12 years.",
-          "He mentioned the 33 per cent women’s reservation in Lok Sabha and state assemblies as a major milestone for women’s empowerment.",
-          "In the strategic, technology, and infrastructure sectors, the post underscored several firsts: Space and Semiconductors: India launched its first private-sector orbital rocket and exported its first commercially manufactured ‘Made in India’ semiconductor chips."
+          "The BJP’s poor performance in the Ladakh Autonomous Hill Development Council (LAHDC) elections, where it won just 20 seats against Congress’ 50 out of a total of 100 constituencies, is a commentary on the handling of the region by the BJP-led Centre and the local bureaucracy.",
+          "Sign in to unlock member-only benefits!",
+          "Looks like you are already logged in from more than 5 devices!",
+          "More than the victory of the Congress, the election results showed that the region, otherwise split along Buddhist and Muslim identities, have unified and voted in one pattern."
         ],
         "bullets": [
           {
             "icon": "📍",
             "label": "Location",
-            "text": "July-September"
-          },
-          {
-            "icon": "➡️",
-            "label": "Next",
-            "text": "The India-EU trade deal is expected to be signed this month."
+            "text": "Leh"
           }
         ],
         "sentences": [
           {
-            "text": "Prime Minister Narendra Modi on Sunday shared ‘2026 Wrapped’ on social media platform with 7.9 per cent GDP growth rate in July-September quarter and record-high export figures under the ‘Made in India’ initiative as key achievement.",
-            "source": "The Hindu BusinessLine",
-            "item_id": "ef81bbe532fb1071e32df7d2:article",
+            "text": "Voters wait in a queue to cast their votes during the General Elections to Ladakh Autonomous Hill Development Council, in Leh on Friday, December 4, 2026.",
+            "source": "The Hindu",
+            "item_id": "e8a7665dc606954ad8d80503:article",
             "composed": false
           },
           {
-            "text": "He highlighted a range of domestic achievements and international engagements over the past year, powered by a 7.9 per cent GDP growth rate recorded in the second quarter of the 2026-27 fiscal year and record-high export figures under the ‘Made in India’ initiative.",
-            "source": "The Hindu BusinessLine",
-            "item_id": "ef81bbe532fb1071e32df7d2:article",
+            "text": "A bold message was delivered at the ballot box in the cold desert region of Ladakh on Sunday (December 6, 2026): only concrete steps, not cosmetics, will work in the sensitive, seven-year-old Union Territory (UT) bordering India’s rival China.",
+            "source": "The Hindu",
+            "item_id": "e8a7665dc606954ad8d80503:article",
             "composed": false
           },
           {
-            "text": "On the internal security and social welfare fronts, Modi said India achieved zero Naxal-affected districts after six decades, and 50 crore citizens had been lifted out of poverty over the last 12 years.",
-            "source": "The Hindu BusinessLine",
-            "item_id": "ef81bbe532fb1071e32df7d2:article",
+            "text": "The BJP’s poor performance in the Ladakh Autonomous Hill Development Council (LAHDC) elections, where it won just 20 seats against Congress’ 50 out of a total of 100 constituencies, is a commentary on the handling of the region by the BJP-led Centre and the local bureaucracy.",
+            "source": "The Hindu",
+            "item_id": "e8a7665dc606954ad8d80503:article",
             "composed": false
           },
           {
-            "text": "He noted India’s hosting of major international gatherings, including the BRICS Summit 2026 and the world’s largest AI Summit, alongside the country being named ‘Destination of the Year 2027’.",
-            "source": "The Hindu BusinessLine",
-            "item_id": "ef81bbe532fb1071e32df7d2:article",
+            "text": "Looks like you are already logged in from more than 5 devices!",
+            "source": "The Hindu",
+            "item_id": "e8a7665dc606954ad8d80503:article",
             "composed": false
           }
         ],
-        "source": "The Hindu BusinessLine",
+        "source": "The Hindu",
         "corroborating": [],
-        "url": "https://www.thehindubusinessline.com/economy/pm-modis-2026-wrapped-79-gdp-growth-india-eu-trade-deal/article71783547.ece"
+        "url": "https://www.thehindu.com/news/national/ladakh/ladakh-delivers-bold-message-at-ballot-boxonly-concrete-steps-not-cosmetics-will-work-in-union-territory/article71784617.ece"
       },
       "group_size": 1,
-      "label": "📰 NEWS",
+      "label": "⚡ JUST IN",
       "enrichment": "article"
     },
     {
@@ -640,7 +732,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'cabinet approves' in title weight 44",
         "scale: state scope (telangana)",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: jobs-employment (importance 0.9) +0",
         "geo: state",
         "dominant event 44, stack 16, score 44 -> HIGH"
