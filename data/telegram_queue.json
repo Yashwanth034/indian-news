@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:12:52.118071+00:00",
+  "generated_at": "2026-12-07T16:22:16.384862+00:00",
   "count": 15,
   "stories": [
     {
@@ -45,7 +45,7 @@
         "event term: 'war' in title weight 82",
         "event term: 'war' in summary weight 49.2",
         "scale: national scope",
-        "recency: fresh (5.4h ago) +4",
+        "recency: fresh (5.6h ago) +4",
         "geo: national",
         "dominant event 82, stack 44, score 82 -> IMMEDIATE",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -162,7 +162,7 @@
         "event term: 'cyclone' in title weight 72",
         "scale: national scope",
         "scale: multi-state (3 states)",
-        "recency: breaking (2.0h ago) +8",
+        "recency: breaking (2.1h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 72, stack 36, score 72 -> URGENT"
@@ -290,7 +290,7 @@
         "event term: 'election' in title weight 58",
         "event term: 'election' in summary weight 34.8",
         "scale: state scope (rajasthan)",
-        "recency: fresh (5.5h ago) +4",
+        "recency: fresh (5.6h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 58, stack 40.4, score 58 -> HIGH"
@@ -384,7 +384,7 @@
         "event term: 'final' in summary weight 6",
         "event term: 'acquisition' in summary weight 25.2",
         "scale: state scope (tamil nadu)",
-        "recency: breaking (0.1h ago) +8",
+        "recency: breaking (0.2h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national significance (local/state event)",
         "dominant event 49.2, stack 45, score 49.2 -> HIGH"
@@ -616,7 +616,7 @@
         "event term: 'acquisition' in summary weight 25.2",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: fresh (3.7h ago) +4",
+        "recency: fresh (3.9h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -753,7 +753,7 @@
       "event_time": "2026-12-07T11:02:19+00:00",
       "published_at": "2026-12-07T11:02:19+00:00",
       "effective_at": "2026-12-07T11:02:19+00:00",
-      "independent_source_groups": 2,
+      "independent_source_groups": 3,
       "source_groups": {
         "pti": {
           "kind": "wire",
@@ -769,23 +769,30 @@
             "deccan-chronicle"
           ],
           "count": 1
+        },
+        "northeast-now": {
+          "kind": "independent",
+          "source_ids": [
+            "northeast-now"
+          ],
+          "count": 1
         }
       },
       "is_wire_echo": false,
       "status": "queued",
       "reasons": [
         "major: geo national significance",
-        "major: corroborated by 2 independent sources",
+        "major: corroborated by 3 independent sources",
         "major: category importance 1.1 >= 1.1",
         "category: courts-law (importance 1.1, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
         "source: tier 2 (assam-tribune) +2",
-        "source: event has 3 copies, primary source counted once",
-        "corroboration: 2 independent source groups -> high confidence",
+        "source: event has 4 copies, primary source counted once",
+        "corroboration: 3 independent source groups -> high confidence",
         "event term: 'supreme court' in summary weight 26.4",
         "event term: 'chief justice' in summary weight 25.2",
         "scale: national scope",
-        "recency: fresh (5.2h ago) +4",
+        "recency: fresh (5.3h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 26.4, stack 45, score 45 -> HIGH"
@@ -843,6 +850,130 @@
       "enrichment": "rss"
     },
     {
+      "event_id": "d4b4758ee3602b76f24e4d22",
+      "story_id": "d4b4758ee3602b76f24e4d22",
+      "headline": "India's FTA network to cover economies accounting for $85 trillion GDP in next 18 months: Piyush Goyal",
+      "title": "India's FTA network to cover economies accounting for $85 trillion GDP in next 18 months: Piyush Goyal",
+      "summary": "Goyal says the nine FTAs finalised or nearing conclusion with 38 developed and prosperous countries would provide India preferential access to markets representing a combined GDP of $60 trillion",
+      "url": "https://www.thehindubusinessline.com/economy/indias-fta-network-to-cover-economies-accounting-for-85-trillion-gdp-in-next-18-months-piyush-goyal/article71788231.ece",
+      "source": "The Hindu BusinessLine",
+      "primary_source": false,
+      "tier": 3,
+      "category": "economy-finance",
+      "secondary_categories": [
+        "international-affairs"
+      ],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-07T16:17:19+00:00",
+      "published_at": "2026-12-07T16:17:19+00:00",
+      "effective_at": "2026-12-07T16:17:19+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "businessline"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.2 >= 1.2",
+        "category: economy-finance (importance 1.2, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (businessline) +1",
+        "source: specialist (businessline) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'gdp' in title weight 38",
+        "event term: 'gdp' in summary weight 22.8",
+        "scale: national scope",
+        "recency: breaking (0.1h ago) +8",
+        "category: economy-finance (importance 1.2) +3.6",
+        "geo: national",
+        "dominant event 38, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "article_sentences": [
+        "India expects its network of free trade and preferential trade agreements to cover economies representing a combined GDP of $85 trillion, or nearly three-fourths of global output, over the next one-and-a-half years, Union Commerce and Industry Minister Piyush Goyal said on Monday.",
+        "Addressing the 59th convocation of the Indian Institute of Foreign Trade (IIFT) in Delhi, Goyal said the nine free trade agreements finalised or nearing conclusion with 38 developed and prosperous countries would provide India preferential access to markets representing a combined GDP of $60 trillion.",
+        "\"Until 2014, India had preferential or free trade agreements with a GDP, at 2025 levels, of only $10 trillion,\" he said.",
+        "\"In the next year and a half, we hope to add another $15 trillion of GDP, where we will conclude free trade agreements or preferential trade agreements.",
+        "So collectively, we will have $85 trillion of global GDP, nearly three-fourths of the world's output,\" Goyal said.",
+        "He said the expanded trade agreement network would provide Indian products, goods and services preferential market access and an opportunity to trade on better terms than competing countries.",
+        "Goyal said India recorded trade worth $863 billion last year, the highest ever in the country's history, and was now targeting $1 trillion in exports in the current year.",
+        "\"We decided to aspire for a $1 trillion export in the current year.",
+        "$1 trillion means a growth of 16 per cent in one year against a global growth expected of 3 per cent,\" he said, adding that India was well on track to achieve the target until November.",
+        "The minister said the next major opportunity was not merely negotiating free trade agreements but enabling Indian businesses to utilise the benefits of greater market access.",
+        "\"The next big opportunity is not merely in negotiating free trade agreements.",
+        "It is in making every Indian business capable of using the benefits of these open doors,\" he said."
+      ],
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "India expects its network of free trade and preferential trade agreements to cover economies representing a combined GDP of $85 trillion, or nearly three-fourths of global output, over the next one-and-a-half years, Union Commerce and Industry Minister Piyush Goyal said on Monday.",
+          "Addressing the 59th convocation of the Indian Institute of Foreign Trade (IIFT) in Delhi, Goyal said the nine free trade agreements finalised or nearing conclusion with 38 developed and prosperous countries would provide India preferential access to markets representing a combined GDP of $60 trillion."
+        ],
+        "body": [
+          "\"Until 2014, India had preferential or free trade agreements with a GDP, at 2025 levels, of only $10 trillion,\" he said.",
+          "\"In the next year and a half, we hope to add another $15 trillion of GDP, where we will conclude free trade agreements or preferential trade agreements.",
+          "So collectively, we will have $85 trillion of global GDP, nearly three-fourths of the world's output,\" Goyal said.",
+          "He said the expanded trade agreement network would provide Indian products, goods and services preferential market access and an opportunity to trade on better terms than competing countries.",
+          "Goyal said India recorded trade worth $863 billion last year, the highest ever in the country's history, and was now targeting $1 trillion in exports in the current year.",
+          "\"We decided to aspire for a $1 trillion export in the current year.",
+          "$1 trillion means a growth of 16 per cent in one year against a global growth expected of 3 per cent,\" he said, adding that India was well on track to achieve the target until November.",
+          "The minister said the next major opportunity was not merely negotiating free trade agreements but enabling Indian businesses to utilise the benefits of greater market access."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Delhi"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Goyal said India recorded trade worth $863 billion last year, the highest ever in the country's history, and was now targeting $1 trillion in exports in the current year.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "d4b4758ee3602b76f24e4d22:article",
+            "composed": false
+          },
+          {
+            "text": "Addressing the 59th convocation of the Indian Institute of Foreign Trade (IIFT) in Delhi, Goyal said the nine free trade agreements finalised or nearing conclusion with 38 developed and prosperous countries would provide India preferential access to markets representing a combined GDP of $60 trillion.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "d4b4758ee3602b76f24e4d22:article",
+            "composed": false
+          },
+          {
+            "text": "$1 trillion means a growth of 16 per cent in one year against a global growth expected of 3 per cent,\" he said, adding that India was well on track to achieve the target until November.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "d4b4758ee3602b76f24e4d22:article",
+            "composed": false
+          },
+          {
+            "text": "India expects its network of free trade and preferential trade agreements to cover economies representing a combined GDP of $85 trillion, or nearly three-fourths of global output, over the next one-and-a-half years, Union Commerce and Industry Minister Piyush Goyal said on Monday.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "d4b4758ee3602b76f24e4d22:article",
+            "composed": false
+          }
+        ],
+        "source": "The Hindu BusinessLine",
+        "corroborating": [],
+        "url": "https://www.thehindubusinessline.com/economy/indias-fta-network-to-cover-economies-accounting-for-85-trillion-gdp-in-next-18-months-piyush-goyal/article71788231.ece"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
+      "enrichment": "article"
+    },
+    {
       "event_id": "bf7c3dabfd159943bd5939a9",
       "story_id": "bf7c3dabfd159943bd5939a9",
       "headline": "Supreme Court Issues Notice On MP Govt's Plea Against HC Verdict Striking Down OBC Quota Hike From 14% To 27%",
@@ -859,9 +990,9 @@
       "priority_score": 45.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-07T11:20:24+00:00",
-      "published_at": "2026-12-07T11:20:24+00:00",
-      "effective_at": "2026-12-07T11:20:24+00:00",
+      "event_time": "2026-12-07T16:14:03+00:00",
+      "published_at": "2026-12-07T16:14:03+00:00",
+      "effective_at": "2026-12-07T16:14:03+00:00",
       "independent_source_groups": 1,
       "source_groups": {
         "live-law": {
@@ -885,7 +1016,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'verdict' in title weight 22",
         "scale: national scope",
-        "recency: fresh (4.9h ago) +4",
+        "recency: breaking (0.1h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -907,7 +1038,7 @@
         "Later, an amendment was passed.",
         "The High Court examined the representation of OBC in the State of MP."
       ],
-      "public_label": "📰 NEWS",
+      "public_label": "⚡ JUST IN",
       "briefing": {
         "opening": [
           "The Supreme Court today(December 7) issued notice on the plea of the State of Madhya Pradesh challenging the Madhya Pradesh High Court's order striking down the MP Public Services (Reservation) Amendment Act, 2019, which raised the OBC reservation from 14% t 27%.",
@@ -943,7 +1074,7 @@
         "url": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-on-mp-govts-plea-against-hc-verdict-striking-down-obc-quota-hike-from-14-to-27-561499"
       },
       "group_size": 1,
-      "label": "📰 NEWS",
+      "label": "⚡ JUST IN",
       "enrichment": "article"
     },
     {
@@ -987,7 +1118,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.5h ago) +8",
+        "recency: breaking (0.6h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1087,7 +1218,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1201,7 +1332,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (3.3h ago) +4",
+        "recency: fresh (3.4h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 22.4, score 44 -> HIGH"
@@ -1304,7 +1435,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (4.2h ago) +4",
+        "recency: fresh (4.4h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1413,7 +1544,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (5.5h ago) +4",
+        "recency: fresh (5.6h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1487,123 +1618,6 @@
       "enrichment": "article"
     },
     {
-      "event_id": "ac4bbcf1b55ad263232c3ae3",
-      "story_id": "ac4bbcf1b55ad263232c3ae3",
-      "headline": "Supreme Court agrees to hear JSW Steel’s plea over iron ore valuation",
-      "title": "Supreme Court agrees to hear JSW Steel’s plea over iron ore valuation",
-      "summary": "JSW Steel has sought relief from the Karnataka High Court's November order rejecting its challenge over the valuation of iron ore extracted from two mines in the state",
-      "url": "https://www.livemint.com/companies/news/supreme-court-jsw-steel-plea-iron-ore-valuation-jsw-karnataka-iron-ore-mines-11796636310808.html",
-      "source": "Mint - Companies",
-      "primary_source": false,
-      "tier": 3,
-      "category": "courts-law",
-      "secondary_categories": [
-        "business-industry"
-      ],
-      "confidence": "medium",
-      "score": 67.2,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-07T10:19:59+00:00",
-      "published_at": "2026-12-07T10:19:59+00:00",
-      "effective_at": "2026-12-07T10:19:59+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "ht-media": {
-          "kind": "independent",
-          "source_ids": [
-            "mint-companies"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (mint-companies) +1",
-        "source: specialist (mint-companies) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "scale: national scope",
-        "recency: fresh (5.9h ago) +4",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 26.4, score 44 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": "karnataka",
-      "national_significance": true,
-      "article_sentences": [
-        "The Supreme Court on Monday agreed to hear steelmaker JSW Steel's plea seeking relief from the Karnataka High Court's November order rejecting its challenge over the valuation of iron ore extracted from two mines in Karnataka and consumed in its integrated steel plant.",
-        "The matter, which came up before a bench headed by Chief Justice of India Surya Kant, will be heard next week.",
-        "The dispute centres on how JSW Steel should calculate the value of iron ore extracted from its Narayana Iron and Manganese Ore Mine and Bhomman Iron Ore Mine in Karnataka and consumed in its steel plant.",
-        "While JSW Steel wants the value to be determined based on its actual cost of production, the Indian Bureau of Mines (IBM) has insisted that the company use the average sale price of iron ore published by the bureau.",
-        "Queries emailed to JSW Steel regarding the valuation sought for the iron ore did not elicit a response till press time.",
-        "The dispute centres on Rule 45(8)(b) of the Mineral Conservation and Development Rules, 2017, which lays down how mining companies should calculate the value of minerals.",
-        "One provision allows the use of IBM's average sale price when minerals are not sold, while another allows captive mines to use the cost of production.",
-        "JSW Steel argues that since the extracted iron ore is consumed in its own steel plant rather than sold in the market, its value should be calculated using the cost-of-production method, irrespective of the category under which the mines were registered.",
-        "Using the average market price instead could increase the company's financial burden.",
-        "IBM, however, maintains that the two mines were not auctioned as captive mines and, therefore, the company cannot use the cost-of-production method.",
-        "It has directed JSW Steel to calculate the value using the average sale price published by the bureau.",
-        "The disagreement escalated after IBM rejected the company's monthly returns for the mines and issued show-cause notices in September 2026, questioning its use of the production-cost method."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "The Supreme Court on Monday agreed to hear steelmaker JSW Steel's plea seeking relief from the Karnataka High Court's November order rejecting its challenge over the valuation of iron ore extracted from two mines in Karnataka and consumed in its integrated steel plant.",
-          "The matter, which came up before a bench headed by Chief Justice of India Surya Kant, will be heard next week."
-        ],
-        "body": [
-          "The dispute centres on how JSW Steel should calculate the value of iron ore extracted from its Narayana Iron and Manganese Ore Mine and Bhomman Iron Ore Mine in Karnataka and consumed in its steel plant.",
-          "While JSW Steel wants the value to be determined based on its actual cost of production, the Indian Bureau of Mines (IBM) has insisted that the company use the average sale price of iron ore published by the bureau.",
-          "Queries emailed to JSW Steel regarding the valuation sought for the iron ore did not elicit a response till press time.",
-          "The dispute centres on Rule 45(8)(b) of the Mineral Conservation and Development Rules, 2017, which lays down how mining companies should calculate the value of minerals.",
-          "One provision allows the use of IBM's average sale price when minerals are not sold, while another allows captive mines to use the cost of production.",
-          "JSW Steel argues that since the extracted iron ore is consumed in its own steel plant rather than sold in the market, its value should be calculated using the cost-of-production method, irrespective of the category under which the mines were registered.",
-          "Using the average market price instead could increase the company's financial burden.",
-          "IBM, however, maintains that the two mines were not auctioned as captive mines and, therefore, the company cannot use the cost-of-production method."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Karnataka"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "The Supreme Court on Monday agreed to hear steelmaker JSW Steel's plea seeking relief from the Karnataka High Court's November order rejecting its challenge over the valuation of iron ore extracted from two mines in Karnataka and consumed in its integrated steel plant.",
-            "source": "Mint - Companies",
-            "item_id": "ac4bbcf1b55ad263232c3ae3:article",
-            "composed": false
-          },
-          {
-            "text": "The dispute centres on Rule 45(8)(b) of the Mineral Conservation and Development Rules, 2017, which lays down how mining companies should calculate the value of minerals.",
-            "source": "Mint - Companies",
-            "item_id": "ac4bbcf1b55ad263232c3ae3:article",
-            "composed": false
-          },
-          {
-            "text": "The matter, which came up before a bench headed by Chief Justice of India Surya Kant, will be heard next week.",
-            "source": "Mint - Companies",
-            "item_id": "ac4bbcf1b55ad263232c3ae3:article",
-            "composed": false
-          }
-        ],
-        "source": "Mint - Companies",
-        "corroborating": [],
-        "url": "https://www.livemint.com/companies/news/supreme-court-jsw-steel-plea-iron-ore-valuation-jsw-karnataka-iron-ore-mines-11796636310808.html"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
       "event_id": "1f1d31de87488e3a5b8f4053",
       "story_id": "1f1d31de87488e3a5b8f4053",
       "headline": "Srinagar airport issues revised parking policy",
@@ -1647,7 +1661,7 @@
         "event term: 'tariff' in summary weight 24",
         "event term: 'tariffs' in summary weight 24",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (1.9h ago) +8",
+        "recency: breaking (2.1h ago) +8",
         "category: transport-infrastructure (importance 1) +1.2",
         "geo: national significance (local/state event)",
         "dominant event 24, stack 43.2, score 43.2 -> HIGH"
@@ -1761,7 +1775,7 @@
         "event term: 'final' in summary weight 6",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: fresh (5.4h ago) +4",
+        "recency: fresh (5.5h ago) +4",
         "category: business-industry (importance 1) +1.2",
         "geo: national",
         "dominant event 6, stack 38, score 38 -> HIGH"
