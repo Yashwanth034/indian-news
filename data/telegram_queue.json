@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:02:44.170622+00:00",
+  "generated_at": "2026-12-11T11:12:25.866382+00:00",
   "count": 16,
   "stories": [
     {
@@ -57,7 +57,7 @@
         "event term: 'earthquake' in summary weight 49.2",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (0.1h ago) +8",
+        "recency: breaking (0.3h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -65,7 +65,7 @@
       "geo_scope": "national",
       "state": null,
       "national_significance": true,
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "An earthquake of magnitude 4.8 struck Shi-Yomi district at a shallow depth on Friday morning, with tremors felt in parts of Arunachal Pradesh and neighbouring Assam.",
@@ -92,7 +92,7 @@
         "url": "https://www.deccanchronicle.com/nation/48-magnitude-earthquake-hits-arunachal-pradesh-tremors-felt-in-assam-2012936"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
       "enrichment": "rss"
     },
     {
@@ -139,7 +139,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'cyclone' in title weight 72",
         "scale: national scope",
-        "recency: fresh (3.0h ago) +4",
+        "recency: fresh (3.2h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 72, stack 26, score 72 -> URGENT"
@@ -242,7 +242,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'election' in title weight 58",
         "scale: national scope",
-        "recency: breaking (0.1h ago) +8",
+        "recency: breaking (0.3h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 58, stack 26.4, score 58 -> HIGH"
@@ -264,7 +264,7 @@
         "They have vanished,” he said.",
         "He alleged that elections in India are being “stolen,” public funds siphoned off, and the youth’s future jeopardised."
       ],
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "Kicking off the Congress campaign for the Uttar Pradesh polls from the temple town of Mathura on Friday, 11 December, Rahul Gandhi sharply criticised the BJP, calling it a party of “thieves.” He said, “They have plundered Ram mandir in Ayodhya and are now coming to loot Mathura.",
@@ -318,7 +318,123 @@
         "url": "https://www.nationalheraldindia.com/national/rahul-gandhi-launches-up-election-campaign-from-mathura-accuses-bjp-of-loot-and-vote-chori"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
+      "enrichment": "article"
+    },
+    {
+      "event_id": "85523885f81a556847ceb3ef",
+      "story_id": "85523885f81a556847ceb3ef",
+      "headline": "India’s buffalo meat exports to Central Asia run into Turkish hurdles",
+      "title": "India’s buffalo meat exports to Central Asia run into Turkish hurdles",
+      "summary": "Iran war forces exporters to switch to Turkish port; Ankara authorities ask APEDA to authenticate and verify via email",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/buffalo-meat-exports-to-central-asia-run-into-turkish-hurdles/article71800795.ece",
+      "source": "The Hindu BusinessLine",
+      "primary_source": false,
+      "tier": 3,
+      "category": "business-industry",
+      "secondary_categories": [
+        "transport-infrastructure"
+      ],
+      "confidence": "medium",
+      "score": 70.0,
+      "priority_score": 49.2,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-11T10:51:10+00:00",
+      "published_at": "2026-12-11T10:51:10+00:00",
+      "effective_at": "2026-12-11T10:51:10+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "businessline"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "category: business-industry (importance 1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (businessline) +1",
+        "source: specialist (businessline) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'war' in summary weight 49.2",
+        "scale: national scope",
+        "recency: breaking (0.4h ago) +8",
+        "category: business-industry (importance 1) +1.2",
+        "geo: national",
+        "dominant event 49.2, stack 29.2, score 49.2 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "article_sentences": [
+        "India’s frozen buffalo meat exports to land-locked Central Asian countries such as Kazakhstan and Uzbekistan have run into problems due to disruption at Iranian ports through which these consignments transit in view of Teheran’s conflict with the US, exporters said.",
+        "Shipments are facing problems as the consignments have to be redirected to Turkey’s Mersin Port, where the authorities have detained them, seeking direct email authentication and verification from the Agricultural and Processed Food Products Export Development Authority (APEDA).",
+        "APEDA is the statutory body under the Commerce Ministry regulating exports of agricultural and processed food products.",
+        "Exporters, who did not wish to be identified, told businessline that at least 25 containers have been detained at the Turkish port, with most of them held for over 3 months.",
+        "Exporters said the value of the shipments was $3.5 million, with the demurrage rising by $350 a day.",
+        "An APEDA official said Turkey detained the consignments and sought the authentification and certification because India did not have any agreement with it for transit consignments.",
+        "This has added an additional ₹7.5 crore loss for the shippers.",
+        "Buffalo meat was the third-largest farm commodity to be exported last fiscal after non-basmati and basmati rice.",
+        "In the first of this fiscal, it is, however, the top commodity to be shipped, fetching $3.36 billion.",
+        "Last fiscal, buffalo meat fetched $5.09 billion.",
+        "Buffalo meat consignments to Uzbekistan and Kazakhstan were nearly $307 million last fiscal, while in the first half of the current fiscal, they were valued at $188.67 million.",
+        "“Shipments had to transit via Turkey to Uzbekistan in particular due to the Iran war."
+      ],
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "India’s frozen buffalo meat exports to land-locked Central Asian countries such as Kazakhstan and Uzbekistan have run into problems due to disruption at Iranian ports through which these consignments transit in view of Teheran’s conflict with the US, exporters said.",
+          "Shipments are facing problems as the consignments have to be redirected to Turkey’s Mersin Port, where the authorities have detained them, seeking direct email authentication and verification from the Agricultural and Processed Food Products Export Development Authority (APEDA)."
+        ],
+        "body": [
+          "APEDA is the statutory body under the Commerce Ministry regulating exports of agricultural and processed food products.",
+          "Exporters, who did not wish to be identified, told businessline that at least 25 containers have been detained at the Turkish port, with most of them held for over 3 months.",
+          "Exporters said the value of the shipments was $3.5 million, with the demurrage rising by $350 a day.",
+          "An APEDA official said Turkey detained the consignments and sought the authentification and certification because India did not have any agreement with it for transit consignments.",
+          "This has added an additional ₹7.5 crore loss for the shippers.",
+          "Buffalo meat was the third-largest farm commodity to be exported last fiscal after non-basmati and basmati rice.",
+          "In the first of this fiscal, it is, however, the top commodity to be shipped, fetching $3.36 billion.",
+          "Buffalo meat consignments to Uzbekistan and Kazakhstan were nearly $307 million last fiscal, while in the first half of the current fiscal, they were valued at $188.67 million."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Iranian"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Exporters said the value of the shipments was $3.5 million, with the demurrage rising by $350 a day.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "85523885f81a556847ceb3ef:article",
+            "composed": false
+          },
+          {
+            "text": "Buffalo meat consignments to Uzbekistan and Kazakhstan were nearly $307 million last fiscal, while in the first half of the current fiscal, they were valued at $188.67 million.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "85523885f81a556847ceb3ef:article",
+            "composed": false
+          },
+          {
+            "text": "Exporters, who did not wish to be identified, told businessline that at least 25 containers have been detained at the Turkish port, with most of them held for over 3 months.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "85523885f81a556847ceb3ef:article",
+            "composed": false
+          }
+        ],
+        "source": "The Hindu BusinessLine",
+        "corroborating": [],
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/buffalo-meat-exports-to-central-asia-run-into-turkish-hurdles/article71800795.ece"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
       "enrichment": "article"
     },
     {
@@ -368,7 +484,7 @@
         "event term: 'pandemic' in summary weight 49.2",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (1.0h ago) +8",
+        "recency: breaking (1.1h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national",
         "dominant event 49.2, stack 45, score 49.2 -> HIGH"
@@ -475,7 +591,7 @@
         "event term: 'final' in summary weight 6",
         "event term: 'appointed' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (1.4h ago) +8",
+        "recency: breaking (1.6h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 49.2, stack 45, score 49.2 -> HIGH"
@@ -637,7 +753,7 @@
         "event term: 'national security' in summary weight 42",
         "event term: 'sworn in' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (4.5h ago) +4",
+        "recency: fresh (4.7h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 49.2, stack 45, score 49.2 -> HIGH"
@@ -756,7 +872,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "event term: 'sworn in' in summary weight 24",
         "scale: state scope (jammu and kashmir)",
-        "recency: fresh (4.8h ago) +4",
+        "recency: fresh (5.0h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 49.2, stack 39.4, score 49.2 -> HIGH"
@@ -907,7 +1023,7 @@
         "event term: 'cabinet approval' in summary weight 25.2",
         "event term: 'acquisition' in summary weight 25.2",
         "scale: national scope",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.3h ago) +8",
         "category: crime-public-safety (importance 1.1) +2.4",
         "geo: national",
         "dominant event 25.2, stack 45, score 45 -> HIGH"
@@ -915,7 +1031,7 @@
       "geo_scope": "national",
       "state": "assam",
       "national_significance": true,
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "Guwahati, Dec 11: Congress has expressed support for the government's eviction drive to reclaim government land in Bhogdobat, Nellie, stating that it has no objection to the removal of illegal encroachments.",
@@ -988,7 +1104,7 @@
         "url": "https://assamtribune.com/assam/congress-backs-nellie-eviction-demands-compensation-for-affected-indian-citizens-1623836"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
       "enrichment": "rss"
     },
     {
@@ -1036,7 +1152,7 @@
         "event term: 'cabinet approves' in title weight 44",
         "event term: 'acquisition' in summary weight 25.2",
         "scale: state scope (bihar)",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "category: education (importance 0.9) +0",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1140,7 +1256,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: fresh (3.0h ago) +4",
+        "recency: fresh (3.2h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1257,7 +1373,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (1.5h ago) +8",
+        "recency: breaking (1.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1360,7 +1476,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (1.7h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1469,7 +1585,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (5.0h ago) +4",
+        "recency: fresh (5.1h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1508,113 +1624,6 @@
       "group_size": 2,
       "label": "📰 NEWS",
       "enrichment": "rss"
-    },
-    {
-      "event_id": "a6b322fb90340cd329662e47",
-      "story_id": "a6b322fb90340cd329662e47",
-      "headline": "Supreme Court agrees to consider T.N. Chief Secretary’s plea for exemption from appearance in Thirupparankundram contempt case",
-      "title": "Supreme Court agrees to consider T.N. Chief Secretary’s plea for exemption from appearance in Thirupparankundram contempt case",
-      "summary": "Chief Secretary M. Sai Kumar and DGP Mahesh Kumar Aggarwal say they must be in Tamil Nadu for President Droupadi Murmu’s visit from December 16 to 18, a day after they were asked to appear",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/sc-agrees-to-consider-tn-chief-secretarys-plea-for-exemption-from-appearance-in-thirupparankundram-contempt-case/article71802978.ece",
-      "source": "The Hindu",
-      "primary_source": false,
-      "tier": 2,
-      "category": "courts-law",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 79.2,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-11T07:50:06+00:00",
-      "published_at": "2026-12-11T07:50:06+00:00",
-      "effective_at": "2026-12-11T07:50:06+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "thehindu": {
-          "kind": "independent",
-          "source_ids": [
-            "the-hindu"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (the-hindu) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "scale: national scope",
-        "recency: fresh (3.2h ago) +4",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 22.4, score 44 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": "tamil nadu",
-      "national_significance": true,
-      "article_sentences": [
-        "The Supreme Court has agreed to consider an application filed by Tamil Nadu Chief Secretary M. Sai Kumar seeking exemption from personal appearance on December 15 in the contempt proceedings over the Thirupparankundram ‘deepathoon’ row.",
-        "The application said the Chief Secretary and Director-General of Police (DGP) Mahesh Kumar Aggarwal have to be present in the State because of a visit by President Droupadi Murmu from December 16 to 18, 2026.",
-        "They sought exemption citing official duties to oversee security and coordination for the visit.",
-        "“We understand.",
-        "We will consider,” Justice Aravind Kumar, heading a Division Bench, told the lawyers appearing for the Chief Secretary and the DGP.",
-        "On November 27, 2026, the court issued notice to both Mr. Sai Kumar and Mr. Aggarwal on a contempt petition alleging prima facie wilful disobedience by the State of a November 20 order to facilitate the lighting of the Karthigai Deepam on the stone pillar, also termed ‘deepathoon’ by Hindu parties, as a one-time limited arrangement on November 24.",
-        "The court had sought their personal appearance on the next date of hearing, December 15, 2026."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "The Supreme Court has agreed to consider an application filed by Tamil Nadu Chief Secretary M. Sai Kumar seeking exemption from personal appearance on December 15 in the contempt proceedings over the Thirupparankundram ‘deepathoon’ row.",
-          "The application said the Chief Secretary and Director-General of Police (DGP) Mahesh Kumar Aggarwal have to be present in the State because of a visit by President Droupadi Murmu from December 16 to 18, 2026."
-        ],
-        "body": [
-          "They sought exemption citing official duties to oversee security and coordination for the visit.",
-          "“We understand.",
-          "We will consider,” Justice Aravind Kumar, heading a Division Bench, told the lawyers appearing for the Chief Secretary and the DGP.",
-          "On November 27, 2026, the court issued notice to both Mr. Sai Kumar and Mr. Aggarwal on a contempt petition alleging prima facie wilful disobedience by the State of a November 20 order to facilitate the lighting of the Karthigai Deepam on the stone pillar, also termed ‘deepathoon’ by Hindu parties, as a one-time limited arrangement on November 24.",
-          "The court had sought their personal appearance on the next date of hearing, December 15, 2026.",
-          "Chief Secretary M. Sai Kumar and DGP Mahesh Kumar Aggarwal say they must be in Tamil Nadu for President Droupadi Murmu’s visit from December 16 to 18, a day after they were asked to appear."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Tamil Nadu"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "The application said the Chief Secretary and Director-General of Police (DGP) Mahesh Kumar Aggarwal have to be present in the State because of a visit by President Droupadi Murmu from December 16 to 18, 2026.",
-            "source": "The Hindu",
-            "item_id": "a6b322fb90340cd329662e47:article",
-            "composed": false
-          },
-          {
-            "text": "On November 27, 2026, the court issued notice to both Mr. Sai Kumar and Mr. Aggarwal on a contempt petition alleging prima facie wilful disobedience by the State of a November 20 order to facilitate the lighting of the Karthigai Deepam on the stone pillar, also termed ‘deepathoon’ by Hindu parties, as a one-time limited arrangement on November 24.",
-            "source": "The Hindu",
-            "item_id": "a6b322fb90340cd329662e47:article",
-            "composed": false
-          },
-          {
-            "text": "The court had sought their personal appearance on the next date of hearing, December 15, 2026.",
-            "source": "The Hindu",
-            "item_id": "a6b322fb90340cd329662e47:article",
-            "composed": false
-          }
-        ],
-        "source": "The Hindu",
-        "corroborating": [],
-        "url": "https://www.thehindu.com/news/national/tamil-nadu/sc-agrees-to-consider-tn-chief-secretarys-plea-for-exemption-from-appearance-in-thirupparankundram-contempt-case/article71802978.ece"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
     },
     {
       "event_id": "0736c32b06de7b8a6669180c",
@@ -1661,7 +1670,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'defence deal' in title weight 44",
         "scale: national scope",
-        "recency: fresh (3.5h ago) +4",
+        "recency: fresh (3.7h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 44, stack 28.8, score 44 -> HIGH"
@@ -1748,7 +1757,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'acquisition' in title weight 42",
         "scale: national scope",
-        "recency: breaking (2.7h ago) +8",
+        "recency: breaking (2.8h ago) +8",
         "category: technology-digital (importance 1) +1.2",
         "geo: national",
         "dominant event 42, stack 29.2, score 42 -> HIGH"
