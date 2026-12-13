@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:32:32.532881+00:00",
+  "generated_at": "2026-12-13T03:42:20.214666+00:00",
   "count": 6,
   "stories": [
     {
@@ -55,7 +55,7 @@
         "event term: 'pandemic' in summary weight 49.2",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (1.7h ago) +8",
+        "recency: breaking (1.9h ago) +8",
         "category: energy-environment (importance 1) +1.2",
         "geo: national",
         "dominant event 49.2, stack 31.2, score 49.2 -> HIGH"
@@ -198,7 +198,7 @@
         "event term: 'tariffs' in summary weight 24",
         "event term: 'diplomatic row' in summary weight 25.2",
         "scale: state scope (delhi)",
-        "recency: breaking (0.1h ago) +8",
+        "recency: breaking (0.3h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national significance (local/state event)",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -206,7 +206,7 @@
       "geo_scope": "state",
       "state": "delhi",
       "national_significance": true,
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "Ottawa, Dec 13: India and Canada on Saturday sealed a landmark trade pact aimed at widening market access and cutting tariffs on key products, with Prime Minister Narendra Modi and his Canadian counterpart Mark Carney rolling out transformative initiatives to strengthen strategic autonomy and anchor long-term ties in defence, security, energy and critical technologies.",
@@ -345,7 +345,7 @@
         "url": "https://www.greaterkashmir.com/world/modi-carney-talks-india-canada-seal-mega-trade-pact-decide-expansion-of-strategic-ties-12903629"
       },
       "group_size": 4,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
       "enrichment": "rss"
     },
     {
@@ -391,7 +391,7 @@
         "event term: 'acquisition' in title weight 42",
         "event term: 'acquisition' in summary weight 25.2",
         "scale: state scope (maharashtra)",
-        "recency: breaking (2.0h ago) +8",
+        "recency: breaking (2.2h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: state",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -519,7 +519,7 @@
         "event term: 'cloudburst' in summary weight 28.8",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: fresh (4.3h ago) +4",
+        "recency: fresh (4.5h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -598,34 +598,31 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "4031db93a61a757d43a0f2d0",
-      "story_id": "4031db93a61a757d43a0f2d0",
-      "headline": "India, Canada elevate nuclear group",
-      "title": "India, Canada elevate nuclear group",
-      "summary": "India and Canada will elevate their Nuclear Cooperation Working Group to national security adviser level, among 21 outcomes announced after Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney held talks in Ottawa.",
-      "url": "https://telanganatoday.com/india-canada-elevate-nuclear-group",
-      "source": "Telangana Today",
+      "event_id": "29fcd8d177cda463c5db125f",
+      "story_id": "29fcd8d177cda463c5db125f",
+      "headline": "Supreme Court Directs Contractor To Clear 69 Lakh MT Waste At Ghazipur Dumpsite Within 16 Months",
+      "title": "Supreme Court Directs Contractor To Clear 69 Lakh MT Waste At Ghazipur Dumpsite Within 16 Months",
+      "summary": "",
+      "url": "https://www.livelaw.in/supreme-court/supreme-court-directs-contractor-to-clear-69-lakh-mt-waste-at-ghazipur-dumpsite-within-16-months-562323",
+      "source": "LiveLaw",
       "primary_source": false,
-      "tier": 2,
-      "category": null,
-      "secondary_categories": [
-        "national-politics",
-        "defence-security"
-      ],
+      "tier": 3,
+      "category": "courts-law",
+      "secondary_categories": [],
       "confidence": "medium",
-      "score": 100.0,
-      "priority_score": 42.0,
+      "score": 60.0,
+      "priority_score": 44.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-12T21:42:18+00:00",
-      "published_at": "2026-12-12T21:42:18+00:00",
-      "effective_at": "2026-12-12T21:42:18+00:00",
+      "event_time": "2026-12-13T03:34:33+00:00",
+      "published_at": "2026-12-13T03:34:33+00:00",
+      "effective_at": "2026-12-13T03:34:33+00:00",
       "independent_source_groups": 1,
       "source_groups": {
-        "ians": {
-          "kind": "wire",
+        "live-law": {
+          "kind": "independent",
           "source_ids": [
-            "telangana-today"
+            "live-law"
           ],
           "count": 1
         }
@@ -634,89 +631,79 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
-        "major: significance event 'national security'",
+        "major: category importance 1.1 >= 1.1",
+        "category: courts-law (importance 1.1, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (telangana-today) +2",
+        "source: tier 3 (live-law) +1",
+        "source: specialist (live-law) +5",
         "corroboration: single independent source -> medium confidence",
-        "event term: 'national security' in summary weight 42",
+        "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (5.8h ago) +4",
+        "recency: breaking (0.1h ago) +8",
+        "category: courts-law (importance 1.1) +2.4",
         "geo: national",
-        "dominant event 42, stack 20, score 42 -> HIGH",
-        "candidate gate: no category but HIGH+ priority -> allowed"
+        "dominant event 44, stack 30.4, score 44 -> HIGH"
       ],
       "geo_scope": "national",
       "state": null,
       "national_significance": true,
       "article_sentences": [
-        "India and Canada will elevate their Nuclear Cooperation Working Group to national security adviser level, among 21 outcomes announced after Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney held talks in Ottawa.",
-        "Ottawa: India and Canada have agreed to elevate their Nuclear Cooperation Working Group to the level of national security advisers as the two countries expand cooperation in civil nuclear energy, including uranium supplies and the development of advanced reactors.",
-        "The decision was among 21 outcomes announced following bilateral talks between Prime Minister Narendra Modi and his Canadian counterpart Mark Carney in Ottawa on Saturday.",
-        "It comes nine months after the two countries announced a C$2.6 billion agreement for the long-term supply of Canadian uranium to India’s nuclear power plants.",
-        "“Our partnership is not about creating dependencies.",
-        "It is about building strategic capabilities together,” Modi said at a joint press conference with Carney.",
-        "Carney identified India’s growing energy requirements as an area where Canadian companies could play a role.",
-        "“We engineer world-class infrastructure.",
-        "We produce energy, conventional, clean, and nuclear.",
-        "And we are a leader from AI to critical minerals,” Carney said.",
-        "The two countries also announced plans to establish a virtual centre of excellence on carbon management between the University of Regina in Canada’s Saskatchewan province and the Indian Institute of Technology Bombay.",
-        "A Master Services Agreement between state-owned Oil India Limited and Canada’s Petroleum Technology Research Centre was also among the outcomes of the visit."
+        "The Supreme Court has directed that approximately 69 lakh metric tonnes of legacy waste at Delhi's Ghazipur dumpsite be cleared through bio-mining and bio-remediation within 16 months from the date of signing of the agreement, including the mobilisation period.",
+        "A bench of Justice Vikram Nath and Justice Aparesh Kumar Singh emphasised the public interest in ensuring timely execution of the project, while directing the successful bidder to strictly adhere to the completion schedule and quarterly milestones prescribed under the tender.",
+        "“The public interest in ensuring the timely execution of the project is undeniable.”, the Court observed, adding that under the tender, the successful bidder must achieve 15% waste reduction in the first quarter, 25% in each of the next two quarters, 10% in the fourth quarter and the remaining 25% in the final four months.",
+        "Penalties would apply for failure to meet the prescribed milestones.",
+        "“The RFP (Request For Proposal) further provides that the bidders shall adhere to these milestones and submit their work schedules accordingly.",
+        "The provisions relating to penalties for delay shall apply in the event of failure to meet the prescribed milestones.",
+        "We see no reason to dilute these requirements.",
+        "The appellant shall, therefore, be bound by the timelines and milestones stipulated in the RFP, which shall be reckoned from the date of signing of the agreement.”, the Court said.",
+        "The Court directed the Appellant, M/s Guru Ramdas Constructions, to mobilise all machinery and resources within 15 days of issuance of the work order.",
+        "It must also undertake not to seek any extension of the stipulated completion period (16 months).",
+        "The Supreme Court noted that the tender itself prescribed a completion period of 16 months from the date of signing of the agreement, including the mobilisation period.",
+        "Clause 7.3 of the Request for Proposal (RFP) also stipulated quarterly milestones for completion of the bio-mining work, with the entire work required to be completed within the prescribed period."
       ],
-      "public_label": "📰 NEWS",
+      "public_label": "⚡ JUST IN",
       "briefing": {
         "opening": [
-          "India and Canada will elevate their Nuclear Cooperation Working Group to national security adviser level, among 21 outcomes announced after Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney held talks in Ottawa.",
-          "Ottawa: India and Canada have agreed to elevate their Nuclear Cooperation Working Group to the level of national security advisers as the two countries expand cooperation in civil nuclear energy, including uranium supplies and the development of advanced reactors."
+          "The Supreme Court has directed that approximately 69 lakh metric tonnes of legacy waste at Delhi's Ghazipur dumpsite be cleared through bio-mining and bio-remediation within 16 months from the date of signing of the agreement, including the mobilisation period.",
+          "A bench of Justice Vikram Nath and Justice Aparesh Kumar Singh emphasised the public interest in ensuring timely execution of the project, while directing the successful bidder to strictly adhere to the completion schedule and quarterly milestones prescribed under the tender."
         ],
         "body": [
-          "The decision was among 21 outcomes announced following bilateral talks between Prime Minister Narendra Modi and his Canadian counterpart Mark Carney in Ottawa on Saturday.",
-          "It comes nine months after the two countries announced a C$2.6 billion agreement for the long-term supply of Canadian uranium to India’s nuclear power plants.",
-          "“Our partnership is not about creating dependencies.",
-          "It is about building strategic capabilities together,” Modi said at a joint press conference with Carney.",
-          "Carney identified India’s growing energy requirements as an area where Canadian companies could play a role.",
-          "“We engineer world-class infrastructure.",
-          "We produce energy, conventional, clean, and nuclear.",
-          "And we are a leader from AI to critical minerals,” Carney said."
+          "“The public interest in ensuring the timely execution of the project is undeniable.”, the Court observed, adding that under the tender, the successful bidder must achieve 15% waste reduction in the first quarter, 25% in each of the next two quarters, 10% in the fourth quarter and the remaining 25% in the final four months.",
+          "Penalties would apply for failure to meet the prescribed milestones.",
+          "“The RFP (Request For Proposal) further provides that the bidders shall adhere to these milestones and submit their work schedules accordingly.",
+          "The provisions relating to penalties for delay shall apply in the event of failure to meet the prescribed milestones.",
+          "We see no reason to dilute these requirements.",
+          "The appellant shall, therefore, be bound by the timelines and milestones stipulated in the RFP, which shall be reckoned from the date of signing of the agreement.”, the Court said.",
+          "The Court directed the Appellant, M/s Guru Ramdas Constructions, to mobilise all machinery and resources within 15 days of issuance of the work order.",
+          "It must also undertake not to seek any extension of the stipulated completion period (16 months)."
         ],
         "bullets": [
           {
             "icon": "📍",
             "label": "Location",
-            "text": "Ottawa"
+            "text": "Delhi's Ghazipur"
           }
         ],
         "sentences": [
           {
-            "text": "The decision was among 21 outcomes announced following bilateral talks between Prime Minister Narendra Modi and his Canadian counterpart Mark Carney in Ottawa on Saturday.",
-            "source": "Telangana Today",
-            "item_id": "4031db93a61a757d43a0f2d0:article",
+            "text": "The Supreme Court has directed that approximately 69 lakh metric tonnes of legacy waste at Delhi's Ghazipur dumpsite be cleared through bio-mining and bio-remediation within 16 months from the date of signing of the agreement, including the mobilisation period.",
+            "source": "LiveLaw",
+            "item_id": "29fcd8d177cda463c5db125f:article",
             "composed": false
           },
           {
-            "text": "India and Canada will elevate their Nuclear Cooperation Working Group to national security adviser level, among 21 outcomes announced after Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney held talks in Ottawa.",
-            "source": "Telangana Today",
-            "item_id": "4031db93a61a757d43a0f2d0:article",
-            "composed": false
-          },
-          {
-            "text": "And we are a leader from AI to critical minerals,” Carney said.",
-            "source": "Telangana Today",
-            "item_id": "4031db93a61a757d43a0f2d0:article",
-            "composed": false
-          },
-          {
-            "text": "It comes nine months after the two countries announced a C$2.6 billion agreement for the long-term supply of Canadian uranium to India’s nuclear power plants.",
-            "source": "Telangana Today",
-            "item_id": "4031db93a61a757d43a0f2d0:article",
+            "text": "“The public interest in ensuring the timely execution of the project is undeniable.”, the Court observed, adding that under the tender, the successful bidder must achieve 15% waste reduction in the first quarter, 25% in each of the next two quarters, 10% in the fourth quarter and the remaining 25% in the final four months.",
+            "source": "LiveLaw",
+            "item_id": "29fcd8d177cda463c5db125f:article",
             "composed": false
           }
         ],
-        "source": "Telangana Today",
+        "source": "LiveLaw",
         "corroborating": [],
-        "url": "https://telanganatoday.com/india-canada-elevate-nuclear-group"
+        "url": "https://www.livelaw.in/supreme-court/supreme-court-directs-contractor-to-clear-69-lakh-mt-waste-at-ghazipur-dumpsite-within-16-months-562323"
       },
       "group_size": 1,
-      "label": "📰 NEWS",
+      "label": "⚡ JUST IN",
       "enrichment": "article"
     },
     {
@@ -762,7 +749,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariffs' in title weight 40",
         "scale: national scope",
-        "recency: fresh (5.3h ago) +4",
+        "recency: fresh (5.4h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 23.6, score 40 -> HIGH"
