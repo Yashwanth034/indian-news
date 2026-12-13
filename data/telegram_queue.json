@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T11:02:29.125827+00:00",
-  "count": 7,
+  "generated_at": "2026-12-13T11:12:19.229823+00:00",
+  "count": 8,
   "stories": [
     {
       "event_id": "03d782669edbdb011a0286dc",
@@ -45,7 +45,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'terror attack' in title weight 84",
         "scale: national scope",
-        "recency: fresh (5.5h ago) +4",
+        "recency: fresh (5.6h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 84, stack 24.8, score 84 -> IMMEDIATE"
@@ -168,7 +168,7 @@
         "event term: 'election results' in summary weight 38.4",
         "event term: 'election' in summary weight 34.8",
         "scale: state scope (delhi)",
-        "recency: fresh (3.9h ago) +4",
+        "recency: fresh (4.0h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 58, stack 45, score 58 -> HIGH"
@@ -210,6 +210,107 @@
         "source": "Business Standard",
         "corroborating": [],
         "url": "https://www.business-standard.com/companies/news/from-election-day-petition-to-settlement-ongc-s-13-yr-gas-dispute-ends-126121300287_1.html"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
+      "event_id": "8a891ece5c52a08c3c58bf23",
+      "story_id": "8a891ece5c52a08c3c58bf23",
+      "headline": "India-Canada FTA: Textiles, auto components likely to gain most from tariff cuts",
+      "title": "India-Canada FTA: Textiles, auto components likely to gain most from tariff cuts",
+      "summary": "Tariff reductions under the proposed India-Canada agreement could benefit Indian clothing, textile made-ups and automobile component exporters. Canada already admits many imports duty-free, limiting gains elsewhere and making quality, regulatory compliance and value addition important. India exported $4.67 billion in goods to Canada in FY26, while imports reached $3.3 billion, creating a surplus. CEPA negotiations concluded in Ottawa, with Canada set to remove duties on 98% of tariff lines.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-canada-trade-deal-textiles-auto-components-likely-to-gain-most-from-tariff-cuts-says-gtri/articleshow/136699089.cms",
+      "source": "Times of India",
+      "primary_source": false,
+      "tier": 2,
+      "category": "economy-finance",
+      "secondary_categories": [
+        "business-industry",
+        "international-affairs"
+      ],
+      "confidence": "high",
+      "score": 100.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-13T01:51:07+00:00",
+      "published_at": "2026-12-13T10:46:29+00:00",
+      "effective_at": "2026-12-13T10:46:29+00:00",
+      "independent_source_groups": 2,
+      "source_groups": {
+        "business-standard": {
+          "kind": "independent",
+          "source_ids": [
+            "business-standard"
+          ],
+          "count": 1
+        },
+        "indiatimes": {
+          "kind": "independent",
+          "source_ids": [
+            "times-of-india"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: corroborated by 2 independent sources",
+        "major: category importance 1.2 >= 1.2",
+        "category: economy-finance (importance 1.2, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (times-of-india) +2",
+        "source: event has 2 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
+        "event term: 'tariff' in title weight 40",
+        "event term: 'tariff' in summary weight 24",
+        "scale: national scope",
+        "recency: fresh (9.4h ago) +4",
+        "category: economy-finance (importance 1.2) +3.6",
+        "geo: national",
+        "dominant event 40, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "Tariff reductions under the proposed India-Canada agreement could benefit Indian clothing, textile made-ups and automobile component exporters.",
+          "Canada already admits many imports duty-free, limiting gains elsewhere and making quality, regulatory compliance and value addition important."
+        ],
+        "body": [
+          "India exported $4.67 billion in goods to Canada in FY26, while imports reached $3.3 billion, creating a surplus.",
+          "CEPA negotiations concluded in Ottawa, with Canada set to remove duties on 98% of tariff lines."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "FY"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "India exported $4.67 billion in goods to Canada in FY26, while imports reached $3.3 billion, creating a surplus.",
+            "source": "Times of India",
+            "item_id": "8a891ece5c52a08c3c58bf23",
+            "composed": false
+          },
+          {
+            "text": "CEPA negotiations concluded in Ottawa, with Canada set to remove duties on 98% of tariff lines.",
+            "source": "Times of India",
+            "item_id": "8a891ece5c52a08c3c58bf23",
+            "composed": false
+          }
+        ],
+        "source": "Times of India",
+        "corroborating": [],
+        "url": "https://timesofindia.indiatimes.com/business/india-business/india-canada-trade-deal-textiles-auto-components-likely-to-gain-most-from-tariff-cuts-says-gtri/articleshow/136699089.cms"
       },
       "group_size": 1,
       "label": "📰 NEWS",
@@ -258,7 +359,7 @@
         "event term: 'tariff' in summary weight 24",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -356,7 +457,7 @@
         "event term: 'inflation' in title weight 36",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: fresh (3.8h ago) +4",
+        "recency: fresh (3.9h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -480,7 +581,7 @@
         "event term: 'inflation' in summary weight 21.6",
         "event term: 'final' in summary weight 6",
         "scale: national scope",
-        "recency: fresh (5.5h ago) +4",
+        "recency: fresh (5.7h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -612,7 +713,7 @@
         "event term: 'verdict' in summary weight 13.2",
         "event term: 'chief justice' in summary weight 25.2",
         "scale: state scope (delhi)",
-        "recency: fresh (3.3h ago) +4",
+        "recency: fresh (3.4h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 26.4, stack 40.4, score 40.4 -> HIGH"
@@ -741,7 +842,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariffs' in title weight 40",
         "scale: national scope",
-        "recency: fresh (3.5h ago) +4",
+        "recency: fresh (3.7h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 23.6, score 40 -> HIGH"
