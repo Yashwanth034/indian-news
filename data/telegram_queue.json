@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T10:22:33.800114+00:00",
-  "count": 23,
+  "generated_at": "2026-12-14T10:32:46.438084+00:00",
+  "count": 24,
   "stories": [
     {
       "event_id": "5677b55f198b069cd89c536d",
@@ -62,7 +62,7 @@
         "event term: 'earthquake' in title weight 82",
         "event term: 'earthquake' in summary weight 49.2",
         "scale: national scope",
-        "recency: breaking (2.2h ago) +8",
+        "recency: breaking (2.4h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -173,7 +173,7 @@
         "event term: 'cabinet approves' in title weight 44",
         "scale: state scope (assam)",
         "scale: 1 people-affected figures",
-        "recency: breaking (2.8h ago) +8",
+        "recency: breaking (3.0h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 64, stack 45, score 64 -> URGENT"
@@ -292,7 +292,7 @@
         "event term: 'government approves' in title weight 40",
         "event term: 'war' in summary weight 49.2",
         "scale: national scope",
-        "recency: breaking (0.4h ago) +8",
+        "recency: breaking (0.5h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 49.2, stack 45, score 49.2 -> HIGH"
@@ -411,7 +411,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'pandemic' in summary weight 49.2",
         "scale: state scope (karnataka)",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "geo: national significance (local/state event)",
         "dominant event 49.2, stack 18, score 49.2 -> HIGH",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -502,7 +502,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
-        "recency: fresh (3.3h ago) +4",
+        "recency: fresh (3.4h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 27.6, stack 45, score 45 -> HIGH"
@@ -547,6 +547,99 @@
         "url": "https://www.business-standard.com/companies/news/sc-proposes-ex-cji-as-sole-arbitrator-in-1-trillion-kalyani-family-dispute-126121400396_1.html"
       },
       "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
+      "event_id": "cff708bd652513f56fec6ce2",
+      "story_id": "cff708bd652513f56fec6ce2",
+      "headline": "Supreme Court refuses Anand Mohan’s plea seeking more time to surrender, asks him to return to jail first",
+      "title": "Supreme Court refuses Anand Mohan’s plea seeking more time to surrender, asks him to return to jail first",
+      "summary": "On November 26, Supreme Court quashed the remission granted to him by the Bihar government in the 1994 murder case of then Gopalganj district magistrate G Krishnaiah.",
+      "url": "https://www.thehindu.com/news/national/supreme-court-refuses-anand-mohans-plea-seeking-more-time-to-surrender-asks-him-to-return-to-jail-first/article71813049.ece",
+      "source": "The Hindu",
+      "primary_source": false,
+      "tier": 2,
+      "category": "courts-law",
+      "secondary_categories": [
+        "crime-public-safety"
+      ],
+      "confidence": "high",
+      "score": 82.2,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-14T06:58:15+00:00",
+      "published_at": "2026-12-14T06:58:15+00:00",
+      "effective_at": "2026-12-14T06:58:15+00:00",
+      "independent_source_groups": 2,
+      "source_groups": {
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "the-hindu"
+          ],
+          "count": 1
+        },
+        "national-herald": {
+          "kind": "independent",
+          "source_ids": [
+            "national-herald"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: corroborated by 2 independent sources",
+        "major: category importance 1.1 >= 1.1",
+        "category: courts-law (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (the-hindu) +2",
+        "source: event has 2 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
+        "event term: 'supreme court' in title weight 44",
+        "event term: 'supreme court' in summary weight 26.4",
+        "scale: national scope",
+        "recency: fresh (3.6h ago) +4",
+        "category: courts-law (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 44, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": "bihar",
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "On November 26, Supreme Court quashed the remission granted to him by the Bihar government in the 1994 murder case of then Gopalganj district magistrate G Krishnaiah.",
+          "\"First you surrender,\" the Court told the former MP."
+        ],
+        "body": [],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "On November 26, Supreme Court quashed the remission granted to him by the Bihar government in the 1994 murder case of then Gopalganj district magistrate G Krishnaiah.",
+            "source": "The Hindu",
+            "item_id": "cff708bd652513f56fec6ce2",
+            "composed": false
+          },
+          {
+            "text": "\"First you surrender,\" the Court told the former MP.",
+            "source": "LiveLaw",
+            "item_id": "f973fca2042b389bb8e06fee",
+            "composed": false
+          }
+        ],
+        "source": "The Hindu",
+        "corroborating": [
+          "LiveLaw"
+        ],
+        "url": "https://www.thehindu.com/news/national/supreme-court-refuses-anand-mohans-plea-seeking-more-time-to-surrender-asks-him-to-return-to-jail-first/article71813049.ece"
+      },
+      "group_size": 2,
       "label": "📰 NEWS",
       "enrichment": "rss"
     },
@@ -596,7 +689,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "scale: national scope",
         "scale: multi-state (3 states)",
-        "recency: breaking (0.5h ago) +8",
+        "recency: breaking (0.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 26.4, stack 45, score 45 -> HIGH"
@@ -715,7 +808,7 @@
         "event term: 'inflation' in title weight 36",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (1.8h ago) +8",
+        "recency: breaking (1.9h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -837,7 +930,7 @@
         "event term: 'ipl' in summary weight 8.4",
         "scale: national scope",
         "scale: multi-state (3 states)",
-        "recency: breaking (1.8h ago) +8",
+        "recency: breaking (1.9h ago) +8",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -932,7 +1025,7 @@
         "event term: 'union budget' in title weight 44",
         "event term: 'drought' in title weight 36",
         "scale: state scope (karnataka)",
-        "recency: breaking (1.8h ago) +8",
+        "recency: breaking (2.0h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1034,7 +1127,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (2.2h ago) +8",
+        "recency: breaking (2.4h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1137,7 +1230,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (2.6h ago) +8",
+        "recency: breaking (2.8h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1249,7 +1342,7 @@
         "event term: 'inflation' in title weight 36",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: fresh (3.4h ago) +4",
+        "recency: fresh (3.5h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -1296,90 +1389,6 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "cff708bd652513f56fec6ce2",
-      "story_id": "cff708bd652513f56fec6ce2",
-      "headline": "Supreme Court refuses Anand Mohan’s plea seeking more time to surrender, asks him to return to jail first",
-      "title": "Supreme Court refuses Anand Mohan’s plea seeking more time to surrender, asks him to return to jail first",
-      "summary": "On November 26, Supreme Court quashed the remission granted to him by the Bihar government in the 1994 murder case of then Gopalganj district magistrate G Krishnaiah.",
-      "url": "https://www.thehindu.com/news/national/supreme-court-refuses-anand-mohans-plea-seeking-more-time-to-surrender-asks-him-to-return-to-jail-first/article71813049.ece",
-      "source": "The Hindu",
-      "primary_source": false,
-      "tier": 2,
-      "category": "courts-law",
-      "secondary_categories": [
-        "crime-public-safety"
-      ],
-      "confidence": "medium",
-      "score": 82.2,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-14T06:58:15+00:00",
-      "published_at": "2026-12-14T06:58:15+00:00",
-      "effective_at": "2026-12-14T06:58:15+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "thehindu": {
-          "kind": "independent",
-          "source_ids": [
-            "the-hindu"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (the-hindu) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "event term: 'supreme court' in summary weight 26.4",
-        "scale: national scope",
-        "recency: fresh (3.4h ago) +4",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": "bihar",
-      "national_significance": true,
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "On November 26, Supreme Court quashed the remission granted to him by the Bihar government in the 1994 murder case of then Gopalganj district magistrate G Krishnaiah.",
-          "\"First you surrender,\" the Court told the former MP."
-        ],
-        "body": [],
-        "bullets": [],
-        "sentences": [
-          {
-            "text": "On November 26, Supreme Court quashed the remission granted to him by the Bihar government in the 1994 murder case of then Gopalganj district magistrate G Krishnaiah.",
-            "source": "The Hindu",
-            "item_id": "cff708bd652513f56fec6ce2",
-            "composed": false
-          },
-          {
-            "text": "\"First you surrender,\" the Court told the former MP.",
-            "source": "LiveLaw",
-            "item_id": "f973fca2042b389bb8e06fee",
-            "composed": false
-          }
-        ],
-        "source": "The Hindu",
-        "corroborating": [
-          "LiveLaw"
-        ],
-        "url": "https://www.thehindu.com/news/national/supreme-court-refuses-anand-mohans-plea-seeking-more-time-to-surrender-asks-him-to-return-to-jail-first/article71813049.ece"
-      },
-      "group_size": 2,
-      "label": "📰 NEWS",
-      "enrichment": "rss"
-    },
-    {
       "event_id": "5a22a23ed8b51174e50a130c",
       "story_id": "5a22a23ed8b51174e50a130c",
       "headline": "India’s GDP growth to moderate to 7% in 2027, says Fitch",
@@ -1422,7 +1431,7 @@
         "event term: 'gdp' in title weight 38",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: fresh (3.7h ago) +4",
+        "recency: fresh (3.8h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 38, stack 45, score 45 -> HIGH"
@@ -1534,7 +1543,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "event term: 'steps down' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (5.4h ago) +4",
+        "recency: fresh (5.6h ago) +4",
         "category: energy-environment (importance 1) +1.2",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -1653,7 +1662,7 @@
         "event term: 'drought' in summary weight 21.6",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: state scope (karnataka)",
-        "recency: breaking (0.5h ago) +8",
+        "recency: breaking (0.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 44.4, score 44.4 -> HIGH"
@@ -1773,7 +1782,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1882,7 +1891,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (2.1h ago) +8",
+        "recency: breaking (2.2h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1991,7 +2000,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (3.8h ago) +4",
+        "recency: fresh (3.9h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -2112,7 +2121,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (4.3h ago) +4",
+        "recency: fresh (4.5h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -2230,7 +2239,7 @@
         "event term: 'tariff' in summary weight 24",
         "event term: 'tariffs' in summary weight 24",
         "scale: state scope (odisha)",
-        "recency: fresh (4.4h ago) +4",
+        "recency: fresh (4.6h ago) +4",
         "category: business-industry (importance 1) +1.2",
         "geo: national significance (local/state event)",
         "dominant event 24, stack 43.2, score 43.2 -> HIGH"
@@ -2378,7 +2387,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'world cup' in title weight 42",
         "scale: national scope",
-        "recency: fresh (3.9h ago) +4",
+        "recency: fresh (4.1h ago) +4",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 42, stack 20, score 42 -> HIGH"
@@ -2458,6 +2467,128 @@
       "enrichment": "article"
     },
     {
+      "event_id": "270e46ff05bc0d6289ea7b40",
+      "story_id": "270e46ff05bc0d6289ea7b40",
+      "headline": "DMart's Premia rice flour found unsafe, FSSAI sanctions prosecution; check stock reaction",
+      "title": "DMart's Premia rice flour found unsafe, FSSAI sanctions prosecution; check stock reaction",
+      "summary": "The sample contained chlorpyrifos, an organophosphate pesticide, at levels above the permissible limit.",
+      "url": "https://www.businesstoday.in/markets/stocks/story/dmarts-premia-rice-flour-found-unsafe-fssai-sanctions-prosecution-check-stock-reaction-573159-2026-12-14",
+      "source": "Business Today",
+      "primary_source": false,
+      "tier": 3,
+      "category": "agriculture-rural",
+      "secondary_categories": [
+        "international-affairs"
+      ],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 40.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-14T10:10:50+00:00",
+      "published_at": "2026-12-14T10:10:50+00:00",
+      "effective_at": "2026-12-14T10:10:50+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "indiatoday": {
+          "kind": "independent",
+          "source_ids": [
+            "business-today"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "category: agriculture-rural (importance 1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (business-today) +1",
+        "source: specialist (business-today) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'sanctions' in title weight 40",
+        "scale: national scope",
+        "recency: breaking (0.4h ago) +8",
+        "category: agriculture-rural (importance 1) +1.2",
+        "geo: national",
+        "dominant event 40, stack 29.2, score 40 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "article_sentences": [
+        "Shares of Avenue Supermarts Ltd, the parent of retail chain DMart, fell on Monday after the Food Safety and Standards Authority of India (FSSAI) sanctioned prosecution against Align Retail Trades Ltd and others following laboratory tests that reportedly found DMart's Premia pre-packed rice flour unsafe.",
+        "According to an NDTV Profit report, the sample contained chlorpyrifos, an organophosphate pesticide, at levels above the permissible limit.",
+        "DMart is owned and operated by Avenue Supermarts.",
+        "The stock declined to a low of Rs 3,501.55, down 0.93% from its previous close of Rs 3,534.40.",
+        "It opened at Rs 3,535 and touched a high of Rs 3,610.65 during the session.",
+        "The prosecution has been sanctioned under Section 59 of the Food Safety and Standards Act, 2006.",
+        "However, the referral laboratory could not test the sample because it had expired, the report said.",
+        "The report did not specify when the prosecution was sanctioned, where the case would be filed or the quantity of chlorpyrifos detected in the sample.",
+        "It also did not include a response from the companies.",
+        "What is chlorpyrifos?",
+        "Chlorpyrifos (CPS), is an organophosphate pesticide that has been used on crops, animals, in buildings, and in other settings, to kill several pests, including insects and worms.",
+        "Chlorpyrifos is considered moderately hazardous to humans by the World Health Organization based on acute toxicity information."
+      ],
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "Shares of Avenue Supermarts Ltd, the parent of retail chain DMart, fell on Monday after the Food Safety and Standards Authority of India (FSSAI) sanctioned prosecution against Align Retail Trades Ltd and others following laboratory tests that reportedly found DMart's Premia pre-packed rice flour unsafe.",
+          "According to an NDTV Profit report, the sample contained chlorpyrifos, an organophosphate pesticide, at levels above the permissible limit."
+        ],
+        "body": [
+          "DMart is owned and operated by Avenue Supermarts.",
+          "The stock declined to a low of Rs 3,501.55, down 0.93% from its previous close of Rs 3,534.40.",
+          "It opened at Rs 3,535 and touched a high of Rs 3,610.65 during the session.",
+          "The prosecution has been sanctioned under Section 59 of the Food Safety and Standards Act, 2006.",
+          "However, the referral laboratory could not test the sample because it had expired, the report said.",
+          "The report did not specify when the prosecution was sanctioned, where the case would be filed or the quantity of chlorpyrifos detected in the sample.",
+          "It also did not include a response from the companies.",
+          "What is chlorpyrifos?"
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Rs"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "It opened at Rs 3,535 and touched a high of Rs 3,610.65 during the session.",
+            "source": "Business Today",
+            "item_id": "270e46ff05bc0d6289ea7b40:article",
+            "composed": false
+          },
+          {
+            "text": "The prosecution has been sanctioned under Section 59 of the Food Safety and Standards Act, 2006.",
+            "source": "Business Today",
+            "item_id": "270e46ff05bc0d6289ea7b40:article",
+            "composed": false
+          },
+          {
+            "text": "Shares of Avenue Supermarts Ltd, the parent of retail chain DMart, fell on Monday after the Food Safety and Standards Authority of India (FSSAI) sanctioned prosecution against Align Retail Trades Ltd and others following laboratory tests that reportedly found DMart's Premia pre-packed rice flour unsafe.",
+            "source": "Business Today",
+            "item_id": "270e46ff05bc0d6289ea7b40:article",
+            "composed": false
+          },
+          {
+            "text": "The stock declined to a low of Rs 3,501.55, down 0.93% from its previous close of Rs 3,534.40.",
+            "source": "Business Today",
+            "item_id": "270e46ff05bc0d6289ea7b40:article",
+            "composed": false
+          }
+        ],
+        "source": "Business Today",
+        "corroborating": [],
+        "url": "https://www.businesstoday.in/markets/stocks/story/dmarts-premia-rice-flour-found-unsafe-fssai-sanctions-prosecution-check-stock-reaction-573159-2026-12-14"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "article"
+    },
+    {
       "event_id": "40a9b3dd46ea0ba6fd841832",
       "story_id": "40a9b3dd46ea0ba6fd841832",
       "headline": "Indian-born Nithya Raman sworn in as LA mayor, first South Asian woman to lead City Hall",
@@ -2496,7 +2627,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'sworn in' in title weight 40",
         "scale: national scope",
-        "recency: breaking (0.7h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "geo: national",
         "dominant event 40, stack 24, score 40 -> HIGH",
         "candidate gate: no category but HIGH+ priority -> allowed"
