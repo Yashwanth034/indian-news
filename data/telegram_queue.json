@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T08:32:36.861775+00:00",
-  "count": 21,
+  "generated_at": "2026-12-14T08:42:07.667615+00:00",
+  "count": 19,
   "stories": [
     {
       "event_id": "5677b55f198b069cd89c536d",
@@ -52,7 +52,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'earthquake' in summary weight 49.2",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (0.4h ago) +8",
+        "recency: breaking (0.5h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 49.2, stack 23, score 49.2 -> HIGH"
@@ -125,31 +125,40 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "51cbcc5907727ea7725a0254",
-      "story_id": "51cbcc5907727ea7725a0254",
-      "headline": "Assam Cabinet Approves Rs 1,818 Crore Flood Relief Package for 3.41 Lakh People",
-      "title": "Assam Cabinet Approves Rs 1,818 Crore Flood Relief Package for 3.41 Lakh People",
-      "summary": "",
-      "url": "https://www.sentinelassam.com/breakingnews/assam-cabinet-approves-rs-1818-crore-flood-relief-package-for-341-lakh-people",
-      "source": "The Sentinel (Assam)",
+      "event_id": "01db6e2933a25adbf4d187f5",
+      "story_id": "01db6e2933a25adbf4d187f5",
+      "headline": "Special ₹26,000 crore package for Bengaluru and drought relief among key demands from Karnataka ahead of Union Budget 2027-28",
+      "title": "Special ₹26,000 crore package for Bengaluru and drought relief among key demands from Karnataka ahead of Union Budget 2027-28",
+      "summary": "The demands were presented by Chief Minister D.K. Shivakumar, who met Finance Minister Nirmala Sitharaman on December 14",
+      "url": "https://www.thehindu.com/news/national/karnataka/special-26000-crore-package-for-bengaluru-and-drought-relief-among-key-demands-from-karnataka-ahead-of-union-budget-2026-27/article71813012.ece",
+      "source": "The Hindu",
       "primary_source": false,
-      "tier": 3,
-      "category": "weather-disasters",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 100.0,
-      "priority_score": 64.0,
-      "priority_level": "URGENT",
+      "tier": 2,
+      "category": "economy-finance",
+      "secondary_categories": [
+        "weather-disasters"
+      ],
+      "confidence": "high",
+      "score": 80.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-14T07:34:38+00:00",
-      "published_at": "2026-12-14T07:34:38+00:00",
-      "effective_at": "2026-12-14T07:34:38.105000+00:00",
-      "independent_source_groups": 1,
+      "event_time": "2026-12-14T07:53:33+00:00",
+      "published_at": "2026-12-14T08:34:55+00:00",
+      "effective_at": "2026-12-14T08:34:55+00:00",
+      "independent_source_groups": 2,
       "source_groups": {
-        "sentinel-assam": {
+        "indiatimes": {
           "kind": "independent",
           "source_ids": [
-            "sentinel-assam"
+            "economic-times"
+          ],
+          "count": 1
+        },
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "the-hindu"
           ],
           "count": 1
         }
@@ -158,91 +167,300 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
-        "major: category importance 1.4 >= 1.2",
-        "major: urgent category",
-        "major: significance event 'Flood'",
-        "category: weather-disasters (importance 1.4, urgent=True)",
+        "major: corroborated by 2 independent sources",
+        "major: category importance 1.2 >= 1.2",
+        "major: significance event 'drought'",
+        "category: economy-finance (importance 1.2, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (sentinel-assam) +1",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'flood' in title weight 64",
-        "event term: 'cabinet approves' in title weight 44",
-        "scale: state scope (assam)",
-        "scale: 1 people-affected figures",
-        "recency: breaking (1.0h ago) +8",
-        "category: weather-disasters (importance 1.4) +6",
+        "source: tier 2 (the-hindu) +2",
+        "source: event has 2 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
+        "event term: 'union budget' in title weight 44",
+        "event term: 'drought' in title weight 36",
+        "scale: state scope (karnataka)",
+        "recency: breaking (0.8h ago) +8",
+        "category: economy-finance (importance 1.2) +3.6",
         "geo: national significance (local/state event)",
-        "dominant event 64, stack 45, score 64 -> URGENT"
+        "dominant event 44, stack 45, score 45 -> HIGH"
       ],
       "geo_scope": "state",
-      "state": "assam",
+      "state": "karnataka",
       "national_significance": true,
       "article_sentences": [
-        "Guwahati: The 16th Assam Legislative Assembly began its five-day Winter Session at the Assembly Chamber in Dispur on Monday, 14th December with the government preparing to introduce a single-window investment law, Green Cess Bill and supplementary demands for grants for 2026–27.",
-        "The session follows key cabinet approvals chaired by Chief Minister Himanta Biswa Sarma.",
-        "The House will meet at 9:30 am, starting with Question Hour.",
-        "Zero Hour, the introduction of government bills and financial business will follow, while obituary references will conclude the day's proceedings.",
-        "Among the key legislative proposals expected during the session are a single-window investment law and a Green Cess Bill.",
-        "The government is also set to present the supplementary demands for grants for the financial year 2026–27.",
-        "The proposed legislative business follows a cabinet meeting chaired by Chief Minister Himanta Biswa Sarma on Sunday.",
-        "The Assam Cabinet cleared several important proposals ahead of the Winter Session, including the single-window investment law and Green Cess Bill.",
-        "These proposals are expected to form part of the government's legislative agenda during the five-day Assembly proceedings.",
-        "Alongside the legislative proposals, the Assam Cabinet approved a Rs 1,818.41 crore flood relief and rehabilitation package for affected families across the state.",
-        "As per the government's announcement, the measures will benefit 3,41,523 people across flood-affected districts.",
-        "The total package includes Rs 1,526.26 crore in fresh financial assistance and Rs 292.15 crore for relief measures already undertaken."
+        "Karnataka’s Chief Minister D.K. Shivakumar met Finance Minister Nirmala Sitharaman and presented a set of State-specific demands ahead of the presentation of the Union Budget.",
+        "Among the key demands were a special package worth ₹26,000 for Bengaluru infrastructure development and drought relief of ₹22,400.58 crore.",
+        "Release the ₹ 6,530 crore of 15th Finance Commission grants not released to the State.",
+        "Adopt the approach as a national model for Centre and State tax administrations and fund risk-management systems through a central mechanism thereby ensuring standardisation across jurisdictions to facilitate timely and adequate access to States to complete State-specific GST data from GSTN, with sufficient API access to enable retrieval of the State’s data.",
+        "Amend Article 276 of the Constitution to provide for differentiated annual ceiling on Professional Tax, to be prescribed and periodically revised by the Union Government.",
+        "This would let States set progressive slabs based on salary, professional receipts or business turnover within these ceilings.",
+        "Repeal Section 9D so as to preserve the State’s constitutional taxing domain."
+      ],
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "Karnataka’s Chief Minister D.K. Shivakumar met Finance Minister Nirmala Sitharaman and presented a set of State-specific demands ahead of the presentation of the Union Budget.",
+          "Among the key demands were a special package worth ₹26,000 for Bengaluru infrastructure development and drought relief of ₹22,400.58 crore."
+        ],
+        "body": [
+          "Release the ₹ 6,530 crore of 15th Finance Commission grants not released to the State.",
+          "Adopt the approach as a national model for Centre and State tax administrations and fund risk-management systems through a central mechanism thereby ensuring standardisation across jurisdictions to facilitate timely and adequate access to States to complete State-specific GST data from GSTN, with sufficient API access to enable retrieval of the State’s data.",
+          "Amend Article 276 of the Constitution to provide for differentiated annual ceiling on Professional Tax, to be prescribed and periodically revised by the Union Government.",
+          "This would let States set progressive slabs based on salary, professional receipts or business turnover within these ceilings.",
+          "Repeal Section 9D so as to preserve the State’s constitutional taxing domain.",
+          "The demands were presented by Chief Minister D.K. Shivakumar, who met Finance Minister Nirmala Sitharaman on December 14."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "Release the ₹ 6,530 crore of 15th Finance Commission grants not released to the State.",
+            "source": "The Hindu",
+            "item_id": "01db6e2933a25adbf4d187f5:article",
+            "composed": false
+          },
+          {
+            "text": "Among the key demands were a special package worth ₹26,000 for Bengaluru infrastructure development and drought relief of ₹22,400.58 crore.",
+            "source": "The Hindu",
+            "item_id": "01db6e2933a25adbf4d187f5:article",
+            "composed": false
+          },
+          {
+            "text": "Amend Article 276 of the Constitution to provide for differentiated annual ceiling on Professional Tax, to be prescribed and periodically revised by the Union Government.",
+            "source": "The Hindu",
+            "item_id": "01db6e2933a25adbf4d187f5:article",
+            "composed": false
+          }
+        ],
+        "source": "The Hindu",
+        "corroborating": [],
+        "url": "https://www.thehindu.com/news/national/karnataka/special-26000-crore-package-for-bengaluru-and-drought-relief-among-key-demands-from-karnataka-ahead-of-union-budget-2026-27/article71813012.ece"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
+      "enrichment": "article"
+    },
+    {
+      "event_id": "4b2ae0da213c210b70258433",
+      "story_id": "4b2ae0da213c210b70258433",
+      "headline": "SC proposes ex-CJI as sole arbitrator in ₹1 trillion Kalyani family dispute",
+      "title": "SC proposes ex-CJI as sole arbitrator in ₹1 trillion Kalyani family dispute",
+      "summary": "The Supreme Court on Monday proposed appointing a former Chief Justice of India (CJI) as the sole arbitrator to resolve the Rs 1 lakh crore inheritance dispute within the Kalyani family, suggesting that the proceedings be concluded within six months. On November 23, the top court was informed that mediation, undertaken by former apex court judge Justice L Nageswara Rao, to resolve the long-running inheritance dispute over the Kalyani family's ancestral wealth has failed. A bench comprising Chief Justice of India Surya Kant and Justices Joymalya Bagchi and V Mohana also expressed displeasure over public statements being made by family members against one another, stressing the need to maintain restraint while efforts are underway to find an amicable solution. The bench indicated that it could issue directions restraining the parties from making derogatory or disparaging remarks against each other. It also proposed that pending litigation be kept in abeyance if the parties agree to .",
+      "url": "https://www.business-standard.com/companies/news/sc-proposes-ex-cji-as-sole-arbitrator-in-1-trillion-kalyani-family-dispute-126121400396_1.html",
+      "source": "Business Standard",
+      "primary_source": false,
+      "tier": 3,
+      "category": "courts-law",
+      "secondary_categories": [],
+      "confidence": "high",
+      "score": 86.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-14T07:06:35+00:00",
+      "published_at": "2026-12-14T07:06:35+00:00",
+      "effective_at": "2026-12-14T07:06:35+00:00",
+      "independent_source_groups": 2,
+      "source_groups": {
+        "pti": {
+          "kind": "wire",
+          "source_ids": [
+            "business-standard"
+          ],
+          "count": 1
+        },
+        "indiatoday": {
+          "kind": "independent",
+          "source_ids": [
+            "business-today"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: corroborated by 2 independent sources",
+        "major: category importance 1.1 >= 1.1",
+        "category: courts-law (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (business-standard) +1",
+        "source: specialist (business-standard) +5",
+        "source: event has 2 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
+        "event term: 'supreme court' in summary weight 26.4",
+        "event term: 'chief justice' in summary weight 25.2",
+        "event term: 'chief justice of india' in summary weight 27.6",
+        "scale: national scope",
+        "recency: breaking (1.6h ago) +8",
+        "category: courts-law (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 27.6, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "The Supreme Court on Monday proposed appointing a former Chief Justice of India (CJI) as the sole arbitrator to resolve the Rs 1 lakh crore inheritance dispute within the Kalyani family, suggesting that the proceedings be concluded within six months.",
+          "On November 23, the top court was informed that mediation, undertaken by former apex court judge Justice L Nageswara Rao, to resolve the long-running inheritance dispute over the Kalyani family's ancestral wealth has failed."
+        ],
+        "body": [
+          "A bench comprising Chief Justice of India Surya Kant and Justices Joymalya Bagchi and V Mohana also expressed displeasure over public statements being made by family members against one another, stressing the need to maintain restraint while efforts are underway to find an amicable solution.",
+          "The bench indicated that it could issue directions restraining the parties from making derogatory or disparaging remarks against each other.",
+          "It also proposed that pending litigation be kept in abeyance if the parties agree to."
+        ],
+        "bullets": [
+          {
+            "icon": "⚠️",
+            "label": "Status",
+            "text": "underway"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "The Supreme Court on Monday proposed appointing a former Chief Justice of India (CJI) as the sole arbitrator to resolve the Rs 1 lakh crore inheritance dispute within the Kalyani family, suggesting that the proceedings be concluded within six months.",
+            "source": "Business Standard",
+            "item_id": "4b2ae0da213c210b70258433",
+            "composed": false
+          },
+          {
+            "text": "On November 23, the top court was informed that mediation, undertaken by former apex court judge Justice L Nageswara Rao, to resolve the long-running inheritance dispute over the Kalyani family's ancestral wealth has failed.",
+            "source": "Business Standard",
+            "item_id": "4b2ae0da213c210b70258433",
+            "composed": false
+          }
+        ],
+        "source": "Business Standard",
+        "corroborating": [],
+        "url": "https://www.business-standard.com/companies/news/sc-proposes-ex-cji-as-sole-arbitrator-in-1-trillion-kalyani-family-dispute-126121400396_1.html"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
+      "event_id": "6195453f66475391f0a351eb",
+      "story_id": "6195453f66475391f0a351eb",
+      "headline": "India’s wholesale inflation eases to 11.9% in November, but experts flag retail price risks",
+      "title": "India’s wholesale inflation eases to 11.9% in November, but experts flag retail price risks",
+      "summary": "Economists cautioned that elevated production costs, commodity trends and crop prospects could influence consumer prices despite the latest moderation in wholesale inflation",
+      "url": "https://www.thehindubusinessline.com/economy/indias-wholesale-inflation-eases-to-119-in-november-but-experts-flag-retail-price-risks/article71813292.ece",
+      "source": "The Hindu BusinessLine",
+      "primary_source": false,
+      "tier": 3,
+      "category": "economy-finance",
+      "secondary_categories": [
+        "business-industry",
+        "agriculture-rural"
+      ],
+      "confidence": "medium",
+      "score": 55.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-14T08:36:52+00:00",
+      "published_at": "2026-12-14T08:36:52+00:00",
+      "effective_at": "2026-12-14T08:36:52+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "businessline"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.2 >= 1.2",
+        "category: economy-finance (importance 1.2, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (businessline) +1",
+        "source: specialist (businessline) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'inflation' in title weight 36",
+        "event term: 'inflation' in summary weight 21.6",
+        "scale: national scope",
+        "recency: breaking (0.1h ago) +8",
+        "category: economy-finance (importance 1.2) +3.6",
+        "geo: national",
+        "dominant event 36, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "article_sentences": [
+        "Wholesale inflation, based on the Wholesale Price Index (WPI), cooled to 11.9 per cent in November from 12.3 per cent in October, the Commerce & Industry Ministry reported on Monday.",
+        "However, experts still see the current print as a major concern as this high inflation is likely to impact retail inflation in the coming months.",
+        "According to a statement by the Ministry, inflation rates for major groups, namely, Primary Articles, Fuel and Power, and Manufactured Products, are 9.35 per cent, 31.22 per cent, and 9.05 per cent, respectively, in November, compared to 9.24 per cent, 32.84 per cent, and 9.54 per cent, respectively, in October.",
+        "Across groups, “Food Articles, ‘Non-Food Articles’, ‘Minerals’, ‘Coal and Lignite’, ‘Mineral Oils (Petroleum Products)’, ‘Electricity’, ‘Crude Petroleum & Natural Gas’, ‘Manufacture of Food Products’, ‘Manufacture of Textiles’, ‘Manufacture of Chemicals and Chemical Products’.",
+        "The Food Index comprises ‘Food Articles’ from the Primary Articles major group and ‘Manufacture of Food Products’ from the Manufactured Products major group.",
+        "It recorded YoY inflation of 8.55 per cent in November, down from 8.58 per cent in October.",
+        "According to Madan Sabnavis, Chief Economist at Baroda, November headline inflation is high and remains a concern.",
+        "“While the WPI is not a major consideration for monetary policy, high WPI inflation impacts the input costs of products and services included under ‘core inflation’ in CPI and hence has potential to manifest in higher CPI inflation with a lag,” he said.",
+        "Further, he expects WPI inflation to average around 10 per cent for the year with an upward bias rather than a downward one.",
+        "“The question which will be lingering in the mind is as to how much of this increase in costs would manufacturing companies be able to absorb before they start increasing their final prices,” he said.",
+        "Rahul Agrawal, Principal Economist at ICRA, attributed the moderation in the core (non-food manufacturing) segment to a sharp easing to 8.9 per cent from 9.6 per cent in the previous month.",
+        "The steep fall in global commodity prices, along with the appreciation in the USD/INR pair, led to a 0.6 per cent sequential dip in the core index in November, after a four-month gap."
       ],
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "Guwahati: The 16th Assam Legislative Assembly began its five-day Winter Session at the Assembly Chamber in Dispur on Monday, 14th December with the government preparing to introduce a single-window investment law, Green Cess Bill and supplementary demands for grants for 2026–27.",
-          "The session follows key cabinet approvals chaired by Chief Minister Himanta Biswa Sarma."
+          "Wholesale inflation, based on the Wholesale Price Index (WPI), cooled to 11.9 per cent in November from 12.3 per cent in October, the Commerce & Industry Ministry reported on Monday.",
+          "However, experts still see the current print as a major concern as this high inflation is likely to impact retail inflation in the coming months."
         ],
         "body": [
-          "The House will meet at 9:30 am, starting with Question Hour.",
-          "Zero Hour, the introduction of government bills and financial business will follow, while obituary references will conclude the day's proceedings.",
-          "Among the key legislative proposals expected during the session are a single-window investment law and a Green Cess Bill.",
-          "The government is also set to present the supplementary demands for grants for the financial year 2026–27.",
-          "The proposed legislative business follows a cabinet meeting chaired by Chief Minister Himanta Biswa Sarma on Sunday.",
-          "The Assam Cabinet cleared several important proposals ahead of the Winter Session, including the single-window investment law and Green Cess Bill.",
-          "Alongside the legislative proposals, the Assam Cabinet approved a Rs 1,818.41 crore flood relief and rehabilitation package for affected families across the state."
+          "According to a statement by the Ministry, inflation rates for major groups, namely, Primary Articles, Fuel and Power, and Manufactured Products, are 9.35 per cent, 31.22 per cent, and 9.05 per cent, respectively, in November, compared to 9.24 per cent, 32.84 per cent, and 9.54 per cent, respectively, in October.",
+          "Across groups, “Food Articles, ‘Non-Food Articles’, ‘Minerals’, ‘Coal and Lignite’, ‘Mineral Oils (Petroleum Products)’, ‘Electricity’, ‘Crude Petroleum & Natural Gas’, ‘Manufacture of Food Products’, ‘Manufacture of Textiles’, ‘Manufacture of Chemicals and Chemical Products’.",
+          "The Food Index comprises ‘Food Articles’ from the Primary Articles major group and ‘Manufacture of Food Products’ from the Manufactured Products major group.",
+          "It recorded YoY inflation of 8.55 per cent in November, down from 8.58 per cent in October.",
+          "According to Madan Sabnavis, Chief Economist at Baroda, November headline inflation is high and remains a concern.",
+          "“While the WPI is not a major consideration for monetary policy, high WPI inflation impacts the input costs of products and services included under ‘core inflation’ in CPI and hence has potential to manifest in higher CPI inflation with a lag,” he said.",
+          "Further, he expects WPI inflation to average around 10 per cent for the year with an upward bias rather than a downward one.",
+          "“The question which will be lingering in the mind is as to how much of this increase in costs would manufacturing companies be able to absorb before they start increasing their final prices,” he said."
         ],
         "bullets": [
           {
             "icon": "📍",
             "label": "Location",
-            "text": "Dispur"
-          },
-          {
-            "icon": "➡️",
-            "label": "Next",
-            "text": "These proposals are expected to form part of the government's legislative agenda during the five-day Assembly proceedings."
+            "text": "November"
           }
         ],
         "sentences": [
           {
-            "text": "Guwahati: The 16th Assam Legislative Assembly began its five-day Winter Session at the Assembly Chamber in Dispur on Monday, 14th December with the government preparing to introduce a single-window investment law, Green Cess Bill and supplementary demands for grants for 2026–27.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "51cbcc5907727ea7725a0254:article",
+            "text": "Wholesale inflation, based on the Wholesale Price Index (WPI), cooled to 11.9 per cent in November from 12.3 per cent in October, the Commerce & Industry Ministry reported on Monday.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "6195453f66475391f0a351eb:article",
             "composed": false
           },
           {
-            "text": "Alongside the legislative proposals, the Assam Cabinet approved a Rs 1,818.41 crore flood relief and rehabilitation package for affected families across the state.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "51cbcc5907727ea7725a0254:article",
+            "text": "According to a statement by the Ministry, inflation rates for major groups, namely, Primary Articles, Fuel and Power, and Manufactured Products, are 9.35 per cent, 31.22 per cent, and 9.05 per cent, respectively, in November, compared to 9.24 per cent, 32.84 per cent, and 9.54 per cent, respectively, in October.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "6195453f66475391f0a351eb:article",
             "composed": false
           },
           {
-            "text": "The proposed legislative business follows a cabinet meeting chaired by Chief Minister Himanta Biswa Sarma on Sunday.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "51cbcc5907727ea7725a0254:article",
+            "text": "It recorded YoY inflation of 8.55 per cent in November, down from 8.58 per cent in October.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "6195453f66475391f0a351eb:article",
+            "composed": false
+          },
+          {
+            "text": "According to Madan Sabnavis, Chief Economist at Baroda, November headline inflation is high and remains a concern.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "6195453f66475391f0a351eb:article",
             "composed": false
           }
         ],
-        "source": "The Sentinel (Assam)",
+        "source": "The Hindu BusinessLine",
         "corroborating": [],
-        "url": "https://www.sentinelassam.com/breakingnews/assam-cabinet-approves-rs-1818-crore-flood-relief-package-for-341-lakh-people"
+        "url": "https://www.thehindubusinessline.com/economy/indias-wholesale-inflation-eases-to-119-in-november-but-experts-flag-retail-price-risks/article71813292.ece"
       },
-      "group_size": 2,
+      "group_size": 1,
       "label": "📰 NEWS",
       "enrichment": "article"
     },
@@ -288,7 +506,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (0.4h ago) +8",
+        "recency: breaking (0.5h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -350,22 +568,20 @@
       "enrichment": "article"
     },
     {
-      "event_id": "01db6e2933a25adbf4d187f5",
-      "story_id": "01db6e2933a25adbf4d187f5",
-      "headline": "Budget 2027: Indian economy's A-Z explained",
-      "title": "Budget 2027: Indian economy's A-Z explained",
-      "summary": "The countdown to Union Budget 2027 has begun, with Finance Minister Nirmala Sitharaman preparing to present the government's financial roadmap for the next financial year. The Budget will come at a time when India's economy continues to grow at a healthy pace, but faces a different set of challenges from those seen a year ago.India's real GDP grew 7.9% in the second quarter of FY 2026-27, taking growth in the first half of the financial year to 7.9%. However, inflation has moved above the Reserve Bank of India's upper tolerance limit, prompting the central bank to raise interest rates. The government will also have to balance its spending priorities with fiscal consolidation, while addressing pressure from imports and the need to sustain domestic demand.Also Read: Budget 2027- What is fiscal policy? Meaning, objectives and importance explainedThe latest economic indicators offer a picture of an economy that is expanding, but also facing questions over prices, employment, investment and external stability. Here is a look at the key numbers and trends that could shape Budget 2027.Budget 2027: All you need to know about India's GDPIndia's economy maintained its growth momentum in the first half of FY 2026-27. According to the latest government estimates, real GDP grew 7.9% in the July-September quarter, compared with the year-ago period. Growth in the April-September period also stood at 7.9%.Nominal GDP grew 12.5% in the second quarter, while real Gross Value Added (GVA) increased 7.8%. The secondary and tertiary sectors led the expansion, with manufacturing, construction and services contributing to economic activity. Manufacturing GVA grew 9.3% in real terms during the quarter, while the services sector expanded 8.8%. Agriculture and allied activities recorded growth of 2.1%, while mining and quarrying contracted 5.2%.The RBI has raised its FY27 GDP growth projection to 7.5%, reflecting stronger domestic activity and investment. However, it has flagged weaker rural demand and global uncertainty as risks to growth in the second half of the financial year.The growth outlook will be an important consideration for the government as it prepares its FY28 spending priorities, particularly around infrastructure, manufacturing, private investment and consumption.Union Budget 2027: All you need to know about India's inflationInflation has emerged as one of the key concerns ahead of Budget 2027. After a period of relatively low price increases, retail inflation picked up in the second half of 2026, driven largely by higher food prices. Wholesale inflation has also remained elevated, adding to concerns over input costs for businesses.India's Consumer Price Index (CPI) inflation rose to 6.09% in October 2026, compared with 5.54% in September. This took retail inflation above the Reserve Bank of India's upper tolerance limit of 6% for the first time in two years. Food inflation was even higher at 8.94% in October, reflecting an increase in prices across several food categories.Also Read: India's wholesale inflation eases to 11.92% in November from 12.29% in OctoberThe new CPI series, which uses 2024 as its base year, is the basis for these figures. Wholesale Price Index (WPI) inflation, meanwhile, eased to 11.92% in November 2026 from 12.29% in October. The moderation came amid changes in food and oil prices, although wholesale inflation remained in double digits. The October reading had risen from 11.39% in September, with fuel and power prices recording inflation of 32.84%.Unlike CPI, which tracks changes in prices paid by households, WPI measures price movements at the wholesale level. A sustained increase in wholesale prices can also raise input costs for manufacturers and businesses. The RBI has raised its FY27 inflation forecast to 5.3%, with projections of 6.3% for the December quarter and 6.1% for the March quarter. The central bank has also flagged the possibility of further price pressures from weather conditions and food supply disruptions.The inflation trend will matter for the government's decisions on food subsidies, rural spending, household consumption and measures to protect purchasing power. It will also influence the broader policy debate around managing input costs and supporting businesses while keeping prices under control.Budget 2027: All you need to know about India's fiscal deficitFiscal deficit measures the gap between the government's total expenditure and its receipts, excluding borrowings. It remains one of the key indicators of the government's financial position and its ability to fund public spending.For FY 2026-27, the government has set a fiscal deficit target of 4.3% of GDP, amounting to approximately Rs 16.96 lakh crore. This follows a fiscal deficit of 4.4% of GDP in FY26, based on provisional accounts.The latest figures from the Controller General of Accounts show that the fiscal deficit reached Rs 9.54 lakh crore during April-October 2026, equivalent to 56.3% of the full-year Budget Estimate.Also Read: CII seeks 4% fiscal deficit, Rs 12.7 lakh crore capex in Budget 2027Government expenditure stood at Rs 29.05 lakh crore during the seven-month period. Capital expenditure accounted for Rs 7.05 lakh crore, or around 57.7% of the annual allocation. Meanwhile, total government receipts stood at Rs 19.51 lakh crore.The figures reflect the challenge facing the government: maintaining investment in infrastructure and other productive assets while keeping the fiscal deficit on its planned path. Budget 2027 will provide an indication of how the Centre intends to manage this balance in FY28.Budget 2027: Trade, exports and foreign exchange reservesIndia's external trade position remains an important consideration ahead of the next Budget, with merchandise imports continuing to exceed exports.In October 2026, merchandise exports stood at $49.47 billion, while imports reached $89.35 billion. This resulted in a merchandise trade deficit of $39.88 billion for the month.For April-October FY27, merchandise exports increased to $309.06 billion, compared with $253.40 billion in the corresponding period a year earlier. Imports, however, rose to $527.21 billion from $452.86 billion, taking the merchandise trade deficit to $218.15 billion. Services exports provided some support to the external account. India's services trade surplus stood at $121.5 billion during April-October 2026, compared with $116.2 billion in the corresponding period last year.Foreign exchange reserves stood at $699.4 billion as of November 27, 2026, providing a buffer against external shocks and currency market volatility.Another development has been the sharp rise in foreign currency inflows through FCNR(B) deposits. Following the RBI's special dollar-rupee swap facility, banks mobilised around $133 billion through these deposits between June 8 and August 31, 2026.The trade figures will keep export competitiveness, import dependence, manufacturing incentives and measures to strengthen India's external position on the Budget agenda.Union Budget 2027: GST and tax collectionsTax collections will be another important indicator for the government as it prepares the FY28 Budget. The Centre will have to maintain revenue growth while balancing consumption, tax compliance and the impact of changes in tax rates.Gross GST collections rose 27.2% year-on-year to Rs 2.16 lakh crore in November 2026, compared with Rs 1.70 lakh crore in November 2025. After accounting for refunds, net GST collections stood at Rs 1.78 lakh crore, registering growth of 16.8%.Cumulatively, gross GST collections reached Rs 16.94 lakh crore during April-November FY27, up 14.8% from the corresponding period last year. Net collections increased 13.1% to Rs 14.47 lakh crore. Direct tax collections have also remained on a growth trajectory. Net direct tax collections stood at Rs 14.42 lakh crore as of November 10, 2026, marking an increase of 11.76% over the corresponding period last year. Gross collections, before refunds, increased 14.02% to Rs 17.50 lakh crore.The November GST numbers and direct tax collections will be important inputs for the government's revenue calculations as it prepares the next Budget.Budget FY28: All you need to know about RBI policy and liquidityMonetary policy has taken a different direction as inflationary pressures have returned. The Reserve Bank of India raised the policy repo rate by 50 basis points to 6% in its December 2026 monetary policy review.The central bank also raised the standing deposit facility rate to 5.75% and the marginal standing facility rate and Bank Rate to 6.25%. It retained its calibrated tightening stance.The decision followed an increase in retail inflation, which moved above the RBI's 6% upper tolerance limit in October. The central bank also raised its GDP growth projection for FY27 to 7.5%, while projecting inflation at 5.3%.This shift in monetary policy will be important for the Budget outlook. Higher interest rates can influence borrowing costs for businesses and households, while also affecting private investment and consumption.The government will have to consider the changing interest rate environment while planning its borrowing programme, expenditure and investment priorities for FY28.Reserve Bank of IndiaIndia Budget: New economic indicators and revised base years to watchOne important development ahead of Budget 2027 is the expansion of India's economic data framework. The government has introduced new indicators and revised the base years of several existing indices to make economic measurements more representative of current economic activity.The Periodic Labour Force Survey (PLFS) underwent a methodological change from January 2025 to provide monthly and quarterly estimates of employment and unemployment. The latest available October 2026 bulletin put India's unemployment rate among people aged 15 years and above at 4.9%, down from 5.2% a year earlier. The overall female labour force participation rate stood at 35%, while the overall worker population ratio increased to 53%.Another addition is the monthly Index of Services Production (ISP), introduced on a trial basis in July 2026. Using 2024-25 as its base year, the index tracks changes in output across the formal services sector. Its coverage was expanded to 22 sub-sectors in November, taking the share of services GVA covered to around 78.4%. The overall index recorded 8.6% year-on-year growth in September 2026.The government has also revised the base years of major economic indicators:GDP: The base year has changed from 2011-12 to 2022-23, with the new series released in February 2026.CPI: The base year has changed from 2012 to 2024. The new series was released in February 2026 and includes an expanded consumption basket.IIP: The base year has changed from 2011-12 to 2022-23. The revised series was released in June 2026.WPI: The base year has also been revised to 2022-23.Index of Services Production: The new monthly indicator uses 2024-25 as its base year.",
-      "url": "https://economictimes.indiatimes.com/news/economy/indicators/india-budget-2027-economic-indicators-explained-gdp-growth-inflation-fiscal-deficit-gst-pmi-trade-deficit/articleshow/136719090.cms",
-      "source": "The Economic Times",
+      "event_id": "1ecceb5900ec1a585251f989",
+      "story_id": "1ecceb5900ec1a585251f989",
+      "headline": "India-Canada CEPA: PM Modi And Carney Eye $70 Billion In Trade Through Tariff Cuts & Market Access",
+      "title": "India-Canada CEPA: PM Modi And Carney Eye $70 Billion In Trade Through Tariff Cuts & Market Access",
+      "summary": "India and Canada have concluded negotiations on a landmark Comprehensive Economic Partnership Agreement (CEPA), marking a major development in their efforts to rebuild bilateral ties. Announced in Ottawa during Prime Minister Narendra Modi's visit, the agreement aims to take bilateral trade to CAD 70 billion by 2030.bThe deal will reduce or eliminate tariffs on more than 95% of bilateral trade. Canada will eliminate tariffs on 97.77% of its tariff lines, covering 99.64% of trade value, while India will offer preferential market access to Canada on 84% of tariff lines. For Indian exporters, the agreement opens opportunities across textiles, apparel, gems and jewellery, leather, footwear, pharmaceuticals, engineering goods and services. It also creates avenues for cooperation in agriculture, energy, potash, critical minerals and advanced manufacturing.",
+      "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/india-canada-cepa-pm-modi-and-carney-eye-70-billion-in-trade-through-tariff-cuts-market-access-573041-2026-12-14",
+      "source": "Business Today",
       "primary_source": false,
       "tier": 3,
       "category": "economy-finance",
       "secondary_categories": [
         "business-industry",
-        "jobs-employment",
-        "transport-infrastructure",
+        "national-politics",
         "agriculture-rural",
-        "weather-disasters",
         "energy-environment"
       ],
       "confidence": "medium",
@@ -373,15 +589,15 @@
       "priority_score": 45.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-14T07:53:33+00:00",
-      "published_at": "2026-12-14T07:53:33+00:00",
-      "effective_at": "2026-12-14T07:53:33+00:00",
+      "event_time": "2026-12-14T08:06:52+00:00",
+      "published_at": "2026-12-14T08:06:52+00:00",
+      "effective_at": "2026-12-14T08:06:52+00:00",
       "independent_source_groups": 1,
       "source_groups": {
-        "indiatimes": {
+        "indiatoday": {
           "kind": "independent",
           "source_ids": [
-            "economic-times"
+            "business-today"
           ],
           "count": 1
         }
@@ -393,19 +609,17 @@
         "major: category importance 1.2 >= 1.2",
         "category: economy-finance (importance 1.2, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (economic-times) +1",
-        "source: specialist (economic-times) +5",
+        "source: tier 3 (business-today) +1",
+        "source: specialist (business-today) +5",
         "corroboration: single independent source -> medium confidence",
-        "event term: 'union budget' in summary weight 26.4",
-        "event term: 'repo rate' in summary weight 25.2",
-        "event term: 'monetary policy' in summary weight 24",
-        "event term: 'gdp' in summary weight 22.8",
-        "event term: 'inflation' in summary weight 21.6",
+        "event term: 'tariff' in title weight 40",
+        "event term: 'tariff' in summary weight 24",
+        "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (0.7h ago) +8",
+        "recency: breaking (0.6h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
-        "dominant event 26.4, stack 45, score 45 -> HIGH"
+        "dominant event 40, stack 45, score 45 -> HIGH"
       ],
       "geo_scope": "national",
       "state": null,
@@ -413,113 +627,38 @@
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "The countdown to Union Budget 2027 has begun, with Finance Minister Nirmala Sitharaman preparing to present the government's financial roadmap for the next financial year.",
-          "The Budget will come at a time when India's economy continues to grow at a healthy pace, but faces a different set of challenges from those seen a year ago."
+          "India and Canada have concluded negotiations on a landmark Comprehensive Economic Partnership Agreement (CEPA), marking a major development in their efforts to rebuild bilateral ties.",
+          "Announced in Ottawa during Prime Minister Narendra Modi's visit, the agreement aims to take bilateral trade to CAD 70 billion by 2030.b."
         ],
         "body": [
-          "India's real GDP grew 7.9% in the second quarter of FY 2026-27, taking growth in the first half of the financial year to 7.9%.",
-          "However, inflation has moved above the Reserve Bank of India's upper tolerance limit, prompting the central bank to raise interest rates.",
-          "The government will also have to balance its spending priorities with fiscal consolidation, while addressing pressure from imports and the need to sustain domestic demand.",
-          "The latest economic indicators offer a picture of an economy that is expanding, but also facing questions over prices, employment, investment and external stability.",
-          "Here is a look at the key numbers and trends that could shape Budget 2027.",
-          "Budget 2027: All you need to know about India's GDPIndia's economy maintained its growth momentum in the first half of FY 2026-27.",
-          "According to the latest government estimates, real GDP grew 7.9% in the July-September quarter, compared with the year-ago period.",
-          "Growth in the April-September period also stood at 7.9%.",
-          "The secondary and tertiary sectors led the expansion, with manufacturing, construction and services contributing to economic activity.",
-          "Agriculture and allied activities recorded growth of 2.1%, while mining and quarrying contracted 5.2%.",
-          "The RBI has raised its FY27 GDP growth projection to 7.5%, reflecting stronger domestic activity and investment.",
-          "However, it has flagged weaker rural demand and global uncertainty as risks to growth in the second half of the financial year.",
-          "The growth outlook will be an important consideration for the government as it prepares its FY28 spending priorities, particularly around infrastructure, manufacturing, private investment and consumption.",
-          "Union Budget 2027: All you need to know about India's inflationInflation has emerged as one of the key concerns ahead of Budget 2027.",
-          "After a period of relatively low price increases, retail inflation picked up in the second half of 2026, driven largely by higher food prices.",
-          "Wholesale inflation has also remained elevated, adding to concerns over input costs for businesses.",
-          "India's Consumer Price Index (CPI) inflation rose to 6.09% in October 2026, compared with 5.54% in September.",
-          "The new CPI series, which uses 2024 as its base year, is the basis for these figures.",
-          "The moderation came amid changes in food and oil prices, although wholesale inflation remained in double digits.",
-          "Unlike CPI, which tracks changes in prices paid by households, WPI measures price movements at the wholesale level.",
-          "A sustained increase in wholesale prices can also raise input costs for manufacturers and businesses.",
-          "The central bank has also flagged the possibility of further price pressures from weather conditions and food supply disruptions.",
-          "The inflation trend will matter for the government's decisions on food subsidies, rural spending, household consumption and measures to protect purchasing power.",
-          "It will also influence the broader policy debate around managing input costs and supporting businesses while keeping prices under control.",
-          "Budget 2027: All you need to know about India's fiscal deficitFiscal deficit measures the gap between the government's total expenditure and its receipts, excluding borrowings.",
-          "It remains one of the key indicators of the government's financial position and its ability to fund public spending.",
-          "For FY 2026-27, the government has set a fiscal deficit target of 4.3% of GDP, amounting to approximately Rs 16.96 lakh crore.",
-          "Meanwhile, total government receipts stood at Rs 19.51 lakh crore.",
-          "The figures reflect the challenge facing the government: maintaining investment in infrastructure and other productive assets while keeping the fiscal deficit on its planned path.",
-          "Budget 2027 will provide an indication of how the Centre intends to manage this balance in FY28.",
-          "Budget 2027: Trade, exports and foreign exchange reserves.",
-          "India's external trade position remains an important consideration ahead of the next Budget, with merchandise imports continuing to exceed exports.",
-          "In October 2026, merchandise exports stood at $49.47 billion, while imports reached $89.35 billion.",
-          "Services exports provided some support to the external account.",
-          "Another development has been the sharp rise in foreign currency inflows through FCNR(B) deposits.",
-          "The trade figures will keep export competitiveness, import dependence, manufacturing incentives and measures to strengthen India's external position on the Budget agenda.",
-          "Union Budget 2027: GST and tax collectionsTax collections will be another important indicator for the government as it prepares the FY28 Budget.",
-          "The Centre will have to maintain revenue growth while balancing consumption, tax compliance and the impact of changes in tax rates.",
-          "Direct tax collections have also remained on a growth trajectory.",
-          "The November GST numbers and direct tax collections will be important inputs for the government's revenue calculations as it prepares the next Budget.",
-          "Budget FY28: All you need to know about RBI policy and liquidityMonetary policy has taken a different direction as inflationary pressures have returned.",
-          "The Reserve Bank of India raised the policy repo rate by 50 basis points to 6% in its December 2026 monetary policy review.",
-          "It retained its calibrated tightening stance.",
-          "This shift in monetary policy will be important for the Budget outlook.",
-          "Higher interest rates can influence borrowing costs for businesses and households, while also affecting private investment and consumption.",
-          "The government will have to consider the changing interest rate environment while planning its borrowing programme, expenditure and investment priorities for FY28.",
-          "Reserve Bank of IndiaIndia Budget: New economic indicators and revised base years to watch.",
-          "One important development ahead of Budget 2027 is the expansion of India's economic data framework.",
-          "The government has introduced new indicators and revised the base years of several existing indices to make economic measurements more representative of current economic activity.",
-          "The Periodic Labour Force Survey (PLFS) underwent a methodological change from January 2025 to provide monthly and quarterly estimates of employment and unemployment.",
-          "The overall female labour force participation rate stood at 35%, while the overall worker population ratio increased to 53%.",
-          "Another addition is the monthly Index of Services Production (ISP), introduced on a trial basis in July 2026.",
-          "Using 2024-25 as its base year, the index tracks changes in output across the formal services sector.",
-          "Its coverage was expanded to 22 sub-sectors in November, taking the share of services GVA covered to around 78.4%.",
-          "The government has also revised the base years of major economic indicators:GDP: The base year has changed from 2011-12 to 2022-23, with the new series released in February 2026.",
-          "CPI: The base year has changed from 2012 to 2024.",
-          "The new series was released in February 2026 and includes an expanded consumption basket.",
-          "IIP: The base year has changed from 2011-12 to 2022-23.",
-          "The revised series was released in June 2026.",
-          "WPI: The base year has also been revised to 2022-23.",
-          "Index of Services Production: The new monthly indicator uses 2024-25 as its base year."
+          "The deal will reduce or eliminate tariffs on more than 95% of bilateral trade.",
+          "For Indian exporters, the agreement opens opportunities across textiles, apparel, gems and jewellery, leather, footwear, pharmaceuticals, engineering goods and services.",
+          "It also creates avenues for cooperation in agriculture, energy, potash, critical minerals and advanced manufacturing."
         ],
         "bullets": [
           {
             "icon": "📍",
             "label": "Location",
-            "text": "October"
-          },
-          {
-            "icon": "⚠️",
-            "label": "Status",
-            "text": "under control"
+            "text": "Ottawa"
           }
         ],
         "sentences": [
           {
-            "text": "India's Consumer Price Index (CPI) inflation rose to 6.09% in October 2026, compared with 5.54% in September.",
-            "source": "The Economic Times",
-            "item_id": "01db6e2933a25adbf4d187f5",
+            "text": "India and Canada have concluded negotiations on a landmark Comprehensive Economic Partnership Agreement (CEPA), marking a major development in their efforts to rebuild bilateral ties.",
+            "source": "Business Today",
+            "item_id": "1ecceb5900ec1a585251f989",
             "composed": false
           },
           {
-            "text": "Its coverage was expanded to 22 sub-sectors in November, taking the share of services GVA covered to around 78.4%.",
-            "source": "The Economic Times",
-            "item_id": "01db6e2933a25adbf4d187f5",
-            "composed": false
-          },
-          {
-            "text": "The government has also revised the base years of major economic indicators:GDP: The base year has changed from 2011-12 to 2022-23, with the new series released in February 2026.",
-            "source": "The Economic Times",
-            "item_id": "01db6e2933a25adbf4d187f5",
-            "composed": false
-          },
-          {
-            "text": "The revised series was released in June 2026.",
-            "source": "The Economic Times",
-            "item_id": "01db6e2933a25adbf4d187f5",
+            "text": "The deal will reduce or eliminate tariffs on more than 95% of bilateral trade.",
+            "source": "Business Today",
+            "item_id": "1ecceb5900ec1a585251f989",
             "composed": false
           }
         ],
-        "source": "The Economic Times",
+        "source": "Business Today",
         "corroborating": [],
-        "url": "https://economictimes.indiatimes.com/news/economy/indicators/india-budget-2027-economic-indicators-explained-gdp-growth-inflation-fiscal-deficit-gst-pmi-trade-deficit/articleshow/136719090.cms"
+        "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/india-canada-cepa-pm-modi-and-carney-eye-70-billion-in-trade-through-tariff-cuts-market-access-573041-2026-12-14"
       },
       "group_size": 1,
       "label": "📰 NEWS",
@@ -567,7 +706,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -635,98 +774,6 @@
       "enrichment": "article"
     },
     {
-      "event_id": "4b2ae0da213c210b70258433",
-      "story_id": "4b2ae0da213c210b70258433",
-      "headline": "SC proposes ex-CJI as sole arbitrator in ₹1 trillion Kalyani family dispute",
-      "title": "SC proposes ex-CJI as sole arbitrator in ₹1 trillion Kalyani family dispute",
-      "summary": "The Supreme Court on Monday proposed appointing a former Chief Justice of India (CJI) as the sole arbitrator to resolve the Rs 1 lakh crore inheritance dispute within the Kalyani family, suggesting that the proceedings be concluded within six months. On November 23, the top court was informed that mediation, undertaken by former apex court judge Justice L Nageswara Rao, to resolve the long-running inheritance dispute over the Kalyani family's ancestral wealth has failed. A bench comprising Chief Justice of India Surya Kant and Justices Joymalya Bagchi and V Mohana also expressed displeasure over public statements being made by family members against one another, stressing the need to maintain restraint while efforts are underway to find an amicable solution. The bench indicated that it could issue directions restraining the parties from making derogatory or disparaging remarks against each other. It also proposed that pending litigation be kept in abeyance if the parties agree to .",
-      "url": "https://www.business-standard.com/companies/news/sc-proposes-ex-cji-as-sole-arbitrator-in-1-trillion-kalyani-family-dispute-126121400396_1.html",
-      "source": "Business Standard",
-      "primary_source": false,
-      "tier": 3,
-      "category": "courts-law",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 86.0,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-14T07:06:35+00:00",
-      "published_at": "2026-12-14T07:06:35+00:00",
-      "effective_at": "2026-12-14T07:06:35+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "pti": {
-          "kind": "wire",
-          "source_ids": [
-            "business-standard"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (business-standard) +1",
-        "source: specialist (business-standard) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in summary weight 26.4",
-        "event term: 'chief justice' in summary weight 25.2",
-        "event term: 'chief justice of india' in summary weight 27.6",
-        "scale: national scope",
-        "recency: breaking (1.4h ago) +8",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 27.6, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "The Supreme Court on Monday proposed appointing a former Chief Justice of India (CJI) as the sole arbitrator to resolve the Rs 1 lakh crore inheritance dispute within the Kalyani family, suggesting that the proceedings be concluded within six months.",
-          "On November 23, the top court was informed that mediation, undertaken by former apex court judge Justice L Nageswara Rao, to resolve the long-running inheritance dispute over the Kalyani family's ancestral wealth has failed."
-        ],
-        "body": [
-          "A bench comprising Chief Justice of India Surya Kant and Justices Joymalya Bagchi and V Mohana also expressed displeasure over public statements being made by family members against one another, stressing the need to maintain restraint while efforts are underway to find an amicable solution.",
-          "The bench indicated that it could issue directions restraining the parties from making derogatory or disparaging remarks against each other.",
-          "It also proposed that pending litigation be kept in abeyance if the parties agree to."
-        ],
-        "bullets": [
-          {
-            "icon": "⚠️",
-            "label": "Status",
-            "text": "underway"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "The Supreme Court on Monday proposed appointing a former Chief Justice of India (CJI) as the sole arbitrator to resolve the Rs 1 lakh crore inheritance dispute within the Kalyani family, suggesting that the proceedings be concluded within six months.",
-            "source": "Business Standard",
-            "item_id": "4b2ae0da213c210b70258433",
-            "composed": false
-          },
-          {
-            "text": "On November 23, the top court was informed that mediation, undertaken by former apex court judge Justice L Nageswara Rao, to resolve the long-running inheritance dispute over the Kalyani family's ancestral wealth has failed.",
-            "source": "Business Standard",
-            "item_id": "4b2ae0da213c210b70258433",
-            "composed": false
-          }
-        ],
-        "source": "Business Standard",
-        "corroborating": [],
-        "url": "https://www.business-standard.com/companies/news/sc-proposes-ex-cji-as-sole-arbitrator-in-1-trillion-kalyani-family-dispute-126121400396_1.html"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "rss"
-    },
-    {
       "event_id": "9725d6382d58d6f4766ec9aa",
       "story_id": "9725d6382d58d6f4766ec9aa",
       "headline": "India's wholesale inflation eases to 11.92% in November: Why fuel and power remain a concern",
@@ -771,7 +818,7 @@
         "event term: 'inflation' in title weight 36",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (1.5h ago) +8",
+        "recency: breaking (1.7h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -861,7 +908,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -869,157 +916,54 @@
       "geo_scope": "national",
       "state": "bihar",
       "national_significance": true,
+      "article_sentences": [
+        "The Supreme Court on Monday (December 14, 2026) refused to entertain former Bihar MP Anand Mohan’s plea seeking an eight-week extension to surrender in the 1994 murder case of IAS officer G. Krishnaiah.",
+        "The top court directed him to first surrender in compliance with its earlier order and thereafter seek appropriate relief.",
+        "A bench of Justices Dipankar Datta and Sheel Nagu was hearing a request by Mohan, who sought an additional two months to return to jail, citing the serious illness of his over 100-year-old mother.",
+        "When the counsel appearing for Mohan informed the bench about his mother’s advanced age and deteriorating health, Justice Datta said that she had already completed a century and that the situation could continue indefinitely.",
+        "When the bench asked how much additional time Mohan was seeking, his counsel requested eight weeks.",
+        "The court, however, declined to grant the extension and reminded Mohan that it had already given him one month to surrender while setting aside the remission granted to him by the Bihar government.",
+        "\"You first surrender and then apply.",
+        "We had granted you one month's time.",
+        "You must have seen the judgment.",
+        "Every force is in favour of the convict to ensure that he is released.",
+        "We were told in the course of proceedings that this collector in independent India was the first IAS officer to be done to death.",
+        "It is a very serious matter."
+      ],
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "On November 26, Supreme Court quashed the remission granted to him by the Bihar government in the 1994 murder case of then Gopalganj district magistrate G Krishnaiah.",
-          "\"First you surrender,\" the Court told the former MP."
+          "The Supreme Court on Monday (December 14, 2026) refused to entertain former Bihar MP Anand Mohan’s plea seeking an eight-week extension to surrender in the 1994 murder case of IAS officer G. Krishnaiah.",
+          "The top court directed him to first surrender in compliance with its earlier order and thereafter seek appropriate relief."
         ],
-        "body": [],
+        "body": [
+          "A bench of Justices Dipankar Datta and Sheel Nagu was hearing a request by Mohan, who sought an additional two months to return to jail, citing the serious illness of his over 100-year-old mother.",
+          "When the counsel appearing for Mohan informed the bench about his mother’s advanced age and deteriorating health, Justice Datta said that she had already completed a century and that the situation could continue indefinitely.",
+          "When the bench asked how much additional time Mohan was seeking, his counsel requested eight weeks.",
+          "The court, however, declined to grant the extension and reminded Mohan that it had already given him one month to surrender while setting aside the remission granted to him by the Bihar government.",
+          "\"You first surrender and then apply.",
+          "We had granted you one month's time.",
+          "You must have seen the judgment.",
+          "Every force is in favour of the convict to ensure that he is released."
+        ],
         "bullets": [],
         "sentences": [
           {
-            "text": "On November 26, Supreme Court quashed the remission granted to him by the Bihar government in the 1994 murder case of then Gopalganj district magistrate G Krishnaiah.",
+            "text": "The Supreme Court on Monday (December 14, 2026) refused to entertain former Bihar MP Anand Mohan’s plea seeking an eight-week extension to surrender in the 1994 murder case of IAS officer G. Krishnaiah.",
             "source": "The Hindu",
-            "item_id": "cff708bd652513f56fec6ce2",
+            "item_id": "cff708bd652513f56fec6ce2:article",
             "composed": false
           },
           {
-            "text": "\"First you surrender,\" the Court told the former MP.",
-            "source": "LiveLaw",
-            "item_id": "f973fca2042b389bb8e06fee",
+            "text": "A bench of Justices Dipankar Datta and Sheel Nagu was hearing a request by Mohan, who sought an additional two months to return to jail, citing the serious illness of his over 100-year-old mother.",
+            "source": "The Hindu",
+            "item_id": "cff708bd652513f56fec6ce2:article",
             "composed": false
           }
         ],
         "source": "The Hindu",
-        "corroborating": [
-          "LiveLaw"
-        ],
-        "url": "https://www.thehindu.com/news/national/supreme-court-refuses-anand-mohans-plea-seeking-more-time-to-surrender-asks-him-to-return-to-jail-first/article71813049.ece"
-      },
-      "group_size": 2,
-      "label": "📰 NEWS",
-      "enrichment": "rss"
-    },
-    {
-      "event_id": "c669026f6258ef94be5db8c7",
-      "story_id": "c669026f6258ef94be5db8c7",
-      "headline": "Supreme Court Issues Notice On Plea Challenging Anticipatory Bail To Kerala Judge In Minor Son's Benz Car Accident Case",
-      "title": "Supreme Court Issues Notice On Plea Challenging Anticipatory Bail To Kerala Judge In Minor Son's Benz Car Accident Case",
-      "summary": "The widow and children of the victim have approached the Supreme Court.",
-      "url": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-on-plea-challenging-anticipatory-bail-to-kerala-judge-in-minor-sons-benz-car-accident-case-562424",
-      "source": "LiveLaw",
-      "primary_source": false,
-      "tier": 3,
-      "category": "courts-law",
-      "secondary_categories": [
-        "crime-public-safety"
-      ],
-      "confidence": "medium",
-      "score": 87.0,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-14T06:55:02+00:00",
-      "published_at": "2026-12-14T06:55:02+00:00",
-      "effective_at": "2026-12-14T06:55:02+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "live-law": {
-          "kind": "independent",
-          "source_ids": [
-            "live-law"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (live-law) +1",
-        "source: specialist (live-law) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "event term: 'supreme court' in summary weight 26.4",
-        "scale: national scope",
-        "recency: breaking (1.6h ago) +8",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": "kerala",
-      "national_significance": true,
-      "article_sentences": [
-        "The Supreme Court on Monday issued notice on a plea challenging the anticipatory bail granted by the Kerala High Court to an Additional District and Sessions Judge whose 17-year-old son allegedly drove a Mercedes-Benz that fatally knocked down a scooterist in Kochi.",
-        "A bench comprising Justice Vikram Nath and Justice Aparesh Kumar Singh issued notice on the petition filed by the widow and the children of the deceased Jayabalakrishnan, returnable on January 19.",
-        "The case arises from a fatal accident in the early hours of October 25, 2026, on Container Road near Cheranalloor in Kochi.",
-        "The Mercedes-Benz, registered in the name of the judicial officer Reno Francis Xavier, who is posted at Irinjalakuda in Thrissur and also handles Motor Accident Claims Tribunal cases, allegedly hit the scooter of 55-year-old Jayabalakrishnan, who succumbed to the injuries.",
-        "The vehicle was allegedly driven by the judge's minor son, who was subsequently granted bail by the Juvenile Justice Board.",
-        "The judicial officer was booked under Section 199A of the Motor Vehicles Act, which deals with the liability of a guardian or vehicle owner for offences committed by a juvenile, and Section 105 of the Bharatiya Nyaya Sanhita, which deals with culpable homicide not amounting to murder.",
-        "On November 5, 2026, Justice Kauser Edappagath of the Kerala High Court granted anticipatory bail to the judge, noting that he had cooperated with the investigation, absence of criminal antecedents and lack of likelihood of absconding or necessity for custodial interrogation.",
-        "Challenging the bail order, the Bindhu Jayabalakrishnan, Bhadrakeerthy and Bharat Shankar - the wife and children of the victim- approached the Supreme Court alleging serious lapses in the initial investigation and argued that the judicial officer had influenced its crucial early stages.",
-        "Their counsel submitted that the \"golden hour\" of the investigation was controlled by the judicial officer, who was allegedly present at the police station.",
-        "It was argued that the FIR was initially registered against an unknown person despite the alleged involvement of the judge's own minor son, and that minor penal provisions were invoked.",
-        "The petitioner further alleged that the judge had visited the accident site, removed the vehicle's name plate and remained there for around three hours.",
-        "Counsel also highlighted that the accident involved a luxury car and resulted in the death of an ordinary citizen, raising concerns over the manner in which the case was initially investigated."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "The Supreme Court on Monday issued notice on a plea challenging the anticipatory bail granted by the Kerala High Court to an Additional District and Sessions Judge whose 17-year-old son allegedly drove a Mercedes-Benz that fatally knocked down a scooterist in Kochi.",
-          "A bench comprising Justice Vikram Nath and Justice Aparesh Kumar Singh issued notice on the petition filed by the widow and the children of the deceased Jayabalakrishnan, returnable on January 19."
-        ],
-        "body": [
-          "The case arises from a fatal accident in the early hours of October 25, 2026, on Container Road near Cheranalloor in Kochi.",
-          "The Mercedes-Benz, registered in the name of the judicial officer Reno Francis Xavier, who is posted at Irinjalakuda in Thrissur and also handles Motor Accident Claims Tribunal cases, allegedly hit the scooter of 55-year-old Jayabalakrishnan, who succumbed to the injuries.",
-          "The vehicle was allegedly driven by the judge's minor son, who was subsequently granted bail by the Juvenile Justice Board.",
-          "The judicial officer was booked under Section 199A of the Motor Vehicles Act, which deals with the liability of a guardian or vehicle owner for offences committed by a juvenile, and Section 105 of the Bharatiya Nyaya Sanhita, which deals with culpable homicide not amounting to murder.",
-          "On November 5, 2026, Justice Kauser Edappagath of the Kerala High Court granted anticipatory bail to the judge, noting that he had cooperated with the investigation, absence of criminal antecedents and lack of likelihood of absconding or necessity for custodial interrogation.",
-          "Challenging the bail order, the Bindhu Jayabalakrishnan, Bhadrakeerthy and Bharat Shankar - the wife and children of the victim- approached the Supreme Court alleging serious lapses in the initial investigation and argued that the judicial officer had influenced its crucial early stages.",
-          "Their counsel submitted that the \"golden hour\" of the investigation was controlled by the judicial officer, who was allegedly present at the police station.",
-          "It was argued that the FIR was initially registered against an unknown person despite the alleged involvement of the judge's own minor son, and that minor penal provisions were invoked."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Kochi"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "The case arises from a fatal accident in the early hours of October 25, 2026, on Container Road near Cheranalloor in Kochi.",
-            "source": "LiveLaw",
-            "item_id": "c669026f6258ef94be5db8c7:article",
-            "composed": false
-          },
-          {
-            "text": "The Supreme Court on Monday issued notice on a plea challenging the anticipatory bail granted by the Kerala High Court to an Additional District and Sessions Judge whose 17-year-old son allegedly drove a Mercedes-Benz that fatally knocked down a scooterist in Kochi.",
-            "source": "LiveLaw",
-            "item_id": "c669026f6258ef94be5db8c7:article",
-            "composed": false
-          },
-          {
-            "text": "The Mercedes-Benz, registered in the name of the judicial officer Reno Francis Xavier, who is posted at Irinjalakuda in Thrissur and also handles Motor Accident Claims Tribunal cases, allegedly hit the scooter of 55-year-old Jayabalakrishnan, who succumbed to the injuries.",
-            "source": "LiveLaw",
-            "item_id": "c669026f6258ef94be5db8c7:article",
-            "composed": false
-          },
-          {
-            "text": "On November 5, 2026, Justice Kauser Edappagath of the Kerala High Court granted anticipatory bail to the judge, noting that he had cooperated with the investigation, absence of criminal antecedents and lack of likelihood of absconding or necessity for custodial interrogation.",
-            "source": "LiveLaw",
-            "item_id": "c669026f6258ef94be5db8c7:article",
-            "composed": false
-          }
-        ],
-        "source": "LiveLaw",
         "corroborating": [],
-        "url": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-on-plea-challenging-anticipatory-bail-to-kerala-judge-in-minor-sons-benz-car-accident-case-562424"
+        "url": "https://www.thehindu.com/news/national/supreme-court-refuses-anand-mohans-plea-seeking-more-time-to-surrender-asks-him-to-return-to-jail-first/article71813049.ece"
       },
       "group_size": 1,
       "label": "📰 NEWS",
@@ -1068,7 +1012,7 @@
         "event term: 'gdp' in title weight 38",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (1.8h ago) +8",
+        "recency: breaking (2.0h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 38, stack 45, score 45 -> HIGH"
@@ -1180,7 +1124,7 @@
         "event term: 'tariff' in summary weight 24",
         "event term: 'tariffs' in summary weight 24",
         "scale: state scope (odisha)",
-        "recency: breaking (2.6h ago) +8",
+        "recency: breaking (2.7h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national significance (local/state event)",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -1333,7 +1277,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "event term: 'steps down' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (3.6h ago) +4",
+        "recency: fresh (3.7h ago) +4",
         "category: energy-environment (importance 1) +1.2",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -1448,7 +1392,7 @@
         "event term: 'sworn in' in title weight 40",
         "event term: 'sworn in' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (4.3h ago) +4",
+        "recency: fresh (4.5h ago) +4",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -1553,7 +1497,7 @@
         "event term: 'union budget' in title weight 44",
         "event term: 'union budget' in summary weight 26.4",
         "scale: national scope",
-        "recency: fresh (5.5h ago) +4",
+        "recency: fresh (5.6h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1612,31 +1556,31 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "e19ff80238fa737a29ad40df",
-      "story_id": "e19ff80238fa737a29ad40df",
-      "headline": "Supreme Court Sets Aside HC Order Denying Bail To Ex-DIG Harcharan Singh Bhullar, Asks High Court To Decide Afresh",
-      "title": "Supreme Court Sets Aside HC Order Denying Bail To Ex-DIG Harcharan Singh Bhullar, Asks High Court To Decide Afresh",
+      "event_id": "e9bf97da7e014a0e65573098",
+      "story_id": "e9bf97da7e014a0e65573098",
+      "headline": "Assam Cabinet Approves ₹40-Crore Sports Centre at Sualkuchi for 292 Athletes",
+      "title": "Assam Cabinet Approves ₹40-Crore Sports Centre at Sualkuchi for 292 Athletes",
       "summary": "",
-      "url": "https://www.livelaw.in/top-stories/supreme-court-remits-to-punjab-haryana-high-court-suspended-dig-harcharan-singh-bhullar-bail-plea-in-corruption-case-change-in-circumstances-562441",
-      "source": "LiveLaw",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-approves-40-crore-sports-centre-at-sualkuchi-for-292-athletes",
+      "source": "The Sentinel (Assam)",
       "primary_source": false,
       "tier": 3,
-      "category": "courts-law",
+      "category": "sports",
       "secondary_categories": [],
       "confidence": "medium",
-      "score": 60.0,
+      "score": 97.0,
       "priority_score": 44.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-14T08:18:36+00:00",
-      "published_at": "2026-12-14T08:18:36+00:00",
-      "effective_at": "2026-12-14T08:18:36+00:00",
+      "event_time": "2026-12-14T07:48:23+00:00",
+      "published_at": "2026-12-14T07:48:23+00:00",
+      "effective_at": "2026-12-14T07:48:23.522000+00:00",
       "independent_source_groups": 1,
       "source_groups": {
-        "live-law": {
+        "sentinel-assam": {
           "kind": "independent",
           "source_ids": [
-            "live-law"
+            "sentinel-assam"
           ],
           "count": 1
         }
@@ -1645,312 +1589,80 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
+        "category: sports (importance 0.6, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (live-law) +1",
-        "source: specialist (live-law) +5",
+        "source: tier 3 (sentinel-assam) +1",
         "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
+        "event term: 'cabinet approves' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.2h ago) +8",
-        "category: courts-law (importance 1.1) +2.4",
+        "recency: breaking (0.9h ago) +8",
+        "category: sports (importance 0.6) +0",
         "geo: national",
-        "dominant event 44, stack 30.4, score 44 -> HIGH"
+        "dominant event 44, stack 23, score 44 -> HIGH"
       ],
       "geo_scope": "national",
-      "state": null,
+      "state": "assam",
       "national_significance": true,
       "article_sentences": [
-        "Considering a change in circumstances, the Supreme Court on Monday remitted back to the Punjab and Haryana High Court the bail plea of suspended Punjab DIG Harcharan Singh Bhullar who is embroiled in a corruption case registered by the CBI.",
-        "Allowing Bhullar's appeal in part, the Court set aside the High Court order rejecting his regular bail plea and remitted the matter for fresh consideration after it was informed that 4 key witnesses in the case had been examined.",
-        "A bench of Chief Justice of India Surya Kant, J Joymalya Bagchi and J V Mohana passed the order.",
-        "During the hearing, Senior Advocate appearing for Bhullar submitted that the CBI had, during the previous hearing, sought 10 days' time to examine independent witnesses.",
-        "He informed the Court that the witnesses had since been examined and that Bhullar had been in custody for approximately one year and two months.",
-        "Additional Solicitor General DP Singh, appearing for the CBI, informed the bench that all four important prosecution witnesses had been examined (and cross-examined).",
-        "Taking note of the changed circumstances, the CJI indicated that the petitioner could approach the High Court afresh.",
-        "\"There being change in circumstances, we allow appeal in part.",
-        "impugned judgment dt.",
-        "10 Aug is set aside and regular bail plea moved by appellant remitted to HC for fresh consideration\" the order recorded.",
-        "To recap, the prosecution arose out of an FIR dated 16.10.2025 registered under Sections 7 and 7-A of the Prevention of Corruption Act, 1988 read with Section 61(2) of the Bharatiya Nyaya Sanhita, 2023.",
-        "He has been under custody since 16.10.2025."
-      ],
-      "public_label": "⚡ JUST IN",
-      "briefing": {
-        "opening": [
-          "Considering a change in circumstances, the Supreme Court on Monday remitted back to the Punjab and Haryana High Court the bail plea of suspended Punjab DIG Harcharan Singh Bhullar who is embroiled in a corruption case registered by the CBI.",
-          "Allowing Bhullar's appeal in part, the Court set aside the High Court order rejecting his regular bail plea and remitted the matter for fresh consideration after it was informed that 4 key witnesses in the case had been examined."
-        ],
-        "body": [
-          "A bench of Chief Justice of India Surya Kant, J Joymalya Bagchi and J V Mohana passed the order.",
-          "During the hearing, Senior Advocate appearing for Bhullar submitted that the CBI had, during the previous hearing, sought 10 days' time to examine independent witnesses.",
-          "He informed the Court that the witnesses had since been examined and that Bhullar had been in custody for approximately one year and two months.",
-          "Additional Solicitor General DP Singh, appearing for the CBI, informed the bench that all four important prosecution witnesses had been examined (and cross-examined).",
-          "Taking note of the changed circumstances, the CJI indicated that the petitioner could approach the High Court afresh.",
-          "\"There being change in circumstances, we allow appeal in part.",
-          "impugned judgment dt.",
-          "10 Aug is set aside and regular bail plea moved by appellant remitted to HC for fresh consideration\" the order recorded."
-        ],
-        "bullets": [],
-        "sentences": [
-          {
-            "text": "Considering a change in circumstances, the Supreme Court on Monday remitted back to the Punjab and Haryana High Court the bail plea of suspended Punjab DIG Harcharan Singh Bhullar who is embroiled in a corruption case registered by the CBI.",
-            "source": "LiveLaw",
-            "item_id": "e19ff80238fa737a29ad40df:article",
-            "composed": false
-          },
-          {
-            "text": "Allowing Bhullar's appeal in part, the Court set aside the High Court order rejecting his regular bail plea and remitted the matter for fresh consideration after it was informed that 4 key witnesses in the case had been examined.",
-            "source": "LiveLaw",
-            "item_id": "e19ff80238fa737a29ad40df:article",
-            "composed": false
-          },
-          {
-            "text": "During the hearing, Senior Advocate appearing for Bhullar submitted that the CBI had, during the previous hearing, sought 10 days' time to examine independent witnesses.",
-            "source": "LiveLaw",
-            "item_id": "e19ff80238fa737a29ad40df:article",
-            "composed": false
-          }
-        ],
-        "source": "LiveLaw",
-        "corroborating": [],
-        "url": "https://www.livelaw.in/top-stories/supreme-court-remits-to-punjab-haryana-high-court-suspended-dig-harcharan-singh-bhullar-bail-plea-in-corruption-case-change-in-circumstances-562441"
-      },
-      "group_size": 1,
-      "label": "⚡ JUST IN",
-      "enrichment": "article"
-    },
-    {
-      "event_id": "2bb5caa2b2bbe3f60e940d61",
-      "story_id": "2bb5caa2b2bbe3f60e940d61",
-      "headline": "Tamil Nadu Govt Withdraws Plea In Supreme Court Challenging Madras HC Order To Remove Periyar Statue From Temple Land",
-      "title": "Tamil Nadu Govt Withdraws Plea In Supreme Court Challenging Madras HC Order To Remove Periyar Statue From Temple Land",
-      "summary": "",
-      "url": "https://www.livelaw.in/top-stories/tamil-nadu-govt-withdraws-plea-in-supreme-court-challenging-madras-hc-order-to-remove-periyar-statue-from-temple-land-562422",
-      "source": "LiveLaw",
-      "primary_source": false,
-      "tier": 3,
-      "category": "courts-law",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 72.0,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-14T06:36:26+00:00",
-      "published_at": "2026-12-14T06:36:26+00:00",
-      "effective_at": "2026-12-14T06:36:26+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "live-law": {
-          "kind": "independent",
-          "source_ids": [
-            "live-law"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (live-law) +1",
-        "source: specialist (live-law) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "scale: national scope",
-        "recency: breaking (1.9h ago) +8",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 30.4, score 44 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": "tamil nadu",
-      "national_significance": true,
-      "article_sentences": [
-        "The Tamil Nadu Government on Monday (December 14) withdrew the petition it filed in the Supreme Court challenging the Madras High Court's order directing the removal of a statue of Dravidian movement leader and reformer EV Ramasamy, popularly known as Periyar, installed near the Arulmigu Bramasirakandeeswarar Temple in Thanjavur district.",
-        "A bench comprising Justice BV Nagarathna and Justice R Mahadevan allowed the State's plea to be dismissed as withdrawn.",
-        "It may be recalled he Madras High Court, by its order dated October 30, 2026, had directed the Thanjavur District Collector to safely remove the statue from the temple land and relocate it to another suitable place within four weeks.",
-        "The Court had also directed the State authorities to file a compliance report and listed the matter after four weeks to verify compliance.",
-        "The Division Bench comprising Justices P Velmurugan and K Ramakrishnan passed the order while hearing a writ petition filed by Rama Ravikumar, a devotee, seeking the removal of the statue from the temple premises.",
-        "The petitioner had sought the removal of the statue in light of a recommendation made by the Joint Commissioner of the Hindu Religious and Charitable Endowments (HR&CE) Department, Thanjavur, in proceedings dated July 8, 2026.",
-        "The petitioner had alleged that the statue was installed by the Dravidar Kazhagam in 1990 without obtaining the necessary permission from the HR&CE Department.",
-        "He had also objected to the inscription beneath the statue, which carries Periyar's statement denying the existence of God.",
-        "During the proceedings, the High Court had directed the District Collector to conduct a physical inspection of the location and ascertain whether the statue stood on temple land or government poramboke land.",
-        "The authorities subsequently informed the Court that the statue was situated on land belonging to the temple and not on government poramboke land.",
-        "Taking note of the status report submitted by the District Collector, the Bench observed that the statue had been installed on temple land without obtaining permission from the temple authorities, the District Collector or any other competent authority.",
-        "Accordingly, the Court directed the District Collector to remove the statue safely and relocate it to another suitable place within four weeks."
+        "Guwahati: The Assam Cabinet on Sunday, December 13, approved a ₹40-crore Centre of Excellence for athletics, judo and taekwondo at the Sualkuchi Sports Complex in Kamrup district.",
+        "The project will provide free residential training, education and professional coaching to 292 young athletes from Assam, Chief Minister Himanta Biswa Sarma announced after a Cabinet meeting in Guwahati.",
+        "The project, which will receive an investment of ₹40 crore over three years, aims to develop sporting talent in the state by providing young athletes with access to specialized training and educational facilities.",
+        "The residential centre will accommodate both boys and girls from Assam at full capacity.",
+        "Announcing the Cabinet decision, Sarma said the initiative would mark a major step in the state's sports development efforts.",
+        "\"This is a major step in sports, and it is the first time the Assam government is doing this,\" the Chief Minister said while briefing the media after the meeting.",
+        "He said selected athletes would receive scholarships, nutritious food and international coaching, with the programme exclusively reserved for children from Assam.",
+        "\"Now they will get a scholarship, nutritious food and international coaching, and, more importantly, this will be only for children from Assam,\" Sarma said.",
+        "The government plans to begin admissions with approximately 60 athletes in the first year, followed by around 60 additional athletes annually.",
+        "The centre will eventually reach its planned capacity of 292 residential athletes.",
+        "Under the programme, selected athletes will receive accommodation, meals, medical care, schooling and coaching without any cost to their families.",
+        "The initiative will cover three sporting disciplines: athletics, judo and taekwondo."
       ],
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "The Tamil Nadu Government on Monday (December 14) withdrew the petition it filed in the Supreme Court challenging the Madras High Court's order directing the removal of a statue of Dravidian movement leader and reformer EV Ramasamy, popularly known as Periyar, installed near the Arulmigu Bramasirakandeeswarar Temple in Thanjavur district.",
-          "A bench comprising Justice BV Nagarathna and Justice R Mahadevan allowed the State's plea to be dismissed as withdrawn."
+          "Guwahati: The Assam Cabinet on Sunday, December 13, approved a ₹40-crore Centre of Excellence for athletics, judo and taekwondo at the Sualkuchi Sports Complex in Kamrup district.",
+          "The project will provide free residential training, education and professional coaching to 292 young athletes from Assam, Chief Minister Himanta Biswa Sarma announced after a Cabinet meeting in Guwahati."
         ],
         "body": [
-          "It may be recalled he Madras High Court, by its order dated October 30, 2026, had directed the Thanjavur District Collector to safely remove the statue from the temple land and relocate it to another suitable place within four weeks.",
-          "The Court had also directed the State authorities to file a compliance report and listed the matter after four weeks to verify compliance.",
-          "The Division Bench comprising Justices P Velmurugan and K Ramakrishnan passed the order while hearing a writ petition filed by Rama Ravikumar, a devotee, seeking the removal of the statue from the temple premises.",
-          "The petitioner had sought the removal of the statue in light of a recommendation made by the Joint Commissioner of the Hindu Religious and Charitable Endowments (HR&CE) Department, Thanjavur, in proceedings dated July 8, 2026.",
-          "The petitioner had alleged that the statue was installed by the Dravidar Kazhagam in 1990 without obtaining the necessary permission from the HR&CE Department.",
-          "He had also objected to the inscription beneath the statue, which carries Periyar's statement denying the existence of God.",
-          "During the proceedings, the High Court had directed the District Collector to conduct a physical inspection of the location and ascertain whether the statue stood on temple land or government poramboke land.",
-          "The authorities subsequently informed the Court that the statue was situated on land belonging to the temple and not on government poramboke land."
+          "The project, which will receive an investment of ₹40 crore over three years, aims to develop sporting talent in the state by providing young athletes with access to specialized training and educational facilities.",
+          "The residential centre will accommodate both boys and girls from Assam at full capacity.",
+          "Announcing the Cabinet decision, Sarma said the initiative would mark a major step in the state's sports development efforts.",
+          "\"This is a major step in sports, and it is the first time the Assam government is doing this,\" the Chief Minister said while briefing the media after the meeting.",
+          "He said selected athletes would receive scholarships, nutritious food and international coaching, with the programme exclusively reserved for children from Assam.",
+          "\"Now they will get a scholarship, nutritious food and international coaching, and, more importantly, this will be only for children from Assam,\" Sarma said.",
+          "The government plans to begin admissions with approximately 60 athletes in the first year, followed by around 60 additional athletes annually.",
+          "The centre will eventually reach its planned capacity of 292 residential athletes."
         ],
         "bullets": [
           {
             "icon": "📍",
             "label": "Location",
-            "text": "Thanjavur district"
+            "text": "Kamrup district"
           }
         ],
         "sentences": [
           {
-            "text": "The Tamil Nadu Government on Monday (December 14) withdrew the petition it filed in the Supreme Court challenging the Madras High Court's order directing the removal of a statue of Dravidian movement leader and reformer EV Ramasamy, popularly known as Periyar, installed near the Arulmigu Bramasirakandeeswarar Temple in Thanjavur district.",
-            "source": "LiveLaw",
-            "item_id": "2bb5caa2b2bbe3f60e940d61:article",
+            "text": "Guwahati: The Assam Cabinet on Sunday, December 13, approved a ₹40-crore Centre of Excellence for athletics, judo and taekwondo at the Sualkuchi Sports Complex in Kamrup district.",
+            "source": "The Sentinel (Assam)",
+            "item_id": "e9bf97da7e014a0e65573098:article",
             "composed": false
           },
           {
-            "text": "It may be recalled he Madras High Court, by its order dated October 30, 2026, had directed the Thanjavur District Collector to safely remove the statue from the temple land and relocate it to another suitable place within four weeks.",
-            "source": "LiveLaw",
-            "item_id": "2bb5caa2b2bbe3f60e940d61:article",
+            "text": "The project will provide free residential training, education and professional coaching to 292 young athletes from Assam, Chief Minister Himanta Biswa Sarma announced after a Cabinet meeting in Guwahati.",
+            "source": "The Sentinel (Assam)",
+            "item_id": "e9bf97da7e014a0e65573098:article",
             "composed": false
           },
           {
-            "text": "The petitioner had sought the removal of the statue in light of a recommendation made by the Joint Commissioner of the Hindu Religious and Charitable Endowments (HR&CE) Department, Thanjavur, in proceedings dated July 8, 2026.",
-            "source": "LiveLaw",
-            "item_id": "2bb5caa2b2bbe3f60e940d61:article",
-            "composed": false
-          },
-          {
-            "text": "The petitioner had alleged that the statue was installed by the Dravidar Kazhagam in 1990 without obtaining the necessary permission from the HR&CE Department.",
-            "source": "LiveLaw",
-            "item_id": "2bb5caa2b2bbe3f60e940d61:article",
+            "text": "The government plans to begin admissions with approximately 60 athletes in the first year, followed by around 60 additional athletes annually.",
+            "source": "The Sentinel (Assam)",
+            "item_id": "e9bf97da7e014a0e65573098:article",
             "composed": false
           }
         ],
-        "source": "LiveLaw",
+        "source": "The Sentinel (Assam)",
         "corroborating": [],
-        "url": "https://www.livelaw.in/top-stories/tamil-nadu-govt-withdraws-plea-in-supreme-court-challenging-madras-hc-order-to-remove-periyar-statue-from-temple-land-562422"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
-      "event_id": "0412af5086946591e4ec78b5",
-      "story_id": "0412af5086946591e4ec78b5",
-      "headline": "Trinamool MP Abhishek Banerjee Moves Supreme Court Seeking Security, \"No Urgency To Hear Tomorrow,\" Says CJI",
-      "title": "Trinamool MP Abhishek Banerjee Moves Supreme Court Seeking Security, \"No Urgency To Hear Tomorrow,\" Says CJI",
-      "summary": "\"If everyone has Z+ security in the country, how will it be possible?\" CJI asked.",
-      "url": "https://www.livelaw.in/top-stories/trinamool-mp-abhishek-banerjee-moves-supreme-court-seeking-security-no-urgency-to-hear-tomorrow-says-cji-562413",
-      "source": "LiveLaw",
-      "primary_source": false,
-      "tier": 3,
-      "category": "courts-law",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 57.0,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-14T06:05:15+00:00",
-      "published_at": "2026-12-14T06:05:15+00:00",
-      "effective_at": "2026-12-14T06:05:15+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "live-law": {
-          "kind": "independent",
-          "source_ids": [
-            "live-law"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (live-law) +1",
-        "source: specialist (live-law) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "scale: national scope",
-        "recency: breaking (2.5h ago) +8",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 30.4, score 44 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "article_sentences": [
-        "\"If everyone has Z+ security in the country, how will it be possible?\" CJI asked.",
-        "Trinamool Congress MP Abhishek Banerjee has moved the Supreme Court seeking security, contending that his security has been downgraded by Z+ and that he was facing continuous attacks.",
-        "Senior Advocate Shoeb Alam mentioned the matter before the Chief Justice of India for an urgent listing tomorrow, saying that he was seeking an interim protection, and said that he faced two attacks over the last weekend.",
-        "The CJI however declined a posting tomorrow, saying \"we don't see any urgency.\" Why cannot you move the High Court, asked CJI Surya Kant.",
-        "Alam replied that the Calcutta High Court had disposed of Banerjee's petition asking the State to carry out an assessment, and his security was later downgraded from Z+ to X, the lowest category.",
-        "Alam submitted that he faced two attacks recently, after the High Court disposed of his petition without any interim protection.",
-        "The CJI repeatedly asked why the High Court cannot be approached, to which Alam replied that the High Court has already disposed of his matter without any effective remedy.",
-        "\"I had it for 12 years,\" Alam said.",
-        "He urged that the situation was \"extraordinary\", and said that the recent attacks on Banerjee in Kolkata were widely reported.",
-        "\"We are not aware of anything,\" the CJI said.",
-        "When Alam pressed further, the CJI agreed to examine the matter, but declined urgent listing for tomorrow.",
-        "As per various media reports, Banerjee's convoy was attacked near Joka in Kolkata on Saturday (December 12), when he was travelling to the Diamond Harbour Superintendent of Police's office to appear for questioning in connection with a case relating to his 'Sebashray' initiative."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "\"If everyone has Z+ security in the country, how will it be possible?\" CJI asked.",
-          "Trinamool Congress MP Abhishek Banerjee has moved the Supreme Court seeking security, contending that his security has been downgraded by Z+ and that he was facing continuous attacks."
-        ],
-        "body": [
-          "Senior Advocate Shoeb Alam mentioned the matter before the Chief Justice of India for an urgent listing tomorrow, saying that he was seeking an interim protection, and said that he faced two attacks over the last weekend.",
-          "The CJI however declined a posting tomorrow, saying \"we don't see any urgency.\" Why cannot you move the High Court, asked CJI Surya Kant.",
-          "Alam replied that the Calcutta High Court had disposed of Banerjee's petition asking the State to carry out an assessment, and his security was later downgraded from Z+ to X, the lowest category.",
-          "Alam submitted that he faced two attacks recently, after the High Court disposed of his petition without any interim protection.",
-          "The CJI repeatedly asked why the High Court cannot be approached, to which Alam replied that the High Court has already disposed of his matter without any effective remedy.",
-          "\"I had it for 12 years,\" Alam said.",
-          "He urged that the situation was \"extraordinary\", and said that the recent attacks on Banerjee in Kolkata were widely reported.",
-          "\"We are not aware of anything,\" the CJI said."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Kolkata"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Senior Advocate Shoeb Alam mentioned the matter before the Chief Justice of India for an urgent listing tomorrow, saying that he was seeking an interim protection, and said that he faced two attacks over the last weekend.",
-            "source": "LiveLaw",
-            "item_id": "0412af5086946591e4ec78b5:article",
-            "composed": false
-          },
-          {
-            "text": "Alam replied that the Calcutta High Court had disposed of Banerjee's petition asking the State to carry out an assessment, and his security was later downgraded from Z+ to X, the lowest category.",
-            "source": "LiveLaw",
-            "item_id": "0412af5086946591e4ec78b5:article",
-            "composed": false
-          },
-          {
-            "text": "He urged that the situation was \"extraordinary\", and said that the recent attacks on Banerjee in Kolkata were widely reported.",
-            "source": "LiveLaw",
-            "item_id": "0412af5086946591e4ec78b5:article",
-            "composed": false
-          }
-        ],
-        "source": "LiveLaw",
-        "corroborating": [],
-        "url": "https://www.livelaw.in/top-stories/trinamool-mp-abhishek-banerjee-moves-supreme-court-seeking-security-no-urgency-to-hear-tomorrow-says-cji-562413"
+        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-approves-40-crore-sports-centre-at-sualkuchi-for-292-athletes"
       },
       "group_size": 1,
       "label": "📰 NEWS",
@@ -2002,7 +1714,7 @@
         "event term: 'cyclone' in summary weight 43.2",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: fresh (3.5h ago) +4",
+        "recency: fresh (3.7h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 43.2, stack 36, score 43.2 -> HIGH"
@@ -2086,7 +1798,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'world cup' in title weight 42",
         "scale: national scope",
-        "recency: breaking (2.1h ago) +8",
+        "recency: breaking (2.2h ago) +8",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 42, stack 24, score 42 -> HIGH"
@@ -2211,7 +1923,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariffs' in title weight 40",
         "scale: national scope",
-        "recency: fresh (5.0h ago) +4",
+        "recency: fresh (5.1h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 27.6, score 40 -> HIGH"
@@ -2296,7 +2008,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'flood' in summary weight 38.4",
         "scale: national scope",
-        "recency: fresh (5.7h ago) +4",
+        "recency: fresh (5.9h ago) +4",
         "geo: national",
         "dominant event 38.4, stack 20, score 38.4 -> HIGH",
         "candidate gate: no category but HIGH+ priority -> allowed"
