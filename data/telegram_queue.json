@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T06:52:27.562415+00:00",
-  "count": 13,
+  "generated_at": "2026-12-14T07:02:56.619632+00:00",
+  "count": 15,
   "stories": [
     {
       "event_id": "c669026f6258ef94be5db8c7",
@@ -21,9 +21,9 @@
       "priority_score": 45.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-14T06:48:36+00:00",
-      "published_at": "2026-12-14T06:48:36+00:00",
-      "effective_at": "2026-12-14T06:48:36+00:00",
+      "event_time": "2026-12-14T06:55:02+00:00",
+      "published_at": "2026-12-14T06:55:02+00:00",
+      "effective_at": "2026-12-14T06:55:02+00:00",
       "independent_source_groups": 1,
       "source_groups": {
         "live-law": {
@@ -127,6 +127,90 @@
       "enrichment": "article"
     },
     {
+      "event_id": "cff708bd652513f56fec6ce2",
+      "story_id": "cff708bd652513f56fec6ce2",
+      "headline": "Supreme Court refuses Anand Mohan’s plea seeking more time to surrender, asks him to return to jail first",
+      "title": "Supreme Court refuses Anand Mohan’s plea seeking more time to surrender, asks him to return to jail first",
+      "summary": "On November 26, Supreme Court quashed the remission granted to him by the Bihar government in the 1994 murder case of then Gopalganj district magistrate G Krishnaiah.",
+      "url": "https://www.thehindu.com/news/national/supreme-court-refuses-anand-mohans-plea-seeking-more-time-to-surrender-asks-him-to-return-to-jail-first/article71813049.ece",
+      "source": "The Hindu",
+      "primary_source": false,
+      "tier": 2,
+      "category": "courts-law",
+      "secondary_categories": [
+        "crime-public-safety"
+      ],
+      "confidence": "medium",
+      "score": 82.2,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-14T06:54:12+00:00",
+      "published_at": "2026-12-14T06:54:12+00:00",
+      "effective_at": "2026-12-14T06:54:12+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "the-hindu"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.1 >= 1.1",
+        "category: courts-law (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (the-hindu) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'supreme court' in title weight 44",
+        "event term: 'supreme court' in summary weight 26.4",
+        "scale: national scope",
+        "recency: breaking (0.1h ago) +8",
+        "category: courts-law (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 44, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": "bihar",
+      "national_significance": true,
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "On November 26, Supreme Court quashed the remission granted to him by the Bihar government in the 1994 murder case of then Gopalganj district magistrate G Krishnaiah.",
+          "\"First you surrender,\" the Court told the former MP."
+        ],
+        "body": [],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "On November 26, Supreme Court quashed the remission granted to him by the Bihar government in the 1994 murder case of then Gopalganj district magistrate G Krishnaiah.",
+            "source": "The Hindu",
+            "item_id": "cff708bd652513f56fec6ce2",
+            "composed": false
+          },
+          {
+            "text": "\"First you surrender,\" the Court told the former MP.",
+            "source": "LiveLaw",
+            "item_id": "f973fca2042b389bb8e06fee",
+            "composed": false
+          }
+        ],
+        "source": "The Hindu",
+        "corroborating": [
+          "LiveLaw"
+        ],
+        "url": "https://www.thehindu.com/news/national/supreme-court-refuses-anand-mohans-plea-seeking-more-time-to-surrender-asks-him-to-return-to-jail-first/article71813049.ece"
+      },
+      "group_size": 2,
+      "label": "⚡ JUST IN",
+      "enrichment": "rss"
+    },
+    {
       "event_id": "5a22a23ed8b51174e50a130c",
       "story_id": "5a22a23ed8b51174e50a130c",
       "headline": "India’s GDP growth to moderate to 7% in 2027, says Fitch",
@@ -169,7 +253,7 @@
         "event term: 'gdp' in title weight 38",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.3h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 38, stack 45, score 45 -> HIGH"
@@ -281,7 +365,7 @@
         "event term: 'tariff' in summary weight 24",
         "event term: 'tariffs' in summary weight 24",
         "scale: state scope (odisha)",
-        "recency: breaking (0.9h ago) +8",
+        "recency: breaking (1.1h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national significance (local/state event)",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -434,7 +518,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "event term: 'steps down' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (1.9h ago) +8",
+        "recency: breaking (2.1h ago) +8",
         "category: energy-environment (importance 1) +1.2",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -553,7 +637,7 @@
         "event term: 'sworn in' in title weight 40",
         "event term: 'sworn in' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (2.6h ago) +8",
+        "recency: breaking (2.8h ago) +8",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -633,6 +717,111 @@
       "enrichment": "article"
     },
     {
+      "event_id": "26e92e5314e61f25d0783aeb",
+      "story_id": "26e92e5314e61f25d0783aeb",
+      "headline": "Meaningful public participation essential for preparing effective, development-oriented Union Budget: MP Sat Sharma",
+      "title": "Meaningful public participation essential for preparing effective, development-oriented Union Budget: MP Sat Sharma",
+      "summary": "Jammu, Dec 13: J&K BJP President and Rajya Sabha MP Sat Sharma chaired a review meeting of the members of the party's Pre-Budget Committee at BJP Headquarters, Trikuta Nagar, Jammu, to review preparations for an extensive public outreach exercise aimed at collecting suggestions, demands and expectations from different sections of society for the forthcoming Union Budget. J&K BJP General Secretary Baldev Singh Billawaria was also present in the meeting. Ved Sharma, Incharge, All Cells Department and Pre-Budget Committee, along with committee members MLA Sunil Bhardwaj, CA Deepak Gupta, Sham Langer and Deepak Gupta, participated in the meeting. Jammu South District President Naresh Singh and SC Morcha President Devinder Kumar also attended. Addressing the meeting, Sat Sharma, as per a statement, said that meaningful public participation is essential for preparing an effective, inclusive and development-oriented Union Budget. He said that under the leadership of Prime Minister Narendra Modi, the budget-making process has evolved into a participatory exercise, where the aspirations and suggestions of ordinary citizens receive due importance. Sat Sharma said that budgetary decisions have a direct bearing on every section of society, including farmers, traders, industrialists, entrepreneurs, women, youth, salaried employees and economically weaker sections. Therefore, their genuine concerns and expectations must reach the appropriate platforms so that policies and financial allocations respond to ground realities. He emphasized that the government believes people are not merely beneficiaries of development but equal stakeholders in the nation's progress. The pre-budget outreach will help identify sector-specific requirements and strengthen the vision of inclusive growth, employment generation, entrepreneurship and infrastructure development. Ved Sharma briefed the meeting about the proposed outreach mechanism and assigned responsibilities to all four committee members to approach their respective departments and engage with concerned stakeholders. He directed them to collect sector-wise suggestions, demands and recommendations and submit comprehensive reports within the stipulated timeframe. These inputs will be compiled into a consolidated document and forwarded to the concerned Finance Department at the BJP Central Office in New Delhi. Sunil Bhardwaj said that direct interaction with stakeholders would help identify genuine public concerns and practical solutions, ensuring that the recommendations submitted through the exercise are meaningful, representative and focused on development priorities. The committee resolved to make the exercise comprehensive and effective by ensuring wider participation across different sectors.",
+      "url": "https://www.greaterkashmir.com/politics/meaningful-public-participation-essential-for-preparing-effective-development-oriented-union-budget-mp-sat-sharma-12905770",
+      "source": "Greater Kashmir",
+      "primary_source": false,
+      "tier": 2,
+      "category": "national-politics",
+      "secondary_categories": [
+        "economy-finance",
+        "jobs-employment",
+        "transport-infrastructure",
+        "agriculture-rural"
+      ],
+      "confidence": "medium",
+      "score": 82.2,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-14T03:03:27+00:00",
+      "published_at": "2026-12-14T03:03:27+00:00",
+      "effective_at": "2026-12-14T03:03:27+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "greater-kashmir": {
+          "kind": "independent",
+          "source_ids": [
+            "greater-kashmir"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.1 >= 1.1",
+        "category: national-politics (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (greater-kashmir) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'union budget' in title weight 44",
+        "event term: 'union budget' in summary weight 26.4",
+        "scale: national scope",
+        "recency: fresh (4.0h ago) +4",
+        "category: national-politics (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 44, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": "delhi",
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "Jammu, Dec 13: J&K BJP President and Rajya Sabha MP Sat Sharma chaired a review meeting of the members of the party's Pre-Budget Committee at BJP Headquarters, Trikuta Nagar, Jammu, to review preparations for an extensive public outreach exercise aimed at collecting suggestions, demands and expectations from different sections of society for the forthcoming Union Budget.",
+          "J&K BJP General Secretary Baldev Singh Billawaria was also present in the meeting."
+        ],
+        "body": [
+          "Ved Sharma, Incharge, All Cells Department and Pre-Budget Committee, along with committee members MLA Sunil Bhardwaj, CA Deepak Gupta, Sham Langer and Deepak Gupta, participated in the meeting.",
+          "Jammu South District President Naresh Singh and SC Morcha President Devinder Kumar also attended.",
+          "Addressing the meeting, Sat Sharma, as per a statement, said that meaningful public participation is essential for preparing an effective, inclusive and development-oriented Union Budget.",
+          "He said that under the leadership of Prime Minister Narendra Modi, the budget-making process has evolved into a participatory exercise, where the aspirations and suggestions of ordinary citizens receive due importance.",
+          "Sat Sharma said that budgetary decisions have a direct bearing on every section of society, including farmers, traders, industrialists, entrepreneurs, women, youth, salaried employees and economically weaker sections.",
+          "Therefore, their genuine concerns and expectations must reach the appropriate platforms so that policies and financial allocations respond to ground realities.",
+          "He emphasized that the government believes people are not merely beneficiaries of development but equal stakeholders in the nation's progress.",
+          "The pre-budget outreach will help identify sector-specific requirements and strengthen the vision of inclusive growth, employment generation, entrepreneurship and infrastructure development.",
+          "Ved Sharma briefed the meeting about the proposed outreach mechanism and assigned responsibilities to all four committee members to approach their respective departments and engage with concerned stakeholders.",
+          "He directed them to collect sector-wise suggestions, demands and recommendations and submit comprehensive reports within the stipulated timeframe.",
+          "These inputs will be compiled into a consolidated document and forwarded to the concerned Finance Department at the BJP Central Office in New Delhi.",
+          "Sunil Bhardwaj said that direct interaction with stakeholders would help identify genuine public concerns and practical solutions, ensuring that the recommendations submitted through the exercise are meaningful, representative and focused on development priorities.",
+          "The committee resolved to make the exercise comprehensive and effective by ensuring wider participation across different sectors."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "BJP Headquarters"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Jammu, Dec 13: J&K BJP President and Rajya Sabha MP Sat Sharma chaired a review meeting of the members of the party's Pre-Budget Committee at BJP Headquarters, Trikuta Nagar, Jammu, to review preparations for an extensive public outreach exercise aimed at collecting suggestions, demands and expectations from different sections of society for the forthcoming Union Budget.",
+            "source": "Greater Kashmir",
+            "item_id": "26e92e5314e61f25d0783aeb",
+            "composed": false
+          },
+          {
+            "text": "He said that under the leadership of Prime Minister Narendra Modi, the budget-making process has evolved into a participatory exercise, where the aspirations and suggestions of ordinary citizens receive due importance.",
+            "source": "Greater Kashmir",
+            "item_id": "26e92e5314e61f25d0783aeb",
+            "composed": false
+          }
+        ],
+        "source": "Greater Kashmir",
+        "corroborating": [],
+        "url": "https://www.greaterkashmir.com/politics/meaningful-public-participation-essential-for-preparing-effective-development-oriented-union-budget-mp-sat-sharma-12905770"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
       "event_id": "2bb5caa2b2bbe3f60e940d61",
       "story_id": "2bb5caa2b2bbe3f60e940d61",
       "headline": "Tamil Nadu Govt Withdraws Plea In Supreme Court Challenging Madras HC Order To Remove Periyar Statue From Temple Land",
@@ -674,7 +863,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.3h ago) +8",
+        "recency: breaking (0.4h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -795,7 +984,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -869,117 +1058,6 @@
       "enrichment": "article"
     },
     {
-      "event_id": "f973fca2042b389bb8e06fee",
-      "story_id": "f973fca2042b389bb8e06fee",
-      "headline": "Supreme Court Rejects Anand Mohan's Plea To Extend Time To Surrender In IAS Officer's Murder Case",
-      "title": "Supreme Court Rejects Anand Mohan's Plea To Extend Time To Surrender In IAS Officer's Murder Case",
-      "summary": "\"First you surrender,\" the Court told the former MP.",
-      "url": "https://www.livelaw.in/top-stories/supreme-court-rejects-anand-mohans-plea-to-extend-time-to-surrender-in-ias-officers-murder-case-562415",
-      "source": "LiveLaw",
-      "primary_source": false,
-      "tier": 3,
-      "category": "courts-law",
-      "secondary_categories": [
-        "crime-public-safety"
-      ],
-      "confidence": "medium",
-      "score": 60.0,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-14T05:57:16+00:00",
-      "published_at": "2026-12-14T05:57:16+00:00",
-      "effective_at": "2026-12-14T05:57:16+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "live-law": {
-          "kind": "independent",
-          "source_ids": [
-            "live-law"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (live-law) +1",
-        "source: specialist (live-law) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "scale: national scope",
-        "recency: breaking (0.9h ago) +8",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 30.4, score 44 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "article_sentences": [
-        "\"First you surrender,\" the Court told the former MP.",
-        "The Supreme Court today(December 14) refused to extend the time for surrendering for former MP Anand Mohan in the 1994 case of mob lynching of Gopalganj District Magistrate case.",
-        "Mohan, who was sentenced to life, was granted remission by the Bihar Government in 2023, which was set aside by the Supreme Court on November 26 on grounds of its perversity.",
-        "It had then directed the former MP to surrender within 1month.",
-        "Mohan later filed an application, seeking time of eight weeks to surrender.",
-        "The application was orally mentioned before a bench comprising Justice Dipankar Datta and Justice Sheel Nagu.",
-        "It was stated that the extension is sought because the petitioner's mother is seriously ill.",
-        "However, the Court rejected the plea and reiterated that he must surrender first and comply with its order.",
-        "\"You first surrender and then apply.",
-        "We had granted you one month time.",
-        "You must have seen the judgment.",
-        "Every force was in favour of convict to ensure that he is released."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "\"First you surrender,\" the Court told the former MP.",
-          "The Supreme Court today(December 14) refused to extend the time for surrendering for former MP Anand Mohan in the 1994 case of mob lynching of Gopalganj District Magistrate case."
-        ],
-        "body": [
-          "Mohan, who was sentenced to life, was granted remission by the Bihar Government in 2023, which was set aside by the Supreme Court on November 26 on grounds of its perversity.",
-          "It had then directed the former MP to surrender within 1month.",
-          "Mohan later filed an application, seeking time of eight weeks to surrender.",
-          "The application was orally mentioned before a bench comprising Justice Dipankar Datta and Justice Sheel Nagu.",
-          "It was stated that the extension is sought because the petitioner's mother is seriously ill.",
-          "However, the Court rejected the plea and reiterated that he must surrender first and comply with its order.",
-          "\"You first surrender and then apply.",
-          "We had granted you one month time."
-        ],
-        "bullets": [],
-        "sentences": [
-          {
-            "text": "The Supreme Court today(December 14) refused to extend the time for surrendering for former MP Anand Mohan in the 1994 case of mob lynching of Gopalganj District Magistrate case.",
-            "source": "LiveLaw",
-            "item_id": "f973fca2042b389bb8e06fee:article",
-            "composed": false
-          },
-          {
-            "text": "Mohan, who was sentenced to life, was granted remission by the Bihar Government in 2023, which was set aside by the Supreme Court on November 26 on grounds of its perversity.",
-            "source": "LiveLaw",
-            "item_id": "f973fca2042b389bb8e06fee:article",
-            "composed": false
-          },
-          {
-            "text": "It had then directed the former MP to surrender within 1month.",
-            "source": "LiveLaw",
-            "item_id": "f973fca2042b389bb8e06fee:article",
-            "composed": false
-          }
-        ],
-        "source": "LiveLaw",
-        "corroborating": [],
-        "url": "https://www.livelaw.in/top-stories/supreme-court-rejects-anand-mohans-plea-to-extend-time-to-surrender-in-ias-officers-murder-case-562415"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
       "event_id": "c4e036cba297058e7423344e",
       "story_id": "c4e036cba297058e7423344e",
       "headline": "Assam Cabinet Clears KCC Loan Relief Scheme, Farmers to Settle Loans by Paying 20%",
@@ -1018,7 +1096,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'cabinet clears' in title weight 44",
         "scale: state scope (assam)",
-        "recency: breaking (2.8h ago) +8",
+        "recency: breaking (3.0h ago) +8",
         "category: agriculture-rural (importance 1) +1.2",
         "geo: state",
         "dominant event 44, stack 16.2, score 44 -> HIGH"
@@ -1143,7 +1221,7 @@
         "event term: 'cyclone' in summary weight 43.2",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: breaking (1.8h ago) +8",
+        "recency: breaking (2.0h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 43.2, stack 40, score 43.2 -> HIGH"
@@ -1227,7 +1305,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'world cup' in title weight 42",
         "scale: national scope",
-        "recency: breaking (0.4h ago) +8",
+        "recency: breaking (0.6h ago) +8",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 42, stack 24, score 42 -> HIGH"
@@ -1358,7 +1436,7 @@
         "corroboration: 2 independent source groups -> high confidence",
         "scale: national scope",
         "scale: multi-state (8 states)",
-        "recency: breaking (1.3h ago) +8",
+        "recency: breaking (1.5h ago) +8",
         "category: transport-infrastructure (importance 1) +1.2",
         "geo: national",
         "dominant event 0, stack 41.2, score 41.2 -> HIGH"
@@ -1474,7 +1552,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariffs' in title weight 40",
         "scale: national scope",
-        "recency: fresh (3.3h ago) +4",
+        "recency: fresh (3.5h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 27.6, score 40 -> HIGH"
@@ -1507,6 +1585,107 @@
         "source": "CNBC-TV18",
         "corroborating": [],
         "url": "https://www.cnbctv18.com/videos/market/india-canada-cepa-us-markets-ai-debt-risks-william-lee-20053806.htm"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
+      "event_id": "d84ef10b1596639be0b17a22",
+      "story_id": "d84ef10b1596639be0b17a22",
+      "headline": "Pulwama master plan seeks balance between urban growth, ecology",
+      "title": "Pulwama master plan seeks balance between urban growth, ecology",
+      "summary": "Pulwama, Dec 13: Pulwama’s proposed Master Plan will seek to regulate urban expansion while protecting its heritage, water bodies and ecological assets, with a focus on climate-resilient infrastructure and sustainable land use. MLA Waheed-ur-Rehman Para and Deputy Commissioner Kuldeep Krishan Sidha chaired a meeting to deliberate on the GIS-based Draft Master Plan for Pulwama Town being formulated under AMRUT 2.0. The DC asked planning agencies to incorporate local art, folklore and traditions into the plan and factor in the potential of key institutions and infrastructure, including KrishiVigyan Kendra Malangpora, CSIR-IIIM Field Station Bonera, railway stations and the proposed Civil Enclave at Air Force Station Awantipora. Calling for scientific planning, Sidha stressed integrating aquifer, drainage and flood hazard maps, besides seismic data, to guide urban expansion and strengthen disaster preparedness. He called for scientific waste disposal, resource recovery and waste-to-wealth initiatives, alongside protection of rivers, streams, water bodies and natural drainage channels. The DC also sought dedicated provisions for rejuvenation and conservation of Dhobi Kull, which flows through Pulwama town, citing its ecological and historical significance. Para called for a people-centric plan that addresses infrastructure gaps, reflects public aspirations and meets the town’s future requirements. Principal Scientist and Scientist In-charge, CSIR-IIIM Field Station Bonera, recommended biodiversity corridors, greenways, climate-resilient infrastructure, water security measures and nature-based solutions. Officials and technical experts discussed proposed land use, with the DC stressing coordination among planning agencies, scientific institutions and line departments to ensure development remains ecologically sustainable. The meeting was attended by Joint Director Planning, Superintending Engineer PWD (R&B), Chief Town Planner Kashmir and project consultants, besides other district and departmental officers.",
+      "url": "https://www.greaterkashmir.com/kashmir/pulwama-master-plan-seeks-balance-between-urban-growth-ecology-12905745",
+      "source": "Greater Kashmir",
+      "primary_source": false,
+      "tier": 2,
+      "category": null,
+      "secondary_categories": [
+        "defence-security",
+        "weather-disasters",
+        "energy-environment",
+        "science-space",
+        "transport-infrastructure"
+      ],
+      "confidence": "medium",
+      "score": 60.0,
+      "priority_score": 38.4,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-14T02:50:40+00:00",
+      "published_at": "2026-12-14T02:50:40+00:00",
+      "effective_at": "2026-12-14T02:50:40+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "greater-kashmir": {
+          "kind": "independent",
+          "source_ids": [
+            "greater-kashmir"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: significance event 'flood'",
+        "major: significance event 'disaster'",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (greater-kashmir) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'flood' in summary weight 38.4",
+        "scale: national scope",
+        "recency: fresh (4.2h ago) +4",
+        "geo: national",
+        "dominant event 38.4, stack 20, score 38.4 -> HIGH",
+        "candidate gate: no category but HIGH+ priority -> allowed"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "Pulwama, Dec 13: Pulwama’s proposed.",
+          "Master Plan will seek to regulate urban expansion while protecting its heritage, water bodies and ecological assets, with a focus on climate-resilient infrastructure and sustainable land use."
+        ],
+        "body": [
+          "MLA Waheed-ur-Rehman Para and Deputy Commissioner Kuldeep Krishan Sidha chaired a meeting to deliberate on the GIS-based Draft Master Plan for Pulwama Town being formulated under AMRUT 2.0.",
+          "The DC asked planning agencies to incorporate local art, folklore and traditions into the plan and factor in the potential of key institutions and infrastructure, including KrishiVigyan Kendra Malangpora, CSIR-IIIM Field Station Bonera, railway stations and the proposed Civil Enclave at Air Force Station Awantipora.",
+          "Calling for scientific planning, Sidha stressed integrating aquifer, drainage and flood hazard maps, besides seismic data, to guide urban expansion and strengthen disaster preparedness.",
+          "He called for scientific waste disposal, resource recovery and waste-to-wealth initiatives, alongside protection of rivers, streams, water bodies and natural drainage channels.",
+          "The DC also sought dedicated provisions for rejuvenation and conservation of Dhobi Kull, which flows through Pulwama town, citing its ecological and historical significance.",
+          "Para called for a people-centric plan that addresses infrastructure gaps, reflects public aspirations and meets the town’s future requirements.",
+          "Principal Scientist and Scientist In-charge, CSIR-IIIM Field Station Bonera, recommended biodiversity corridors, greenways, climate-resilient infrastructure, water security measures and nature-based solutions.",
+          "Officials and technical experts discussed proposed land use, with the DC stressing coordination among planning agencies, scientific institutions and line departments to ensure development remains ecologically sustainable.",
+          "The meeting was attended by Joint Director Planning, Superintending Engineer PWD (R&B), Chief Town Planner Kashmir and project consultants, besides other district and departmental officers."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Air Force Station"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "The DC asked planning agencies to incorporate local art, folklore and traditions into the plan and factor in the potential of key institutions and infrastructure, including KrishiVigyan Kendra Malangpora, CSIR-IIIM Field Station Bonera, railway stations and the proposed Civil Enclave at Air Force Station Awantipora.",
+            "source": "Greater Kashmir",
+            "item_id": "d84ef10b1596639be0b17a22",
+            "composed": false
+          },
+          {
+            "text": "MLA Waheed-ur-Rehman Para and Deputy Commissioner Kuldeep Krishan Sidha chaired a meeting to deliberate on the GIS-based Draft Master Plan for Pulwama Town being formulated under AMRUT 2.0.",
+            "source": "Greater Kashmir",
+            "item_id": "d84ef10b1596639be0b17a22",
+            "composed": false
+          }
+        ],
+        "source": "Greater Kashmir",
+        "corroborating": [],
+        "url": "https://www.greaterkashmir.com/kashmir/pulwama-master-plan-seeks-balance-between-urban-growth-ecology-12905745"
       },
       "group_size": 1,
       "label": "📰 NEWS",
