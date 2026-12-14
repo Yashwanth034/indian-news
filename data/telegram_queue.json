@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T08:52:03.045076+00:00",
-  "count": 22,
+  "generated_at": "2026-12-14T09:03:09.159892+00:00",
+  "count": 24,
   "stories": [
     {
       "event_id": "5677b55f198b069cd89c536d",
@@ -52,7 +52,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'earthquake' in summary weight 49.2",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (0.7h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 49.2, stack 23, score 49.2 -> HIGH"
@@ -125,40 +125,31 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "01db6e2933a25adbf4d187f5",
-      "story_id": "01db6e2933a25adbf4d187f5",
-      "headline": "Special ₹26,000 crore package for Bengaluru and drought relief among key demands from Karnataka ahead of Union Budget 2027-28",
-      "title": "Special ₹26,000 crore package for Bengaluru and drought relief among key demands from Karnataka ahead of Union Budget 2027-28",
-      "summary": "The demands were presented by Chief Minister D.K. Shivakumar, who met Finance Minister Nirmala Sitharaman on December 14",
-      "url": "https://www.thehindu.com/news/national/karnataka/special-26000-crore-package-for-bengaluru-and-drought-relief-among-key-demands-from-karnataka-ahead-of-union-budget-2026-27/article71813012.ece",
-      "source": "The Hindu",
+      "event_id": "8b04ed61d1ccbdcdc02b4788",
+      "story_id": "8b04ed61d1ccbdcdc02b4788",
+      "headline": "Urmi makers reveal how 1999 Odisha Super Cyclone that ‘wiped out 150+ theatres’ shaped the film",
+      "title": "Urmi makers reveal how 1999 Odisha Super Cyclone that ‘wiped out 150+ theatres’ shaped the film",
+      "summary": "",
+      "url": "https://indianexpress.com/article/entertainment/regional/urmi-makers-reveal-how-1999-odisha-super-cyclone-that-wiped-out-150-theatres-shaped-the-film-11004718",
+      "source": "The Indian Express",
       "primary_source": false,
       "tier": 2,
-      "category": "economy-finance",
-      "secondary_categories": [
-        "weather-disasters"
-      ],
-      "confidence": "high",
-      "score": 80.0,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
+      "category": "weather-disasters",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 57.0,
+      "priority_score": 72.0,
+      "priority_level": "URGENT",
       "max_delay_minutes": null,
-      "event_time": "2026-12-14T07:53:33+00:00",
-      "published_at": "2026-12-14T08:34:55+00:00",
-      "effective_at": "2026-12-14T08:34:55+00:00",
-      "independent_source_groups": 2,
+      "event_time": "2026-12-14T07:59:10+00:00",
+      "published_at": "2026-12-14T07:59:10+00:00",
+      "effective_at": "2026-12-14T07:59:10+00:00",
+      "independent_source_groups": 1,
       "source_groups": {
-        "indiatimes": {
+        "indian-express": {
           "kind": "independent",
           "source_ids": [
-            "economic-times"
-          ],
-          "count": 1
-        },
-        "thehindu": {
-          "kind": "independent",
-          "source_ids": [
-            "the-hindu"
+            "indian-express"
           ],
           "count": 1
         }
@@ -167,74 +158,207 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
-        "major: corroborated by 2 independent sources",
-        "major: category importance 1.2 >= 1.2",
-        "major: significance event 'drought'",
-        "category: economy-finance (importance 1.2, urgent=False)",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'Cyclone'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (the-hindu) +2",
-        "source: event has 2 copies, primary source counted once",
-        "corroboration: 2 independent source groups -> high confidence",
-        "event term: 'union budget' in title weight 44",
-        "event term: 'drought' in title weight 36",
-        "scale: state scope (karnataka)",
-        "recency: breaking (1.0h ago) +8",
-        "category: economy-finance (importance 1.2) +3.6",
+        "source: tier 2 (indian-express) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'cyclone' in title weight 72",
+        "scale: state scope (odisha)",
+        "recency: breaking (1.1h ago) +8",
+        "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
-        "dominant event 44, stack 45, score 45 -> HIGH"
+        "dominant event 72, stack 24, score 72 -> URGENT"
       ],
       "geo_scope": "state",
-      "state": "karnataka",
+      "state": "odisha",
       "national_significance": true,
       "article_sentences": [
-        "Karnataka’s Chief Minister D.K. Shivakumar met Finance Minister Nirmala Sitharaman and presented a set of State-specific demands ahead of the presentation of the Union Budget.",
-        "Among the key demands were a special package worth ₹26,000 for Bengaluru infrastructure development and drought relief of ₹22,400.58 crore.",
-        "Release the ₹ 6,530 crore of 15th Finance Commission grants not released to the State.",
-        "Adopt the approach as a national model for Centre and State tax administrations and fund risk-management systems through a central mechanism thereby ensuring standardisation across jurisdictions to facilitate timely and adequate access to States to complete State-specific GST data from GSTN, with sufficient API access to enable retrieval of the State’s data.",
-        "Amend Article 276 of the Constitution to provide for differentiated annual ceiling on Professional Tax, to be prescribed and periodically revised by the Union Government.",
-        "This would let States set progressive slabs based on salary, professional receipts or business turnover within these ceilings.",
-        "Repeal Section 9D so as to preserve the State’s constitutional taxing domain."
+        "Click here to follow Screen Digital on YouTube and stay updated with the latest from the world of cinema.",
+        "Over the years, natural calamities and disasters have become so common across India, with such incidents occurring even outside the conventional windows, that people belonging to several regions live in perpetual fear of losing their lives and property.",
+        "More often than not, the victims are quickly forgotten, even if their struggles are far from over.",
+        "Director Deba Prasad Behera’s Odia film Urmi, one of the movies featured in the Indian Cinema.",
+        "Now category at the IFFK 2026, chronicles the life of one such woman.",
+        "According to its synopsis, the film follows Urmila Mandal (Sonalli Sharmisstha), who lost her husband and children in the 1999 Odisha Super Cyclone and is still haunted by the trail of destruction it left behind.",
+        "Years later, she has waged a desperate war against bureaucratic indifference that hinders her from claiming rightful government relief.",
+        "The biting drama also weaves into itself a grounded portrait of coastal displacement, survival, and human resilience.",
+        "For the director, Urmi isn’t just another story, but one crafted from his firsthand memories of a cyclone in his hometown of Paradeep, Odisha.",
+        "At IFFK, he pointed out that the cyclone shattered the Odia film industry’s infrastructure.",
+        "While there were over 200 [single-screen] theatres before the disaster, only 45-50 theatres remain today, he said.",
+        "In an exclusive email interview with SCREEN, Urmi’s director Deba Prasad Behera and producer Himadri Tanaya Das spoke extensively about the film, its journey, the production process, and why they chose to tell Urmila’s story."
       ],
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "Karnataka’s Chief Minister D.K. Shivakumar met Finance Minister Nirmala Sitharaman and presented a set of State-specific demands ahead of the presentation of the Union Budget.",
-          "Among the key demands were a special package worth ₹26,000 for Bengaluru infrastructure development and drought relief of ₹22,400.58 crore."
+          "Click here to follow Screen Digital on YouTube and stay updated with the latest from the world of cinema.",
+          "Over the years, natural calamities and disasters have become so common across India, with such incidents occurring even outside the conventional windows, that people belonging to several regions live in perpetual fear of losing their lives and property."
         ],
         "body": [
-          "Release the ₹ 6,530 crore of 15th Finance Commission grants not released to the State.",
-          "Adopt the approach as a national model for Centre and State tax administrations and fund risk-management systems through a central mechanism thereby ensuring standardisation across jurisdictions to facilitate timely and adequate access to States to complete State-specific GST data from GSTN, with sufficient API access to enable retrieval of the State’s data.",
-          "Amend Article 276 of the Constitution to provide for differentiated annual ceiling on Professional Tax, to be prescribed and periodically revised by the Union Government.",
-          "This would let States set progressive slabs based on salary, professional receipts or business turnover within these ceilings.",
-          "Repeal Section 9D so as to preserve the State’s constitutional taxing domain.",
-          "The demands were presented by Chief Minister D.K. Shivakumar, who met Finance Minister Nirmala Sitharaman on December 14."
+          "More often than not, the victims are quickly forgotten, even if their struggles are far from over.",
+          "Director Deba Prasad Behera’s Odia film Urmi, one of the movies featured in the Indian Cinema.",
+          "Now category at the IFFK 2026, chronicles the life of one such woman.",
+          "According to its synopsis, the film follows Urmila Mandal (Sonalli Sharmisstha), who lost her husband and children in the 1999 Odisha Super Cyclone and is still haunted by the trail of destruction it left behind.",
+          "Years later, she has waged a desperate war against bureaucratic indifference that hinders her from claiming rightful government relief.",
+          "The biting drama also weaves into itself a grounded portrait of coastal displacement, survival, and human resilience.",
+          "For the director, Urmi isn’t just another story, but one crafted from his firsthand memories of a cyclone in his hometown of Paradeep, Odisha.",
+          "At IFFK, he pointed out that the cyclone shattered the Odia film industry’s infrastructure."
         ],
-        "bullets": [],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "India"
+          }
+        ],
         "sentences": [
           {
-            "text": "Release the ₹ 6,530 crore of 15th Finance Commission grants not released to the State.",
-            "source": "The Hindu",
-            "item_id": "01db6e2933a25adbf4d187f5:article",
+            "text": "Over the years, natural calamities and disasters have become so common across India, with such incidents occurring even outside the conventional windows, that people belonging to several regions live in perpetual fear of losing their lives and property.",
+            "source": "The Indian Express",
+            "item_id": "8b04ed61d1ccbdcdc02b4788:article",
             "composed": false
           },
           {
-            "text": "Among the key demands were a special package worth ₹26,000 for Bengaluru infrastructure development and drought relief of ₹22,400.58 crore.",
-            "source": "The Hindu",
-            "item_id": "01db6e2933a25adbf4d187f5:article",
+            "text": "According to its synopsis, the film follows Urmila Mandal (Sonalli Sharmisstha), who lost her husband and children in the 1999 Odisha Super Cyclone and is still haunted by the trail of destruction it left behind.",
+            "source": "The Indian Express",
+            "item_id": "8b04ed61d1ccbdcdc02b4788:article",
             "composed": false
           },
           {
-            "text": "Amend Article 276 of the Constitution to provide for differentiated annual ceiling on Professional Tax, to be prescribed and periodically revised by the Union Government.",
-            "source": "The Hindu",
-            "item_id": "01db6e2933a25adbf4d187f5:article",
+            "text": "Now category at the IFFK 2026, chronicles the life of one such woman.",
+            "source": "The Indian Express",
+            "item_id": "8b04ed61d1ccbdcdc02b4788:article",
             "composed": false
           }
         ],
-        "source": "The Hindu",
+        "source": "The Indian Express",
         "corroborating": [],
-        "url": "https://www.thehindu.com/news/national/karnataka/special-26000-crore-package-for-bengaluru-and-drought-relief-among-key-demands-from-karnataka-ahead-of-union-budget-2026-27/article71813012.ece"
+        "url": "https://indianexpress.com/article/entertainment/regional/urmi-makers-reveal-how-1999-odisha-super-cyclone-that-wiped-out-150-theatres-shaped-the-film-11004718"
       },
       "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "article"
+    },
+    {
+      "event_id": "51cbcc5907727ea7725a0254",
+      "story_id": "51cbcc5907727ea7725a0254",
+      "headline": "Assam Cabinet Approves Rs 1,818 Crore Flood Relief Package for 3.41 Lakh People",
+      "title": "Assam Cabinet Approves Rs 1,818 Crore Flood Relief Package for 3.41 Lakh People",
+      "summary": "",
+      "url": "https://www.sentinelassam.com/breakingnews/assam-cabinet-approves-rs-1818-crore-flood-relief-package-for-341-lakh-people",
+      "source": "The Sentinel (Assam)",
+      "primary_source": false,
+      "tier": 3,
+      "category": "weather-disasters",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 64.0,
+      "priority_level": "URGENT",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-14T07:34:38+00:00",
+      "published_at": "2026-12-14T07:34:38+00:00",
+      "effective_at": "2026-12-14T07:34:38.105000+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "sentinel-assam": {
+          "kind": "independent",
+          "source_ids": [
+            "sentinel-assam"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'Flood'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (sentinel-assam) +1",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'flood' in title weight 64",
+        "event term: 'cabinet approves' in title weight 44",
+        "scale: state scope (assam)",
+        "scale: 1 people-affected figures",
+        "recency: breaking (1.5h ago) +8",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national significance (local/state event)",
+        "dominant event 64, stack 45, score 64 -> URGENT"
+      ],
+      "geo_scope": "state",
+      "state": "assam",
+      "national_significance": true,
+      "article_sentences": [
+        "Guwahati: The 16th Assam Legislative Assembly began its five-day Winter Session at the Assembly Chamber in Dispur on Monday, 14th December with the government preparing to introduce a single-window investment law, Green Cess Bill and supplementary demands for grants for 2026–27.",
+        "The session follows key cabinet approvals chaired by Chief Minister Himanta Biswa Sarma.",
+        "The House will meet at 9:30 am, starting with Question Hour.",
+        "Zero Hour, the introduction of government bills and financial business will follow, while obituary references will conclude the day's proceedings.",
+        "Among the key legislative proposals expected during the session are a single-window investment law and a Green Cess Bill.",
+        "The government is also set to present the supplementary demands for grants for the financial year 2026–27.",
+        "The proposed legislative business follows a cabinet meeting chaired by Chief Minister Himanta Biswa Sarma on Sunday.",
+        "The Assam Cabinet cleared several important proposals ahead of the Winter Session, including the single-window investment law and Green Cess Bill.",
+        "These proposals are expected to form part of the government's legislative agenda during the five-day Assembly proceedings.",
+        "Alongside the legislative proposals, the Assam Cabinet approved a Rs 1,818.41 crore flood relief and rehabilitation package for affected families across the state.",
+        "As per the government's announcement, the measures will benefit 3,41,523 people across flood-affected districts.",
+        "The total package includes Rs 1,526.26 crore in fresh financial assistance and Rs 292.15 crore for relief measures already undertaken."
+      ],
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "Guwahati: The 16th Assam Legislative Assembly began its five-day Winter Session at the Assembly Chamber in Dispur on Monday, 14th December with the government preparing to introduce a single-window investment law, Green Cess Bill and supplementary demands for grants for 2026–27.",
+          "The session follows key cabinet approvals chaired by Chief Minister Himanta Biswa Sarma."
+        ],
+        "body": [
+          "The House will meet at 9:30 am, starting with Question Hour.",
+          "Zero Hour, the introduction of government bills and financial business will follow, while obituary references will conclude the day's proceedings.",
+          "Among the key legislative proposals expected during the session are a single-window investment law and a Green Cess Bill.",
+          "The government is also set to present the supplementary demands for grants for the financial year 2026–27.",
+          "The proposed legislative business follows a cabinet meeting chaired by Chief Minister Himanta Biswa Sarma on Sunday.",
+          "The Assam Cabinet cleared several important proposals ahead of the Winter Session, including the single-window investment law and Green Cess Bill.",
+          "Alongside the legislative proposals, the Assam Cabinet approved a Rs 1,818.41 crore flood relief and rehabilitation package for affected families across the state."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Dispur"
+          },
+          {
+            "icon": "➡️",
+            "label": "Next",
+            "text": "These proposals are expected to form part of the government's legislative agenda during the five-day Assembly proceedings."
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Guwahati: The 16th Assam Legislative Assembly began its five-day Winter Session at the Assembly Chamber in Dispur on Monday, 14th December with the government preparing to introduce a single-window investment law, Green Cess Bill and supplementary demands for grants for 2026–27.",
+            "source": "The Sentinel (Assam)",
+            "item_id": "51cbcc5907727ea7725a0254:article",
+            "composed": false
+          },
+          {
+            "text": "Alongside the legislative proposals, the Assam Cabinet approved a Rs 1,818.41 crore flood relief and rehabilitation package for affected families across the state.",
+            "source": "The Sentinel (Assam)",
+            "item_id": "51cbcc5907727ea7725a0254:article",
+            "composed": false
+          },
+          {
+            "text": "The proposed legislative business follows a cabinet meeting chaired by Chief Minister Himanta Biswa Sarma on Sunday.",
+            "source": "The Sentinel (Assam)",
+            "item_id": "51cbcc5907727ea7725a0254:article",
+            "composed": false
+          }
+        ],
+        "source": "The Sentinel (Assam)",
+        "corroborating": [],
+        "url": "https://www.sentinelassam.com/breakingnews/assam-cabinet-approves-rs-1818-crore-flood-relief-package-for-341-lakh-people"
+      },
+      "group_size": 2,
       "label": "📰 NEWS",
       "enrichment": "article"
     },
@@ -291,7 +415,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
-        "recency: breaking (1.8h ago) +8",
+        "recency: breaking (1.9h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 27.6, stack 45, score 45 -> HIGH"
@@ -385,7 +509,7 @@
         "event term: 'inflation' in title weight 36",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (0.3h ago) +8",
+        "recency: breaking (0.4h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -465,6 +589,111 @@
       "enrichment": "article"
     },
     {
+      "event_id": "f51241cea7e3f66fc2b39861",
+      "story_id": "f51241cea7e3f66fc2b39861",
+      "headline": "Special ₹26,000 crore package for Bengaluru and drought relief among key demands from Karnataka ahead of Union Budget 2027-28",
+      "title": "Special ₹26,000 crore package for Bengaluru and drought relief among key demands from Karnataka ahead of Union Budget 2027-28",
+      "summary": "The demands were presented by Chief Minister D.K. Shivakumar, who met Finance Minister Nirmala Sitharaman on December 14",
+      "url": "https://www.thehindu.com/news/national/karnataka/special-26000-crore-package-for-bengaluru-and-drought-relief-among-key-demands-from-karnataka-ahead-of-union-budget-2026-27/article71813012.ece",
+      "source": "The Hindu",
+      "primary_source": false,
+      "tier": 2,
+      "category": "economy-finance",
+      "secondary_categories": [
+        "weather-disasters"
+      ],
+      "confidence": "medium",
+      "score": 80.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-14T08:34:55+00:00",
+      "published_at": "2026-12-14T08:34:55+00:00",
+      "effective_at": "2026-12-14T08:34:55+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "the-hindu"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.2 >= 1.2",
+        "major: significance event 'drought'",
+        "category: economy-finance (importance 1.2, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (the-hindu) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'union budget' in title weight 44",
+        "event term: 'drought' in title weight 36",
+        "scale: state scope (karnataka)",
+        "recency: breaking (0.5h ago) +8",
+        "category: economy-finance (importance 1.2) +3.6",
+        "geo: national significance (local/state event)",
+        "dominant event 44, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "state",
+      "state": "karnataka",
+      "national_significance": true,
+      "article_sentences": [
+        "Karnataka’s Chief Minister D.K. Shivakumar met Finance Minister Nirmala Sitharaman and presented a set of State-specific demands ahead of the presentation of the Union Budget.",
+        "Among the key demands were a special package worth ₹26,000 for Bengaluru infrastructure development and drought relief of ₹22,400.58 crore.",
+        "Release the ₹ 6,530 crore of 15th Finance Commission grants not released to the State.",
+        "Adopt the approach as a national model for Centre and State tax administrations and fund risk-management systems through a central mechanism thereby ensuring standardisation across jurisdictions to facilitate timely and adequate access to States to complete State-specific GST data from GSTN, with sufficient API access to enable retrieval of the State’s data.",
+        "Amend Article 276 of the Constitution to provide for differentiated annual ceiling on Professional Tax, to be prescribed and periodically revised by the Union Government.",
+        "This would let States set progressive slabs based on salary, professional receipts or business turnover within these ceilings.",
+        "Repeal Section 9D so as to preserve the State’s constitutional taxing domain."
+      ],
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "Karnataka’s Chief Minister D.K. Shivakumar met Finance Minister Nirmala Sitharaman and presented a set of State-specific demands ahead of the presentation of the Union Budget.",
+          "Among the key demands were a special package worth ₹26,000 for Bengaluru infrastructure development and drought relief of ₹22,400.58 crore."
+        ],
+        "body": [
+          "Release the ₹ 6,530 crore of 15th Finance Commission grants not released to the State.",
+          "Adopt the approach as a national model for Centre and State tax administrations and fund risk-management systems through a central mechanism thereby ensuring standardisation across jurisdictions to facilitate timely and adequate access to States to complete State-specific GST data from GSTN, with sufficient API access to enable retrieval of the State’s data.",
+          "Amend Article 276 of the Constitution to provide for differentiated annual ceiling on Professional Tax, to be prescribed and periodically revised by the Union Government.",
+          "This would let States set progressive slabs based on salary, professional receipts or business turnover within these ceilings.",
+          "Repeal Section 9D so as to preserve the State’s constitutional taxing domain.",
+          "The demands were presented by Chief Minister D.K. Shivakumar, who met Finance Minister Nirmala Sitharaman on December 14."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "Release the ₹ 6,530 crore of 15th Finance Commission grants not released to the State.",
+            "source": "The Hindu",
+            "item_id": "f51241cea7e3f66fc2b39861:article",
+            "composed": false
+          },
+          {
+            "text": "Among the key demands were a special package worth ₹26,000 for Bengaluru infrastructure development and drought relief of ₹22,400.58 crore.",
+            "source": "The Hindu",
+            "item_id": "f51241cea7e3f66fc2b39861:article",
+            "composed": false
+          },
+          {
+            "text": "Amend Article 276 of the Constitution to provide for differentiated annual ceiling on Professional Tax, to be prescribed and periodically revised by the Union Government.",
+            "source": "The Hindu",
+            "item_id": "f51241cea7e3f66fc2b39861:article",
+            "composed": false
+          }
+        ],
+        "source": "The Hindu",
+        "corroborating": [],
+        "url": "https://www.thehindu.com/news/national/karnataka/special-26000-crore-package-for-bengaluru-and-drought-relief-among-key-demands-from-karnataka-ahead-of-union-budget-2026-27/article71813012.ece"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "article"
+    },
+    {
       "event_id": "9ce2b263dd0151a731bfc61c",
       "story_id": "9ce2b263dd0151a731bfc61c",
       "headline": "Relief for jailed Punjab top cop as Supreme Court orders fresh hearing on bail",
@@ -506,7 +735,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (0.7h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -616,7 +845,7 @@
         "event term: 'tariff' in summary weight 24",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -706,7 +935,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (1.1h ago) +8",
+        "recency: breaking (1.3h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -818,7 +1047,7 @@
         "event term: 'inflation' in title weight 36",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (1.8h ago) +8",
+        "recency: breaking (2.0h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -908,7 +1137,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (1.9h ago) +8",
+        "recency: breaking (2.1h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -993,7 +1222,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (2.0h ago) +8",
+        "recency: breaking (2.1h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1115,7 +1344,7 @@
         "event term: 'gdp' in title weight 38",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (2.2h ago) +8",
+        "recency: breaking (2.3h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 38, stack 45, score 45 -> HIGH"
@@ -1183,159 +1412,6 @@
       "enrichment": "article"
     },
     {
-      "event_id": "eaa32100a722c15de39b625e",
-      "story_id": "eaa32100a722c15de39b625e",
-      "headline": "Listed Solar Manufacturers Highlight The Telling Impact of Cell manufacturing",
-      "title": "Listed Solar Manufacturers Highlight The Telling Impact of Cell manufacturing",
-      "summary": "Making cells is where the margin is Quite simply, Cells pay. Cell makers Emmvee, Premier and Waaree earned 17.8% to 35.3% operating margins in Q2 FY27. Module-only Vikram, Insolation and Saatvik earned 4.9% to 9.4%. Module-only profits are thin. At Vikram and Saatvik, other income made up most of pre-tax profit. Plants run late. Five of the six have pushed back at least one plant date in the past year. March 2027 is the test. 31.9 GW of new cell lines are due to start production, alongside the ALMM List-II cutoff and proposed US tariffs. 1. Making cells is where the margin is Q2 FY27 (July to September 2026) operating margin, consolidated, excluding other income. Company Makes cells Op. margin What drove it Emmvee Photovoltaic Yes 35.30% 89% cell utilisation; IPO money cut finance cost from Rs 55.3 cr to Rs 9.5 cr Premier Energies Yes 28.00% 99% utilisation on existing cell lines Waaree Energies Yes 17.80% US plant sales of Rs 1,300 cr replaced Indian exports (down to Rs 89 cr from Rs 2,143 cr) Vikram Solar No 9.40% Other income (Rs 13.9 cr) was larger than pre-tax profit (Rs 6.6 cr) Insolation Energy No 7.60% Revenue nearly doubled (up 96% to Rs 837 cr), but margin fell from 13.2% a year earlier; interest and depreciation took about half of operating profit Saatvik Green Energy No 4.90% Other income was 90.3% of pre-tax profit (Rs 25.3 cr of Rs 28.0 cr) Profit moved the same way. Emmvee's net profit rose 60.5% to Rs 382 cr. Vikram's fell 95.4% to Rs 5.9 cr. Waaree's profit to owners fell 14.7% to Rs 719 cr, even with the strongest US position of the group. Figure 1. Q2 FY27 operating margins and cell capacity due by March 2027. Source: company filings via eqdoc. Caption 2. The six makers side by side Capacity and order book as of 30 September 2026 unless noted. Revenue and margin for Q2 FY27, debt to equity for FY26, all consolidated. Company Cells GW Modules GW Order book Q2 revenue, Rs cr Op. margin Debt / equity Waaree Energies 5.4 25.80¹ Rs 59,200 cr / 25.6 GW (26 Oct) 7,518 17.80% 0.17x Premier Energies 10.60² 11.1 Rs 16,260 cr / 10.7 GW 2,632 28.00% 0.84x Emmvee Photovoltaic 2.94 10.3 10.4 GW 1,576 35.30% 0.05x Vikram Solar 0 15.5 8.2 GW 1,077 9.40% 0.03x Saatvik Green Energy 0 6.10³ 6.68 GW 903 4.90% 0.65x Insolation Energy 0 5.5 About 2.2 GW (Nov 2026) 837 7.60% 1.03x ¹ Includes 1.6 GW in the US. Waaree cited 29 GW on 18 Nov. ² Premier's 7 GW Naidupeta cell plant began trials in September 2026. ³ Includes 1.3 GW at Gopalpur, live from 2 Nov 2026. What the order books show: Waaree is the only one with a large US book: 48.4% India, 43.8% US, 7.8% Indian exports. Premier is 99% domestic. Vikram is now 100% domestic after it dropped about 1 GW of US orders. Emmvee, Saatvik and Insolation did not disclose a domestic and export split. Leverage runs from 0.03x (Vikram) to 1.03x (Insolation). Vikram and Emmvee have since borrowed more to fund new lines. Figure 2. Order book split by market and FY26 debt to equity. Source: company filings and presentations via eqdoc. Caption 3. What they said, and when it changed Each row pairs the date a company first gave for a plant with what it said most recently. Click a source to open the filing. Company Plant First said Latest Status Emmvee Sulibele module line, 2.5 GW Operational in FY26 2 Dec 2025 deck Commissioned 20 Dec 2025 15 Jan 2026 deck On time Premier Seetharampur modules, 5.6 GW Complete by March 2026 22 Jan 2026 deck Operational 13 Aug 2026 call On time Premier Naidupeta cells, 7 GW 4.8 GW by June 2026 22 Jan 2026 deck Trial runs from late Aug 2026 13 Aug 2026 call Late Waaree US modules, 1.6 GW Live from Q2 FY27 6 Aug 2026 call Operational in Q3 FY27 4 Nov 2026 call Late Vikram Battery storage assembly, 7.5 GWh Commercial operations Mar 2027 Aug 2026 call Q1 FY28 20 Nov 2026 call Late Saatvik Odisha phase 1 modules, 4 GW Q4 FY26 6 Nov 2025 release Full 4 GW by Dec 2026 11 Nov 2026 call Late Insolation Narmadapuram cells, 4.5 GW Commercial operations Q3 FY27 1 Jun 2026 call Q4 FY27 19 Nov 2026 call Late Five of the six have pushed back at least one plant. Emmvee is the only one with no slipped date in the past year. Status is from eqdoc's promise tracker, which reads each company's later calls and filings against what it said earlier. 4. Three dates to watch 31 Dec 2026 ALMM List-II The exemption for net-metering and open-access projects ends. After that, both ALMM lists apply. Dec 2026 US Section 232 Proposed US measures: minimum import prices of $0.38/W for modules and $0.22/W for cells, plus a 15% tariff. Vikram has dropped about 1 GW of US orders. Waaree also faces a US Customs origin challenge filed on 12 Nov. Mar 2027 31.9 GW of cells New cell lines due to start production: Waaree 10 GW, Vikram 9 GW, Emmvee 6 GW, Insolation 4.5 GW and Saatvik 2.4 GW. Most ramp up in phases after that; Vikram's first cells are due in December 2026. Premier targets about 70% utilisation at Naidupeta. What to watch When judging an Indian solar manufacturer, module capacity tells you less than two other things: Does it make its own cells? That is where the margin is today: 17.8% to 35.3% for cell makers against 4.9% to 9.4% for module-only makers. Does it deliver plants on time? Five of six have slipped at least once. The March 2027 cell lines at Vikram (9 GW), Insolation (4.5 GW) and Saatvik (2.4 GW) will show whether the module-only group can catch up. Two cautions when reading the numbers: strip out other income, which is most of the profit at Vikram and Saatvik, and keep comparisons short, since five of the six listed only in 2024 or 2025. Every figure and date above comes from the companies' exchange filings, investor presentations and earnings calls, read through eqdoc. This is information, not investment advice. eqdoc is not registered with SEBI as an investment adviser or research analyst.",
-      "url": "https://www.saurenergy.com/solar-energy-blog/listed-solar-manufacturers-highlight-the-telling-impact-of-cell-manufacturing-12906101",
-      "source": "Saur Energy",
-      "primary_source": false,
-      "tier": 3,
-      "category": "business-industry",
-      "secondary_categories": [
-        "economy-finance",
-        "energy-environment"
-      ],
-      "confidence": "medium",
-      "score": 58.2,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-14T05:58:55+00:00",
-      "published_at": "2026-12-14T05:58:55+00:00",
-      "effective_at": "2026-12-14T05:58:55+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "saur-energy": {
-          "kind": "independent",
-          "source_ids": [
-            "saur-energy"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "category: business-industry (importance 1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (saur-energy) +1",
-        "source: specialist (saur-energy) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'tariff' in summary weight 24",
-        "event term: 'tariffs' in summary weight 24",
-        "scale: state scope (odisha)",
-        "recency: breaking (2.9h ago) +8",
-        "category: business-industry (importance 1) +1.2",
-        "geo: national significance (local/state event)",
-        "dominant event 24, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "state",
-      "state": "odisha",
-      "national_significance": true,
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "Making cells is where the margin is Quite simply, Cells pay.",
-          "Cell makers Emmvee, Premier and Waaree earned 17.8% to 35.3% operating margins in Q2 FY27."
-        ],
-        "body": [
-          "Module-only Vikram, Insolation and Saatvik earned 4.9% to 9.4%.",
-          "Module-only profits are thin.",
-          "At Vikram and Saatvik, other income made up most of pre-tax profit.",
-          "Plants run late.",
-          "Five of the six have pushed back at least one plant date in the past year.",
-          "March 2027 is the test.",
-          "31.9 GW of new cell lines are due to start production, alongside the ALMM List-II cutoff and proposed US tariffs.",
-          "Making cells is where the margin is Q2 FY27 (July to September 2026) operating margin, consolidated, excluding other income.",
-          "Company Makes cells Op.",
-          "margin.",
-          "Emmvee's net profit rose 60.5% to Rs 382 cr.",
-          "Vikram's fell 95.4% to Rs 5.9 cr.",
-          "Waaree's profit to owners fell 14.7% to Rs 719 cr, even with the strongest US position of the group.",
-          "Figure 1.",
-          "Q2 FY27 operating margins and cell capacity due by March 2027.",
-          "Source: company filings via eqdoc.",
-          "Caption 2.",
-          "The six makers side by side Capacity and order book as of 30 September 2026 unless noted.",
-          "Revenue and margin for Q2 FY27, debt to equity for FY26, all consolidated.",
-          "Company Cells GW Modules GW Order book Q2 revenue, Rs cr Op.",
-          "Waaree cited 29 GW on 18 Nov. ² Premier's 7 GW Naidupeta cell plant began trials in September 2026.",
-          "³ Includes 1.3 GW at Gopalpur, live from 2 Nov 2026.",
-          "What the order books show: Waaree is the only one with a large US book: 48.4% India, 43.8% US, 7.8% Indian exports.",
-          "Premier is 99% domestic.",
-          "Vikram is now 100% domestic after it dropped about 1 GW of US orders.",
-          "Emmvee, Saatvik and Insolation did not disclose a domestic and export split.",
-          "Leverage runs from 0.03x (Vikram) to 1.03x (Insolation).",
-          "Vikram and Emmvee have since borrowed more to fund new lines.",
-          "Figure 2.",
-          "Order book split by market and FY26 debt to equity.",
-          "Caption 3.",
-          "What they said, and when it changed.",
-          "Each row pairs the date a company first gave for a plant with what it said most recently.",
-          "Click a source to open the filing.",
-          "Company Plant First said Latest Status Emmvee Sulibele module line, 2.5 GW Operational in FY26 2 Dec 2025 deck Commissioned 20 Dec 2025 15 Jan 2026 deck.",
-          "On time Premier Seetharampur modules, 5.6 GW Complete by March 2026 22 Jan 2026 deck Operational 13 Aug 2026 call.",
-          "On time Premier Naidupeta cells, 7 GW 4.8 GW by June 2026 22 Jan 2026 deck Trial runs from late Aug 2026 13 Aug 2026 call Late Waaree US modules, 1.6 GW Live from Q2 FY27 6 Aug 2026 call Operational in Q3 FY27 4 Nov 2026 call Late Vikram Battery storage assembly, 7.5 GWh Commercial operations Mar 2027 Aug 2026 call Q1 FY28 20 Nov 2026 call Late Saatvik Odisha phase 1 modules, 4 GW Q4 FY26 6 Nov 2025 release Full 4 GW by Dec 2026 11 Nov 2026 call Late Insolation Narmadapuram cells, 4.5 GW Commercial operations Q3 FY27 1 Jun 2026 call Q4 FY27 19 Nov 2026 call Late.",
-          "Five of the six have pushed back at least one plant.",
-          "Emmvee is the only one with no slipped date in the past year.",
-          "Status is from eqdoc's promise tracker, which reads each company's later calls and filings against what it said earlier.",
-          "Three dates to watch 31 Dec 2026 ALMM List-II.",
-          "The exemption for net-metering and open-access projects ends.",
-          "After that, both ALMM lists apply.",
-          "Dec 2026 US Section 232 Proposed US measures: minimum import prices of $0.38/W for modules and $0.22/W for cells, plus a 15% tariff.",
-          "Vikram has dropped about 1 GW of US orders.",
-          "Waaree also faces a US Customs origin challenge filed on 12 Nov. Mar 2027 31.9 GW of cells New cell lines due to start production: Waaree 10 GW, Vikram 9 GW, Emmvee 6 GW, Insolation 4.5 GW and Saatvik 2.4 GW.",
-          "Most ramp up in phases after that; Vikram's first cells are due in December 2026.",
-          "Premier targets about 70% utilisation at Naidupeta.",
-          "What to watch.",
-          "When judging an Indian solar manufacturer, module capacity tells you less than two other things: Does it make its own cells?",
-          "Does it deliver plants on time?",
-          "Five of six have slipped at least once.",
-          "The March 2027 cell lines at Vikram (9 GW), Insolation (4.5 GW) and Saatvik (2.4 GW) will show whether the module-only group can catch up.",
-          "Two cautions when reading the numbers: strip out other income, which is most of the profit at Vikram and Saatvik, and keep comparisons short, since five of the six listed only in 2024 or 2025.",
-          "Every figure and date above comes from the companies' exchange filings, investor presentations and earnings calls, read through eqdoc.",
-          "This is information, not investment advice.",
-          "eqdoc is not registered with SEBI as an investment adviser or research analyst."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Q"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Waaree cited 29 GW on 18 Nov. ² Premier's 7 GW Naidupeta cell plant began trials in September 2026.",
-            "source": "Saur Energy",
-            "item_id": "eaa32100a722c15de39b625e",
-            "composed": false
-          },
-          {
-            "text": "The March 2027 cell lines at Vikram (9 GW), Insolation (4.5 GW) and Saatvik (2.4 GW) will show whether the module-only group can catch up.",
-            "source": "Saur Energy",
-            "item_id": "eaa32100a722c15de39b625e",
-            "composed": false
-          },
-          {
-            "text": "Most ramp up in phases after that; Vikram's first cells are due in December 2026.",
-            "source": "Saur Energy",
-            "item_id": "eaa32100a722c15de39b625e",
-            "composed": false
-          }
-        ],
-        "source": "Saur Energy",
-        "corroborating": [],
-        "url": "https://www.saurenergy.com/solar-energy-blog/listed-solar-manufacturers-highlight-the-telling-impact-of-cell-manufacturing-12906101"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "rss"
-    },
-    {
       "event_id": "bbed18705cca7603edd5eb6c",
       "story_id": "bbed18705cca7603edd5eb6c",
       "headline": "Waaree Renewable Technologies Appoints Madhavan Venkataveera Raghavan as CEO",
@@ -1380,7 +1456,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "event term: 'steps down' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (3.9h ago) +4",
+        "recency: fresh (4.1h ago) +4",
         "category: energy-environment (importance 1) +1.2",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -1495,7 +1571,7 @@
         "event term: 'sworn in' in title weight 40",
         "event term: 'sworn in' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (4.6h ago) +4",
+        "recency: fresh (4.8h ago) +4",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -1513,8 +1589,7 @@
           "Standing on the Spring Street steps outside City Hall, Raman said she is taking over as mayor in the aftermath of \"cascading budget crises\" that sharply reduced the size of the city workforce and left the public with diminished city services, the Los Angeles Times reported.",
           "\"Cynicism is an invasive species, and from this moment onward, I want every Angeleno in every neighbourhood to raise your expectations for city government,\" Raman told supporters in a speech at City Hall.",
           "\"I want you to bury all that cynicism of the past piled onto you and start expecting real results.\" Raman was administered the oath of office by her 10-year-old twins.",
-          "The two-hour ceremony on.",
-          "Raman, 45, who unseated LA’s mayor, was sworn in Sunday to steer the city from its “crisis of spirit” by making government more functional."
+          "The two-hour ceremony on."
         ],
         "bullets": [
           {
@@ -1541,15 +1616,19 @@
             "source": "Business Standard",
             "item_id": "20abe3aeac2bbaadba570449",
             "composed": false
+          },
+          {
+            "text": "Raman was administered the oath of office by her 10-year-old twins.",
+            "source": "Business Standard",
+            "item_id": "20abe3aeac2bbaadba570449",
+            "composed": false
           }
         ],
         "source": "Business Standard",
-        "corroborating": [
-          "The Hindu BusinessLine"
-        ],
+        "corroborating": [],
         "url": "https://www.business-standard.com/world-news/indian-born-nithya-raman-sworn-in-as-los-angeles-first-south-asian-mayor-126121400130_1.html"
       },
-      "group_size": 2,
+      "group_size": 1,
       "label": "📰 NEWS",
       "enrichment": "rss"
     },
@@ -1600,7 +1679,7 @@
         "event term: 'union budget' in title weight 44",
         "event term: 'union budget' in summary weight 26.4",
         "scale: national scope",
-        "recency: fresh (5.8h ago) +4",
+        "recency: fresh (6.0h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1659,6 +1738,114 @@
       "enrichment": "rss"
     },
     {
+      "event_id": "a5ec4e55ee4631f951798a30",
+      "story_id": "a5ec4e55ee4631f951798a30",
+      "headline": "Supreme Court stays Kerala HC order directing KSRTC to dismiss temporary drivers",
+      "title": "Supreme Court stays Kerala HC order directing KSRTC to dismiss temporary drivers",
+      "summary": "",
+      "url": "https://english.mathrubhumi.com/news/kerala/supreme-court-stays-kerala-hc-order-directing-ksrtc-to-dismiss-temporary-drivers-ncjjn8ky",
+      "source": "Mathrubhumi English",
+      "primary_source": false,
+      "tier": 2,
+      "category": "courts-law",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 72.0,
+      "priority_score": 44.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-14T08:45:37+00:00",
+      "published_at": "2026-12-14T08:45:37+00:00",
+      "effective_at": "2026-12-14T08:45:37+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "mathrubhumi": {
+          "kind": "independent",
+          "source_ids": [
+            "mathrubhumi"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.1 >= 1.1",
+        "category: courts-law (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (mathrubhumi) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'supreme court' in title weight 44",
+        "scale: national scope",
+        "recency: breaking (0.3h ago) +8",
+        "category: courts-law (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 44, stack 26.4, score 44 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": "kerala",
+      "national_significance": true,
+      "article_sentences": [
+        "It has also stayed the contempt proceedings initiated against KSRTC officials over the alleged failure to implement the High Court order.",
+        "New Delhi: The Supreme Court has stayed a Kerala High Court order directing the Kerala State Road Transport Corporation (KSRTC) to dismiss its temporary drivers.",
+        "A Bench comprising Justices M.M. Sundresh and N.K. Singh issued the interim order.",
+        "Appearing for KSRTC, Additional Solicitor General Aishwarya Bhati and advocate Deepak Prakash sought a stay on further action to terminate the temporary drivers, citing the ongoing Sabarimala pilgrimage season.",
+        "The KSRTC counsel argued that the corporation had to arrange transport facilities for lakhs of pilgrims during the Sabarimala Mandala-Makaravilakku season.",
+        "Terminating the services of temporary drivers at this stage would affect both the special services operated for Sabarimala pilgrims and regular KSRTC services.",
+        "The corporation also told the Supreme Court that temporary appointments were necessary to address the daily shortage of drivers, particularly when permanent employees were on leave or taking their weekly rest.",
+        "The challenge to the temporary appointments originated from a petition filed by K.K. Prasanth, who was included in the 2012 Public Service Commission (PSC) rank list.",
+        "On April 10, 2023, a single Bench of the Kerala High Court quashed a KSRTC order relating to the appointment of temporary, daily-wage drivers.",
+        "It directed the corporation to ensure that such appointments complied with the guidelines laid down in earlier High Court judgments.",
+        "KSRTC subsequently filed an appeal against the order.",
+        "However, a Division Bench of the High Court dismissed it on January 16, 2026."
+      ],
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "It has also stayed the contempt proceedings initiated against KSRTC officials over the alleged failure to implement the High Court order.",
+          "New Delhi: The Supreme Court has stayed a Kerala High Court order directing the Kerala State Road Transport Corporation (KSRTC) to dismiss its temporary drivers."
+        ],
+        "body": [
+          "A Bench comprising Justices M.M. Sundresh and N.K. Singh issued the interim order.",
+          "Appearing for KSRTC, Additional Solicitor General Aishwarya Bhati and advocate Deepak Prakash sought a stay on further action to terminate the temporary drivers, citing the ongoing Sabarimala pilgrimage season.",
+          "The KSRTC counsel argued that the corporation had to arrange transport facilities for lakhs of pilgrims during the Sabarimala Mandala-Makaravilakku season.",
+          "Terminating the services of temporary drivers at this stage would affect both the special services operated for Sabarimala pilgrims and regular KSRTC services.",
+          "The corporation also told the Supreme Court that temporary appointments were necessary to address the daily shortage of drivers, particularly when permanent employees were on leave or taking their weekly rest.",
+          "The challenge to the temporary appointments originated from a petition filed by K.K. Prasanth, who was included in the 2012 Public Service Commission (PSC) rank list.",
+          "On April 10, 2023, a single Bench of the Kerala High Court quashed a KSRTC order relating to the appointment of temporary, daily-wage drivers.",
+          "It directed the corporation to ensure that such appointments complied with the guidelines laid down in earlier High Court judgments."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "On April 10, 2023, a single Bench of the Kerala High Court quashed a KSRTC order relating to the appointment of temporary, daily-wage drivers.",
+            "source": "Mathrubhumi English",
+            "item_id": "a5ec4e55ee4631f951798a30:article",
+            "composed": false
+          },
+          {
+            "text": "The corporation also told the Supreme Court that temporary appointments were necessary to address the daily shortage of drivers, particularly when permanent employees were on leave or taking their weekly rest.",
+            "source": "Mathrubhumi English",
+            "item_id": "a5ec4e55ee4631f951798a30:article",
+            "composed": false
+          },
+          {
+            "text": "The challenge to the temporary appointments originated from a petition filed by K.K. Prasanth, who was included in the 2012 Public Service Commission (PSC) rank list.",
+            "source": "Mathrubhumi English",
+            "item_id": "a5ec4e55ee4631f951798a30:article",
+            "composed": false
+          }
+        ],
+        "source": "Mathrubhumi English",
+        "corroborating": [],
+        "url": "https://english.mathrubhumi.com/news/kerala/supreme-court-stays-kerala-hc-order-directing-ksrtc-to-dismiss-temporary-drivers-ncjjn8ky"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "article"
+    },
+    {
       "event_id": "e19ff80238fa737a29ad40df",
       "story_id": "e19ff80238fa737a29ad40df",
       "headline": "Supreme Court Sets Aside HC Order Denying Bail To Ex-DIG Harcharan Singh Bhullar, Asks High Court To Decide Afresh",
@@ -1700,7 +1887,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1768,119 +1955,6 @@
       "enrichment": "article"
     },
     {
-      "event_id": "e9bf97da7e014a0e65573098",
-      "story_id": "e9bf97da7e014a0e65573098",
-      "headline": "Assam Cabinet Approves ₹40-Crore Sports Centre at Sualkuchi for 292 Athletes",
-      "title": "Assam Cabinet Approves ₹40-Crore Sports Centre at Sualkuchi for 292 Athletes",
-      "summary": "",
-      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-approves-40-crore-sports-centre-at-sualkuchi-for-292-athletes",
-      "source": "The Sentinel (Assam)",
-      "primary_source": false,
-      "tier": 3,
-      "category": "sports",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 97.0,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-14T07:48:23+00:00",
-      "published_at": "2026-12-14T07:48:23+00:00",
-      "effective_at": "2026-12-14T07:48:23.522000+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "sentinel-assam": {
-          "kind": "independent",
-          "source_ids": [
-            "sentinel-assam"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "category: sports (importance 0.6, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (sentinel-assam) +1",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'cabinet approves' in title weight 44",
-        "scale: national scope",
-        "recency: breaking (1.1h ago) +8",
-        "category: sports (importance 0.6) +0",
-        "geo: national",
-        "dominant event 44, stack 23, score 44 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": "assam",
-      "national_significance": true,
-      "article_sentences": [
-        "Guwahati: The Assam Cabinet on Sunday, December 13, approved a ₹40-crore Centre of Excellence for athletics, judo and taekwondo at the Sualkuchi Sports Complex in Kamrup district.",
-        "The project will provide free residential training, education and professional coaching to 292 young athletes from Assam, Chief Minister Himanta Biswa Sarma announced after a Cabinet meeting in Guwahati.",
-        "The project, which will receive an investment of ₹40 crore over three years, aims to develop sporting talent in the state by providing young athletes with access to specialized training and educational facilities.",
-        "The residential centre will accommodate both boys and girls from Assam at full capacity.",
-        "Announcing the Cabinet decision, Sarma said the initiative would mark a major step in the state's sports development efforts.",
-        "\"This is a major step in sports, and it is the first time the Assam government is doing this,\" the Chief Minister said while briefing the media after the meeting.",
-        "He said selected athletes would receive scholarships, nutritious food and international coaching, with the programme exclusively reserved for children from Assam.",
-        "\"Now they will get a scholarship, nutritious food and international coaching, and, more importantly, this will be only for children from Assam,\" Sarma said.",
-        "The government plans to begin admissions with approximately 60 athletes in the first year, followed by around 60 additional athletes annually.",
-        "The centre will eventually reach its planned capacity of 292 residential athletes.",
-        "Under the programme, selected athletes will receive accommodation, meals, medical care, schooling and coaching without any cost to their families.",
-        "The initiative will cover three sporting disciplines: athletics, judo and taekwondo."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "Guwahati: The Assam Cabinet on Sunday, December 13, approved a ₹40-crore Centre of Excellence for athletics, judo and taekwondo at the Sualkuchi Sports Complex in Kamrup district.",
-          "The project will provide free residential training, education and professional coaching to 292 young athletes from Assam, Chief Minister Himanta Biswa Sarma announced after a Cabinet meeting in Guwahati."
-        ],
-        "body": [
-          "The project, which will receive an investment of ₹40 crore over three years, aims to develop sporting talent in the state by providing young athletes with access to specialized training and educational facilities.",
-          "The residential centre will accommodate both boys and girls from Assam at full capacity.",
-          "Announcing the Cabinet decision, Sarma said the initiative would mark a major step in the state's sports development efforts.",
-          "\"This is a major step in sports, and it is the first time the Assam government is doing this,\" the Chief Minister said while briefing the media after the meeting.",
-          "He said selected athletes would receive scholarships, nutritious food and international coaching, with the programme exclusively reserved for children from Assam.",
-          "\"Now they will get a scholarship, nutritious food and international coaching, and, more importantly, this will be only for children from Assam,\" Sarma said.",
-          "The government plans to begin admissions with approximately 60 athletes in the first year, followed by around 60 additional athletes annually.",
-          "The centre will eventually reach its planned capacity of 292 residential athletes."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Kamrup district"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Guwahati: The Assam Cabinet on Sunday, December 13, approved a ₹40-crore Centre of Excellence for athletics, judo and taekwondo at the Sualkuchi Sports Complex in Kamrup district.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "e9bf97da7e014a0e65573098:article",
-            "composed": false
-          },
-          {
-            "text": "The project will provide free residential training, education and professional coaching to 292 young athletes from Assam, Chief Minister Himanta Biswa Sarma announced after a Cabinet meeting in Guwahati.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "e9bf97da7e014a0e65573098:article",
-            "composed": false
-          },
-          {
-            "text": "The government plans to begin admissions with approximately 60 athletes in the first year, followed by around 60 additional athletes annually.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "e9bf97da7e014a0e65573098:article",
-            "composed": false
-          }
-        ],
-        "source": "The Sentinel (Assam)",
-        "corroborating": [],
-        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-approves-40-crore-sports-centre-at-sualkuchi-for-292-athletes"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
       "event_id": "2bb5caa2b2bbe3f60e940d61",
       "story_id": "2bb5caa2b2bbe3f60e940d61",
       "headline": "Tamil Nadu Govt Withdraws Plea In Supreme Court Challenging Madras HC Order To Remove Periyar Statue From Temple Land",
@@ -1922,7 +1996,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (2.3h ago) +8",
+        "recency: breaking (2.4h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -2043,7 +2117,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (2.8h ago) +8",
+        "recency: breaking (3.0h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -2117,6 +2191,159 @@
       "enrichment": "article"
     },
     {
+      "event_id": "eaa32100a722c15de39b625e",
+      "story_id": "eaa32100a722c15de39b625e",
+      "headline": "Listed Solar Manufacturers Highlight The Telling Impact of Cell manufacturing",
+      "title": "Listed Solar Manufacturers Highlight The Telling Impact of Cell manufacturing",
+      "summary": "Making cells is where the margin is Quite simply, Cells pay. Cell makers Emmvee, Premier and Waaree earned 17.8% to 35.3% operating margins in Q2 FY27. Module-only Vikram, Insolation and Saatvik earned 4.9% to 9.4%. Module-only profits are thin. At Vikram and Saatvik, other income made up most of pre-tax profit. Plants run late. Five of the six have pushed back at least one plant date in the past year. March 2027 is the test. 31.9 GW of new cell lines are due to start production, alongside the ALMM List-II cutoff and proposed US tariffs. 1. Making cells is where the margin is Q2 FY27 (July to September 2026) operating margin, consolidated, excluding other income. Company Makes cells Op. margin What drove it Emmvee Photovoltaic Yes 35.30% 89% cell utilisation; IPO money cut finance cost from Rs 55.3 cr to Rs 9.5 cr Premier Energies Yes 28.00% 99% utilisation on existing cell lines Waaree Energies Yes 17.80% US plant sales of Rs 1,300 cr replaced Indian exports (down to Rs 89 cr from Rs 2,143 cr) Vikram Solar No 9.40% Other income (Rs 13.9 cr) was larger than pre-tax profit (Rs 6.6 cr) Insolation Energy No 7.60% Revenue nearly doubled (up 96% to Rs 837 cr), but margin fell from 13.2% a year earlier; interest and depreciation took about half of operating profit Saatvik Green Energy No 4.90% Other income was 90.3% of pre-tax profit (Rs 25.3 cr of Rs 28.0 cr) Profit moved the same way. Emmvee's net profit rose 60.5% to Rs 382 cr. Vikram's fell 95.4% to Rs 5.9 cr. Waaree's profit to owners fell 14.7% to Rs 719 cr, even with the strongest US position of the group. Figure 1. Q2 FY27 operating margins and cell capacity due by March 2027. Source: company filings via eqdoc. Caption 2. The six makers side by side Capacity and order book as of 30 September 2026 unless noted. Revenue and margin for Q2 FY27, debt to equity for FY26, all consolidated. Company Cells GW Modules GW Order book Q2 revenue, Rs cr Op. margin Debt / equity Waaree Energies 5.4 25.80¹ Rs 59,200 cr / 25.6 GW (26 Oct) 7,518 17.80% 0.17x Premier Energies 10.60² 11.1 Rs 16,260 cr / 10.7 GW 2,632 28.00% 0.84x Emmvee Photovoltaic 2.94 10.3 10.4 GW 1,576 35.30% 0.05x Vikram Solar 0 15.5 8.2 GW 1,077 9.40% 0.03x Saatvik Green Energy 0 6.10³ 6.68 GW 903 4.90% 0.65x Insolation Energy 0 5.5 About 2.2 GW (Nov 2026) 837 7.60% 1.03x ¹ Includes 1.6 GW in the US. Waaree cited 29 GW on 18 Nov. ² Premier's 7 GW Naidupeta cell plant began trials in September 2026. ³ Includes 1.3 GW at Gopalpur, live from 2 Nov 2026. What the order books show: Waaree is the only one with a large US book: 48.4% India, 43.8% US, 7.8% Indian exports. Premier is 99% domestic. Vikram is now 100% domestic after it dropped about 1 GW of US orders. Emmvee, Saatvik and Insolation did not disclose a domestic and export split. Leverage runs from 0.03x (Vikram) to 1.03x (Insolation). Vikram and Emmvee have since borrowed more to fund new lines. Figure 2. Order book split by market and FY26 debt to equity. Source: company filings and presentations via eqdoc. Caption 3. What they said, and when it changed Each row pairs the date a company first gave for a plant with what it said most recently. Click a source to open the filing. Company Plant First said Latest Status Emmvee Sulibele module line, 2.5 GW Operational in FY26 2 Dec 2025 deck Commissioned 20 Dec 2025 15 Jan 2026 deck On time Premier Seetharampur modules, 5.6 GW Complete by March 2026 22 Jan 2026 deck Operational 13 Aug 2026 call On time Premier Naidupeta cells, 7 GW 4.8 GW by June 2026 22 Jan 2026 deck Trial runs from late Aug 2026 13 Aug 2026 call Late Waaree US modules, 1.6 GW Live from Q2 FY27 6 Aug 2026 call Operational in Q3 FY27 4 Nov 2026 call Late Vikram Battery storage assembly, 7.5 GWh Commercial operations Mar 2027 Aug 2026 call Q1 FY28 20 Nov 2026 call Late Saatvik Odisha phase 1 modules, 4 GW Q4 FY26 6 Nov 2025 release Full 4 GW by Dec 2026 11 Nov 2026 call Late Insolation Narmadapuram cells, 4.5 GW Commercial operations Q3 FY27 1 Jun 2026 call Q4 FY27 19 Nov 2026 call Late Five of the six have pushed back at least one plant. Emmvee is the only one with no slipped date in the past year. Status is from eqdoc's promise tracker, which reads each company's later calls and filings against what it said earlier. 4. Three dates to watch 31 Dec 2026 ALMM List-II The exemption for net-metering and open-access projects ends. After that, both ALMM lists apply. Dec 2026 US Section 232 Proposed US measures: minimum import prices of $0.38/W for modules and $0.22/W for cells, plus a 15% tariff. Vikram has dropped about 1 GW of US orders. Waaree also faces a US Customs origin challenge filed on 12 Nov. Mar 2027 31.9 GW of cells New cell lines due to start production: Waaree 10 GW, Vikram 9 GW, Emmvee 6 GW, Insolation 4.5 GW and Saatvik 2.4 GW. Most ramp up in phases after that; Vikram's first cells are due in December 2026. Premier targets about 70% utilisation at Naidupeta. What to watch When judging an Indian solar manufacturer, module capacity tells you less than two other things: Does it make its own cells? That is where the margin is today: 17.8% to 35.3% for cell makers against 4.9% to 9.4% for module-only makers. Does it deliver plants on time? Five of six have slipped at least once. The March 2027 cell lines at Vikram (9 GW), Insolation (4.5 GW) and Saatvik (2.4 GW) will show whether the module-only group can catch up. Two cautions when reading the numbers: strip out other income, which is most of the profit at Vikram and Saatvik, and keep comparisons short, since five of the six listed only in 2024 or 2025. Every figure and date above comes from the companies' exchange filings, investor presentations and earnings calls, read through eqdoc. This is information, not investment advice. eqdoc is not registered with SEBI as an investment adviser or research analyst.",
+      "url": "https://www.saurenergy.com/solar-energy-blog/listed-solar-manufacturers-highlight-the-telling-impact-of-cell-manufacturing-12906101",
+      "source": "Saur Energy",
+      "primary_source": false,
+      "tier": 3,
+      "category": "business-industry",
+      "secondary_categories": [
+        "economy-finance",
+        "energy-environment"
+      ],
+      "confidence": "medium",
+      "score": 58.2,
+      "priority_score": 43.2,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-14T05:58:55+00:00",
+      "published_at": "2026-12-14T05:58:55+00:00",
+      "effective_at": "2026-12-14T05:58:55+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "saur-energy": {
+          "kind": "independent",
+          "source_ids": [
+            "saur-energy"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "category: business-industry (importance 1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (saur-energy) +1",
+        "source: specialist (saur-energy) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'tariff' in summary weight 24",
+        "event term: 'tariffs' in summary weight 24",
+        "scale: state scope (odisha)",
+        "recency: fresh (3.1h ago) +4",
+        "category: business-industry (importance 1) +1.2",
+        "geo: national significance (local/state event)",
+        "dominant event 24, stack 43.2, score 43.2 -> HIGH"
+      ],
+      "geo_scope": "state",
+      "state": "odisha",
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "Making cells is where the margin is Quite simply, Cells pay.",
+          "Cell makers Emmvee, Premier and Waaree earned 17.8% to 35.3% operating margins in Q2 FY27."
+        ],
+        "body": [
+          "Module-only Vikram, Insolation and Saatvik earned 4.9% to 9.4%.",
+          "Module-only profits are thin.",
+          "At Vikram and Saatvik, other income made up most of pre-tax profit.",
+          "Plants run late.",
+          "Five of the six have pushed back at least one plant date in the past year.",
+          "March 2027 is the test.",
+          "31.9 GW of new cell lines are due to start production, alongside the ALMM List-II cutoff and proposed US tariffs.",
+          "Making cells is where the margin is Q2 FY27 (July to September 2026) operating margin, consolidated, excluding other income.",
+          "Company Makes cells Op.",
+          "margin.",
+          "Emmvee's net profit rose 60.5% to Rs 382 cr.",
+          "Vikram's fell 95.4% to Rs 5.9 cr.",
+          "Waaree's profit to owners fell 14.7% to Rs 719 cr, even with the strongest US position of the group.",
+          "Figure 1.",
+          "Q2 FY27 operating margins and cell capacity due by March 2027.",
+          "Source: company filings via eqdoc.",
+          "Caption 2.",
+          "The six makers side by side Capacity and order book as of 30 September 2026 unless noted.",
+          "Revenue and margin for Q2 FY27, debt to equity for FY26, all consolidated.",
+          "Company Cells GW Modules GW Order book Q2 revenue, Rs cr Op.",
+          "Waaree cited 29 GW on 18 Nov. ² Premier's 7 GW Naidupeta cell plant began trials in September 2026.",
+          "³ Includes 1.3 GW at Gopalpur, live from 2 Nov 2026.",
+          "What the order books show: Waaree is the only one with a large US book: 48.4% India, 43.8% US, 7.8% Indian exports.",
+          "Premier is 99% domestic.",
+          "Vikram is now 100% domestic after it dropped about 1 GW of US orders.",
+          "Emmvee, Saatvik and Insolation did not disclose a domestic and export split.",
+          "Leverage runs from 0.03x (Vikram) to 1.03x (Insolation).",
+          "Vikram and Emmvee have since borrowed more to fund new lines.",
+          "Figure 2.",
+          "Order book split by market and FY26 debt to equity.",
+          "Caption 3.",
+          "What they said, and when it changed.",
+          "Each row pairs the date a company first gave for a plant with what it said most recently.",
+          "Click a source to open the filing.",
+          "Company Plant First said Latest Status Emmvee Sulibele module line, 2.5 GW Operational in FY26 2 Dec 2025 deck Commissioned 20 Dec 2025 15 Jan 2026 deck.",
+          "On time Premier Seetharampur modules, 5.6 GW Complete by March 2026 22 Jan 2026 deck Operational 13 Aug 2026 call.",
+          "On time Premier Naidupeta cells, 7 GW 4.8 GW by June 2026 22 Jan 2026 deck Trial runs from late Aug 2026 13 Aug 2026 call Late Waaree US modules, 1.6 GW Live from Q2 FY27 6 Aug 2026 call Operational in Q3 FY27 4 Nov 2026 call Late Vikram Battery storage assembly, 7.5 GWh Commercial operations Mar 2027 Aug 2026 call Q1 FY28 20 Nov 2026 call Late Saatvik Odisha phase 1 modules, 4 GW Q4 FY26 6 Nov 2025 release Full 4 GW by Dec 2026 11 Nov 2026 call Late Insolation Narmadapuram cells, 4.5 GW Commercial operations Q3 FY27 1 Jun 2026 call Q4 FY27 19 Nov 2026 call Late.",
+          "Five of the six have pushed back at least one plant.",
+          "Emmvee is the only one with no slipped date in the past year.",
+          "Status is from eqdoc's promise tracker, which reads each company's later calls and filings against what it said earlier.",
+          "Three dates to watch 31 Dec 2026 ALMM List-II.",
+          "The exemption for net-metering and open-access projects ends.",
+          "After that, both ALMM lists apply.",
+          "Dec 2026 US Section 232 Proposed US measures: minimum import prices of $0.38/W for modules and $0.22/W for cells, plus a 15% tariff.",
+          "Vikram has dropped about 1 GW of US orders.",
+          "Waaree also faces a US Customs origin challenge filed on 12 Nov. Mar 2027 31.9 GW of cells New cell lines due to start production: Waaree 10 GW, Vikram 9 GW, Emmvee 6 GW, Insolation 4.5 GW and Saatvik 2.4 GW.",
+          "Most ramp up in phases after that; Vikram's first cells are due in December 2026.",
+          "Premier targets about 70% utilisation at Naidupeta.",
+          "What to watch.",
+          "When judging an Indian solar manufacturer, module capacity tells you less than two other things: Does it make its own cells?",
+          "Does it deliver plants on time?",
+          "Five of six have slipped at least once.",
+          "The March 2027 cell lines at Vikram (9 GW), Insolation (4.5 GW) and Saatvik (2.4 GW) will show whether the module-only group can catch up.",
+          "Two cautions when reading the numbers: strip out other income, which is most of the profit at Vikram and Saatvik, and keep comparisons short, since five of the six listed only in 2024 or 2025.",
+          "Every figure and date above comes from the companies' exchange filings, investor presentations and earnings calls, read through eqdoc.",
+          "This is information, not investment advice.",
+          "eqdoc is not registered with SEBI as an investment adviser or research analyst."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Q"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Waaree cited 29 GW on 18 Nov. ² Premier's 7 GW Naidupeta cell plant began trials in September 2026.",
+            "source": "Saur Energy",
+            "item_id": "eaa32100a722c15de39b625e",
+            "composed": false
+          },
+          {
+            "text": "The March 2027 cell lines at Vikram (9 GW), Insolation (4.5 GW) and Saatvik (2.4 GW) will show whether the module-only group can catch up.",
+            "source": "Saur Energy",
+            "item_id": "eaa32100a722c15de39b625e",
+            "composed": false
+          },
+          {
+            "text": "Most ramp up in phases after that; Vikram's first cells are due in December 2026.",
+            "source": "Saur Energy",
+            "item_id": "eaa32100a722c15de39b625e",
+            "composed": false
+          }
+        ],
+        "source": "Saur Energy",
+        "corroborating": [],
+        "url": "https://www.saurenergy.com/solar-energy-blog/listed-solar-manufacturers-highlight-the-telling-impact-of-cell-manufacturing-12906101"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
       "event_id": "e589692e1706f47153cdc008",
       "story_id": "e589692e1706f47153cdc008",
       "headline": "Daily weather tracker: Dense fog blankets northern India, frost warning for Himalayan states",
@@ -2162,7 +2389,7 @@
         "event term: 'cyclone' in summary weight 43.2",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: fresh (3.8h ago) +4",
+        "recency: fresh (4.0h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 43.2, stack 36, score 43.2 -> HIGH"
@@ -2246,7 +2473,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'world cup' in title weight 42",
         "scale: national scope",
-        "recency: breaking (2.4h ago) +8",
+        "recency: breaking (2.6h ago) +8",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 42, stack 24, score 42 -> HIGH"
@@ -2371,7 +2598,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariffs' in title weight 40",
         "scale: national scope",
-        "recency: fresh (5.3h ago) +4",
+        "recency: fresh (5.5h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 27.6, score 40 -> HIGH"
