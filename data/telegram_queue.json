@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:12:14.451234+00:00",
+  "generated_at": "2026-12-14T06:22:29.505000+00:00",
   "count": 12,
   "stories": [
     {
@@ -47,7 +47,7 @@
         "event term: 'tariff' in summary weight 24",
         "event term: 'tariffs' in summary weight 24",
         "scale: state scope (odisha)",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.4h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national significance (local/state event)",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -200,7 +200,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "event term: 'steps down' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (1.2h ago) +8",
+        "recency: breaking (1.4h ago) +8",
         "category: energy-environment (importance 1) +1.2",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -319,7 +319,7 @@
         "event term: 'sworn in' in title weight 40",
         "event term: 'sworn in' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (2.0h ago) +8",
+        "recency: breaking (2.1h ago) +8",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -445,7 +445,7 @@
         "event term: 'union budget' in title weight 44",
         "event term: 'union budget' in summary weight 26.4",
         "scale: national scope",
-        "recency: fresh (3.1h ago) +4",
+        "recency: fresh (3.3h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -545,7 +545,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.1h ago) +8",
+        "recency: breaking (0.3h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -619,31 +619,33 @@
       "enrichment": "article"
     },
     {
-      "event_id": "266d5a0f5305c3f30ae167cc",
-      "story_id": "266d5a0f5305c3f30ae167cc",
-      "headline": "Supreme Court refuses to extend time for former MP Anand Mohan to surrender",
-      "title": "Supreme Court refuses to extend time for former MP Anand Mohan to surrender",
-      "summary": "",
-      "url": "https://indianexpress.com/article/legal-news/supreme-court-refuses-extend-time-former-mp-anand-mohan-surrender-1994-gopalganj-magistrate-g-krishnaiah-murder-case-11004856",
-      "source": "The Indian Express",
+      "event_id": "f973fca2042b389bb8e06fee",
+      "story_id": "f973fca2042b389bb8e06fee",
+      "headline": "Supreme Court Rejects Anand Mohan's Plea To Extend Time To Surrender In IAS Officer's Murder Case",
+      "title": "Supreme Court Rejects Anand Mohan's Plea To Extend Time To Surrender In IAS Officer's Murder Case",
+      "summary": "\"First you surrender,\" the Court told the former MP.",
+      "url": "https://www.livelaw.in/top-stories/supreme-court-rejects-anand-mohans-plea-to-extend-time-to-surrender-in-ias-officers-murder-case-562415",
+      "source": "LiveLaw",
       "primary_source": false,
-      "tier": 2,
+      "tier": 3,
       "category": "courts-law",
-      "secondary_categories": [],
+      "secondary_categories": [
+        "crime-public-safety"
+      ],
       "confidence": "medium",
       "score": 60.0,
       "priority_score": 44.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-14T05:58:38+00:00",
-      "published_at": "2026-12-14T05:58:38+00:00",
-      "effective_at": "2026-12-14T05:58:38+00:00",
+      "event_time": "2026-12-14T05:57:16+00:00",
+      "published_at": "2026-12-14T05:57:16+00:00",
+      "effective_at": "2026-12-14T05:57:16+00:00",
       "independent_source_groups": 1,
       "source_groups": {
-        "indian-express": {
+        "live-law": {
           "kind": "independent",
           "source_ids": [
-            "indian-express"
+            "live-law"
           ],
           "count": 1
         }
@@ -655,86 +657,76 @@
         "major: category importance 1.1 >= 1.1",
         "category: courts-law (importance 1.1, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (indian-express) +2",
+        "source: tier 3 (live-law) +1",
+        "source: specialist (live-law) +5",
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.4h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
-        "dominant event 44, stack 26.4, score 44 -> HIGH"
+        "dominant event 44, stack 30.4, score 44 -> HIGH"
       ],
       "geo_scope": "national",
       "state": null,
       "national_significance": true,
       "article_sentences": [
-        "The Supreme Court on Monday refused to extend the deadline for former Bihar MP Anand Mohan to surrender after setting aside the state government’s order granting him premature release in a 1994 murder case.",
-        "The court had, on November 26, directed Mohan to surrender within one month after striking down a 2023 amendment to the Bihar Prison Manual that had enabled his early release.",
-        "Mohan was serving a life sentence for the murder of then Gopalganj district magistrate G Krishnaiah, who was lynched by a mob in Vaishali on December 5, 1994.",
-        "The former MP was convicted for allegedly inciting the mob.",
-        "A bench of Justices Dipankar Datta and Sheel Nagu had held that the Bihar government’s April 10, 2023, amendment to the prison manual was unconstitutional.",
-        "The amendment removed a provision barring remission for those convicted of murdering a public servant on duty.",
-        "The court had observed that the change represented a selective departure from the state’s remission policy and was arbitrary and violative of Article 14 of the Constitution.",
-        "Mohan was sentenced to death by the Patna High Court in 2007, but the Supreme Court later commuted the sentence to life imprisonment.",
-        "The November order came on a petition filed by G Krishnaiah’s widow, Uma Krishnaiah, challenging the former MP’s premature release."
+        "\"First you surrender,\" the Court told the former MP.",
+        "The Supreme Court today(December 14) refused to extend the time for surrendering for former MP Anand Mohan in the 1994 case of mob lynching of Gopalganj District Magistrate case.",
+        "Mohan, who was sentenced to life, was granted remission by the Bihar Government in 2023, which was set aside by the Supreme Court on November 26 on grounds of its perversity.",
+        "It had then directed the former MP to surrender within 1month.",
+        "Mohan later filed an application, seeking time of eight weeks to surrender.",
+        "The application was orally mentioned before a bench comprising Justice Dipankar Datta and Justice Sheel Nagu.",
+        "It was stated that the extension is sought because the petitioner's mother is seriously ill.",
+        "However, the Court rejected the plea and reiterated that he must surrender first and comply with its order.",
+        "\"You first surrender and then apply.",
+        "We had granted you one month time.",
+        "You must have seen the judgment.",
+        "Every force was in favour of convict to ensure that he is released."
       ],
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "The Supreme Court on Monday refused to extend the deadline for former Bihar MP Anand Mohan to surrender after setting aside the state government’s order granting him premature release in a 1994 murder case.",
-          "The court had, on November 26, directed Mohan to surrender within one month after striking down a 2023 amendment to the Bihar Prison Manual that had enabled his early release."
+          "\"First you surrender,\" the Court told the former MP.",
+          "The Supreme Court today(December 14) refused to extend the time for surrendering for former MP Anand Mohan in the 1994 case of mob lynching of Gopalganj District Magistrate case."
         ],
         "body": [
-          "Mohan was serving a life sentence for the murder of then Gopalganj district magistrate G Krishnaiah, who was lynched by a mob in Vaishali on December 5, 1994.",
-          "The former MP was convicted for allegedly inciting the mob.",
-          "A bench of Justices Dipankar Datta and Sheel Nagu had held that the Bihar government’s April 10, 2023, amendment to the prison manual was unconstitutional.",
-          "The amendment removed a provision barring remission for those convicted of murdering a public servant on duty.",
-          "The court had observed that the change represented a selective departure from the state’s remission policy and was arbitrary and violative of Article 14 of the Constitution.",
-          "Mohan was sentenced to death by the Patna High Court in 2007, but the Supreme Court later commuted the sentence to life imprisonment.",
-          "The November order came on a petition filed by G Krishnaiah’s widow, Uma Krishnaiah, challenging the former MP’s premature release.",
-          "\"First you surrender,\" the Court told the former MP."
+          "Mohan, who was sentenced to life, was granted remission by the Bihar Government in 2023, which was set aside by the Supreme Court on November 26 on grounds of its perversity.",
+          "It had then directed the former MP to surrender within 1month.",
+          "Mohan later filed an application, seeking time of eight weeks to surrender.",
+          "The application was orally mentioned before a bench comprising Justice Dipankar Datta and Justice Sheel Nagu.",
+          "It was stated that the extension is sought because the petitioner's mother is seriously ill.",
+          "However, the Court rejected the plea and reiterated that he must surrender first and comply with its order.",
+          "\"You first surrender and then apply.",
+          "We had granted you one month time."
         ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Vaishali"
-          }
-        ],
+        "bullets": [],
         "sentences": [
           {
-            "text": "Mohan was serving a life sentence for the murder of then Gopalganj district magistrate G Krishnaiah, who was lynched by a mob in Vaishali on December 5, 1994.",
-            "source": "The Indian Express",
-            "item_id": "266d5a0f5305c3f30ae167cc:article",
+            "text": "The Supreme Court today(December 14) refused to extend the time for surrendering for former MP Anand Mohan in the 1994 case of mob lynching of Gopalganj District Magistrate case.",
+            "source": "LiveLaw",
+            "item_id": "f973fca2042b389bb8e06fee:article",
             "composed": false
           },
           {
-            "text": "The court had, on November 26, directed Mohan to surrender within one month after striking down a 2023 amendment to the Bihar Prison Manual that had enabled his early release.",
-            "source": "The Indian Express",
-            "item_id": "266d5a0f5305c3f30ae167cc:article",
+            "text": "Mohan, who was sentenced to life, was granted remission by the Bihar Government in 2023, which was set aside by the Supreme Court on November 26 on grounds of its perversity.",
+            "source": "LiveLaw",
+            "item_id": "f973fca2042b389bb8e06fee:article",
             "composed": false
           },
           {
-            "text": "The Supreme Court on Monday refused to extend the deadline for former Bihar MP Anand Mohan to surrender after setting aside the state government’s order granting him premature release in a 1994 murder case.",
-            "source": "The Indian Express",
-            "item_id": "266d5a0f5305c3f30ae167cc:article",
-            "composed": false
-          },
-          {
-            "text": "The court had observed that the change represented a selective departure from the state’s remission policy and was arbitrary and violative of Article 14 of the Constitution.",
-            "source": "The Indian Express",
-            "item_id": "266d5a0f5305c3f30ae167cc:article",
+            "text": "It had then directed the former MP to surrender within 1month.",
+            "source": "LiveLaw",
+            "item_id": "f973fca2042b389bb8e06fee:article",
             "composed": false
           }
         ],
-        "source": "The Indian Express",
-        "corroborating": [
-          "LiveLaw"
-        ],
-        "url": "https://indianexpress.com/article/legal-news/supreme-court-refuses-extend-time-former-mp-anand-mohan-surrender-1994-gopalganj-magistrate-g-krishnaiah-murder-case-11004856"
+        "source": "LiveLaw",
+        "corroborating": [],
+        "url": "https://www.livelaw.in/top-stories/supreme-court-rejects-anand-mohans-plea-to-extend-time-to-surrender-in-ias-officers-murder-case-562415"
       },
-      "group_size": 2,
-      "label": "⚡ JUST IN",
+      "group_size": 1,
+      "label": "📰 NEWS",
       "enrichment": "article"
     },
     {
@@ -776,7 +768,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'cabinet clears' in title weight 44",
         "scale: state scope (assam)",
-        "recency: breaking (2.1h ago) +8",
+        "recency: breaking (2.3h ago) +8",
         "category: agriculture-rural (importance 1) +1.2",
         "geo: state",
         "dominant event 44, stack 16.2, score 44 -> HIGH"
@@ -901,7 +893,7 @@
         "event term: 'cyclone' in summary weight 43.2",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: breaking (1.2h ago) +8",
+        "recency: breaking (1.3h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 43.2, stack 40, score 43.2 -> HIGH"
@@ -997,7 +989,7 @@
         "corroboration: 2 independent source groups -> high confidence",
         "scale: national scope",
         "scale: multi-state (8 states)",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.8h ago) +8",
         "category: transport-infrastructure (importance 1) +1.2",
         "geo: national",
         "dominant event 0, stack 41.2, score 41.2 -> HIGH"
@@ -1120,7 +1112,7 @@
         "corroboration: 2 independent source groups -> high confidence",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (2.2h ago) +8",
+        "recency: breaking (2.3h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national",
         "dominant event 0, stack 41.2, score 41.2 -> HIGH"
@@ -1244,7 +1236,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariffs' in title weight 40",
         "scale: national scope",
-        "recency: breaking (2.6h ago) +8",
+        "recency: breaking (2.8h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 31.6, score 40 -> HIGH"
@@ -1329,7 +1321,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'flood' in summary weight 38.4",
         "scale: national scope",
-        "recency: fresh (3.4h ago) +4",
+        "recency: fresh (3.5h ago) +4",
         "geo: national",
         "dominant event 38.4, stack 20, score 38.4 -> HIGH",
         "candidate gate: no category but HIGH+ priority -> allowed"
