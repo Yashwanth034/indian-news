@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T11:12:20.324401+00:00",
-  "count": 23,
+  "generated_at": "2026-12-15T11:21:45.798646+00:00",
+  "count": 22,
   "stories": [
     {
       "event_id": "d52db9b7b0957c70ac5a807d",
@@ -46,7 +46,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in title weight 82",
         "scale: national scope",
-        "recency: breaking (1.9h ago) +8",
+        "recency: breaking (2.1h ago) +8",
         "category: international-affairs (importance 1.1) +2.4",
         "geo: national",
         "dominant event 82, stack 30.4, score 82 -> IMMEDIATE"
@@ -174,7 +174,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'pandemic' in title weight 82",
         "scale: state scope (tripura)",
-        "recency: fresh (4.0h ago) +4",
+        "recency: fresh (4.2h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 82, stack 20.4, score 82 -> IMMEDIATE"
@@ -284,7 +284,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'flood' in title weight 64",
         "scale: state scope (assam)",
-        "recency: fresh (3.6h ago) +4",
+        "recency: fresh (3.8h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 64, stack 19, score 64 -> URGENT"
@@ -379,7 +379,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'election' in title weight 58",
         "scale: state scope (uttar pradesh)",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 58, stack 19.4, score 58 -> HIGH"
@@ -486,7 +486,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'election' in title weight 58",
         "scale: state scope (manipur)",
-        "recency: fresh (3.7h ago) +4",
+        "recency: fresh (3.8h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 58, stack 15.4, score 58 -> HIGH"
@@ -589,12 +589,19 @@
       "event_time": "2026-12-15T07:29:35+00:00",
       "published_at": "2026-12-15T07:29:35+00:00",
       "effective_at": "2026-12-15T07:29:35+00:00",
-      "independent_source_groups": 2,
+      "independent_source_groups": 4,
       "source_groups": {
         "ians": {
           "kind": "wire",
           "source_ids": [
             "assam-tribune"
+          ],
+          "count": 1
+        },
+        "indiatoday": {
+          "kind": "independent",
+          "source_ids": [
+            "business-today"
           ],
           "count": 1
         },
@@ -604,24 +611,31 @@
             "mint"
           ],
           "count": 1
+        },
+        "forbes-india": {
+          "kind": "independent",
+          "source_ids": [
+            "forbes-india"
+          ],
+          "count": 1
         }
       },
       "is_wire_echo": false,
       "status": "queued",
       "reasons": [
         "major: geo national significance",
-        "major: corroborated by 2 independent sources",
+        "major: corroborated by 4 independent sources",
         "major: category importance 1.2 >= 1.2",
         "category: economy-finance (importance 1.2, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
         "source: tier 2 (assam-tribune) +2",
-        "source: event has 2 copies, primary source counted once",
-        "corroboration: 2 independent source groups -> high confidence",
+        "source: event has 4 copies, primary source counted once",
+        "corroboration: 4 independent source groups -> high confidence",
         "event term: 'final' in summary weight 6",
         "event term: 'tariff' in summary weight 24",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (3.7h ago) +4",
+        "recency: fresh (3.9h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -737,7 +751,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'merger' in title weight 40",
         "scale: national scope",
-        "recency: breaking (0.1h ago) +8",
+        "recency: breaking (0.2h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -843,7 +857,7 @@
         "event term: 'tariff' in title weight 40",
         "event term: 'tariff' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (0.7h ago) +8",
+        "recency: breaking (0.8h ago) +8",
         "category: international-affairs (importance 1.1) +2.4",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -967,7 +981,7 @@
         "event term: 'tariff' in title weight 40",
         "event term: 'tariff' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (1.5h ago) +8",
+        "recency: breaking (1.7h ago) +8",
         "category: international-affairs (importance 1.1) +2.4",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -1057,7 +1071,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
-        "recency: breaking (2.8h ago) +8",
+        "recency: breaking (3.0h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1165,7 +1179,7 @@
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
         "scale: multi-state (3 states)",
-        "recency: breaking (2.8h ago) +8",
+        "recency: breaking (3.0h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 37.2, stack 45, score 45 -> HIGH"
@@ -1279,7 +1293,7 @@
         "event term: 'final' in title weight 10",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: fresh (3.8h ago) +4",
+        "recency: fresh (4.0h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1365,7 +1379,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "event term: 'chief justice' in summary weight 25.2",
         "scale: national scope",
-        "recency: fresh (4.0h ago) +4",
+        "recency: fresh (4.2h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 26.4, stack 45, score 45 -> HIGH"
@@ -1419,90 +1433,6 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "b399e0f7403d964119553745",
-      "story_id": "b399e0f7403d964119553745",
-      "headline": "Supreme Court Registers Contempt Vase Against Tamil Nadu DGP, 13 officials In Deepathoon row",
-      "title": "Supreme Court Registers Contempt Vase Against Tamil Nadu DGP, 13 officials In Deepathoon row",
-      "summary": "The Supreme Court has issued a notice to the Tamil Nadu DGP Mahesh Kumar Aggarwal and 13 officials in a contempt of court case in relation to the Deepathoon lamp-lighting order.",
-      "url": "https://www.thehansindia.com/news/national/supreme-court-registers-contempt-vase-against-tamil-nadu-dgp-13-officials-in-deepathoon-row-1151826",
-      "source": "The Hans India",
-      "primary_source": false,
-      "tier": 2,
-      "category": "courts-law",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 94.2,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-15T06:30:34+00:00",
-      "published_at": "2026-12-15T06:30:34+00:00",
-      "effective_at": "2026-12-15T06:30:34+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "hans-india": {
-          "kind": "independent",
-          "source_ids": [
-            "hans-india"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (hans-india) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "event term: 'supreme court' in summary weight 26.4",
-        "scale: national scope",
-        "recency: fresh (4.7h ago) +4",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": "tamil nadu",
-      "national_significance": true,
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "The Supreme Court has issued a notice to the Tamil Nadu DGP Mahesh Kumar Aggarwal and 13 officials in a contempt of court case in relation to the Deepathoon lamp-lighting order.",
-          "Welcome to the Tamil Nadu Today newsletter, your guide from The Hindu on the major news stories to follow today."
-        ],
-        "body": [
-          "Curated by Lalitha Ranjani."
-        ],
-        "bullets": [],
-        "sentences": [
-          {
-            "text": "Welcome to the Tamil Nadu Today newsletter, your guide from The Hindu on the major news stories to follow today.",
-            "source": "The Hindu",
-            "item_id": "c64ba513b9f2c53f967324ee",
-            "composed": false
-          },
-          {
-            "text": "The Supreme Court has issued a notice to the Tamil Nadu DGP Mahesh Kumar Aggarwal and 13 officials in a contempt of court case in relation to the Deepathoon lamp-lighting order.",
-            "source": "The Hans India",
-            "item_id": "b399e0f7403d964119553745",
-            "composed": false
-          }
-        ],
-        "source": "The Hans India",
-        "corroborating": [
-          "The Hindu"
-        ],
-        "url": "https://www.thehansindia.com/news/national/supreme-court-registers-contempt-vase-against-tamil-nadu-dgp-13-officials-in-deepathoon-row-1151826"
-      },
-      "group_size": 2,
-      "label": "📰 NEWS",
-      "enrichment": "rss"
-    },
-    {
       "event_id": "c55c94e9f32b9ecfacbdb468",
       "story_id": "c55c94e9f32b9ecfacbdb468",
       "headline": "India, EU to sign landmark trade deal on Wednesday; poised to reshape ties",
@@ -1550,7 +1480,7 @@
         "event term: 'final' in summary weight 6",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (5.5h ago) +4",
+        "recency: fresh (5.7h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -1642,7 +1572,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (1.8h ago) +8",
+        "recency: breaking (2.0h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1745,7 +1675,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'judgment' in summary weight 10.8",
         "scale: national scope",
-        "recency: breaking (2.4h ago) +8",
+        "recency: breaking (2.5h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 37.2, score 44 -> HIGH"
@@ -1860,7 +1790,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (2.4h ago) +8",
+        "recency: breaking (2.6h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1969,7 +1899,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (4.0h ago) +4",
+        "recency: fresh (4.1h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -2076,7 +2006,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (4.3h ago) +4",
+        "recency: fresh (4.4h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 22.4, score 44 -> HIGH"
@@ -2181,7 +2111,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (4.5h ago) +4",
+        "recency: fresh (4.6h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -2290,7 +2220,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (4.7h ago) +4",
+        "recency: fresh (4.8h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -2405,7 +2335,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (5.5h ago) +4",
+        "recency: fresh (5.7h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
