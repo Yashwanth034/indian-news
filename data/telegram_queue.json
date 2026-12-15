@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T09:52:23.833377+00:00",
-  "count": 22,
+  "generated_at": "2026-12-15T10:02:20.298713+00:00",
+  "count": 21,
   "stories": [
     {
       "event_id": "d52db9b7b0957c70ac5a807d",
@@ -46,7 +46,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in title weight 82",
         "scale: national scope",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.7h ago) +8",
         "category: international-affairs (importance 1.1) +2.4",
         "geo: national",
         "dominant event 82, stack 30.4, score 82 -> IMMEDIATE"
@@ -174,7 +174,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'pandemic' in title weight 82",
         "scale: state scope (tripura)",
-        "recency: breaking (2.7h ago) +8",
+        "recency: breaking (2.9h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 82, stack 24.4, score 82 -> IMMEDIATE"
@@ -284,7 +284,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'flood' in title weight 64",
         "scale: state scope (assam)",
-        "recency: breaking (2.3h ago) +8",
+        "recency: breaking (2.4h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 64, stack 23, score 64 -> URGENT"
@@ -379,7 +379,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'election' in title weight 58",
         "scale: state scope (uttar pradesh)",
-        "recency: breaking (0.3h ago) +8",
+        "recency: breaking (0.5h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 58, stack 19.4, score 58 -> HIGH"
@@ -445,31 +445,34 @@
       "enrichment": "article"
     },
     {
-      "event_id": "4bf5903cd5eec79be2e2a1bc",
-      "story_id": "4bf5903cd5eec79be2e2a1bc",
-      "headline": "CPI Announces First 10 Seats for Manipur Assembly Election 2027, Targets BJP",
-      "title": "CPI Announces First 10 Seats for Manipur Assembly Election 2027, Targets BJP",
-      "summary": "",
-      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/cpi-announces-first-10-seats-for-manipur-assembly-election-2027-targets-bjp",
-      "source": "The Sentinel (Assam)",
+      "event_id": "f6d8a2ae00edc74c00bdb001",
+      "story_id": "f6d8a2ae00edc74c00bdb001",
+      "headline": "India-U.S. Trade Deal: FICCI's Anant Swarup On MSME Boost, Tariff Certainty & What's Next",
+      "title": "India-U.S. Trade Deal: FICCI's Anant Swarup On MSME Boost, Tariff Certainty & What's Next",
+      "summary": "In a major development for India-US trade relations, the interim trade deal has raised hopes of greater certainty and predictability for Indian businesses, exporters and MSMEs. In conversation with Ashutosh Mishra, Anant Swarup, Secretary General of the Federation of Indian Chambers of Commerce and Industry (FICCI), explains why the announcement is significant for Indian industry, highlighting the opportunity presented by the nearly $3 trillion US import market. He discusses how the deal could benefit India's goods and services exports, why tariff uncertainty had been a challenge for businesses, and how greater stability in bilateral trade relations could provide a boost to MSMEs. He also shares his assessment of the remaining negotiations, the finalisation timeline and the industry's reaction to the announcement.",
+      "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/india-us-trade-deal-ficcis-anant-swarup-on-msme-boost-tariff-certainty-whats-next-573399-2026-12-15",
+      "source": "Business Today",
       "primary_source": false,
       "tier": 3,
-      "category": "national-politics",
-      "secondary_categories": [],
+      "category": "international-affairs",
+      "secondary_categories": [
+        "business-industry",
+        "economy-finance"
+      ],
       "confidence": "medium",
-      "score": 57.0,
-      "priority_score": 58.0,
+      "score": 100.0,
+      "priority_score": 45.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-15T07:32:45+00:00",
-      "published_at": "2026-12-15T07:32:45+00:00",
-      "effective_at": "2026-12-15T07:32:45.660000+00:00",
+      "event_time": "2026-12-15T09:40:17+00:00",
+      "published_at": "2026-12-15T09:40:17+00:00",
+      "effective_at": "2026-12-15T09:40:17+00:00",
       "independent_source_groups": 1,
       "source_groups": {
-        "sentinel-assam": {
+        "indiatoday": {
           "kind": "independent",
           "source_ids": [
-            "sentinel-assam"
+            "business-today"
           ],
           "count": 1
         }
@@ -479,91 +482,150 @@
       "reasons": [
         "major: geo national significance",
         "major: category importance 1.1 >= 1.1",
-        "major: significance event 'Election'",
-        "category: national-politics (importance 1.1, urgent=False)",
+        "category: international-affairs (importance 1.1, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (sentinel-assam) +1",
+        "source: tier 3 (business-today) +1",
+        "source: specialist (business-today) +5",
         "corroboration: single independent source -> medium confidence",
-        "event term: 'election' in title weight 58",
-        "scale: state scope (manipur)",
-        "recency: breaking (2.3h ago) +8",
-        "category: national-politics (importance 1.1) +2.4",
-        "geo: national significance (local/state event)",
-        "dominant event 58, stack 19.4, score 58 -> HIGH"
+        "event term: 'tariff' in title weight 40",
+        "event term: 'tariff' in summary weight 24",
+        "scale: national scope",
+        "recency: breaking (0.4h ago) +8",
+        "category: international-affairs (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 40, stack 45, score 45 -> HIGH"
       ],
-      "geo_scope": "state",
-      "state": "manipur",
+      "geo_scope": "national",
+      "state": null,
       "national_significance": true,
-      "article_sentences": [
-        "Imphal: The Communist Party of India (CPI) has announced the first 10 Assembly constituencies it plans to contest in the early 2027 Manipur Assembly election, launching its campaign with a focus on restoring peace and unseating the ruling Bharatiya Janata Party (BJP).",
-        "The announcement was made by CPI Manipur State Council Secretary Athokpam Nabachandra during a press briefing at Irabot Bhavan in Imphal on Monday, December 14.",
-        "Addressing the media, Nabachandra said the party would contest the upcoming election with the slogan, \"The slogan with which we are fighting the coming election is to shape Manipur and to shape humanity\".",
-        "He said the announcement marked the first phase of the party's electoral preparations for the 13th Manipur Legislative Assembly election, scheduled for early 2027.",
-        "\"Now in the first phase, we are announcing ten assembly constituencies for the upcoming Assembly election to be held early in 2027,\" Nabachandra said.",
-        "Nabachandra said individual candidates would be announced after the Election Commission finalises the schedule for the 2027 Assembly election.",
-        "The CPI has outlined 10 core agendas for its election campaign, placing the restoration of peace and normalcy in Manipur among its major priorities.",
-        "The party has also made defeating the BJP, which currently governs the state, a central objective of its electoral campaign.",
-        "The CPI has blamed the BJP government for the prolonged ethnic unrest in Manipur, which began on May 3, 2023.",
-        "The party has argued that restoring peace and addressing the prevailing situation in the state must be central to the political agenda ahead of the next Assembly election.",
-        "The party has also endorsed MAYOL, a civil campaign group, in connection with efforts to promote electoral transparency.",
-        "The 2027 election will determine the composition of the 13th Manipur Legislative Assembly, which has 60 seats."
-      ],
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "Imphal: The Communist Party of India (CPI) has announced the first 10 Assembly constituencies it plans to contest in the early 2027 Manipur Assembly election, launching its campaign with a focus on restoring peace and unseating the ruling Bharatiya Janata Party (BJP).",
-          "The announcement was made by CPI Manipur State Council Secretary Athokpam Nabachandra during a press briefing at Irabot Bhavan in Imphal on Monday, December 14."
+          "In a major development for India-US trade relations, the interim trade deal has raised hopes of greater certainty and predictability for Indian businesses, exporters and MSMEs.",
+          "In conversation with Ashutosh Mishra, Anant Swarup, Secretary General of the Federation of Indian Chambers of Commerce and Industry (FICCI), explains why the announcement is significant for Indian industry, highlighting the opportunity presented by the nearly $3 trillion US import market."
         ],
         "body": [
-          "Addressing the media, Nabachandra said the party would contest the upcoming election with the slogan, \"The slogan with which we are fighting the coming election is to shape Manipur and to shape humanity\".",
-          "He said the announcement marked the first phase of the party's electoral preparations for the 13th Manipur Legislative Assembly election, scheduled for early 2027.",
-          "\"Now in the first phase, we are announcing ten assembly constituencies for the upcoming Assembly election to be held early in 2027,\" Nabachandra said.",
-          "Nabachandra said individual candidates would be announced after the Election Commission finalises the schedule for the 2027 Assembly election.",
-          "The CPI has outlined 10 core agendas for its election campaign, placing the restoration of peace and normalcy in Manipur among its major priorities.",
-          "The party has also made defeating the BJP, which currently governs the state, a central objective of its electoral campaign.",
-          "The CPI has blamed the BJP government for the prolonged ethnic unrest in Manipur, which began on May 3, 2023.",
-          "The party has argued that restoring peace and addressing the prevailing situation in the state must be central to the political agenda ahead of the next Assembly election."
+          "He discusses how the deal could benefit India's goods and services exports, why tariff uncertainty had been a challenge for businesses, and how greater stability in bilateral trade relations could provide a boost to MSMEs.",
+          "He also shares his assessment of the remaining negotiations, the finalisation timeline and the industry's reaction to the announcement.",
+          "The trade deal provides enhanced access or tariff relief for particular Indian goods.",
+          "The Court noted that the affidavit did not specify the name of the person who made the post and the action taken against him."
         ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "In conversation with Ashutosh Mishra, Anant Swarup, Secretary General of the Federation of Indian Chambers of Commerce and Industry (FICCI), explains why the announcement is significant for Indian industry, highlighting the opportunity presented by the nearly $3 trillion US import market.",
+            "source": "Business Today",
+            "item_id": "f6d8a2ae00edc74c00bdb001",
+            "composed": false
+          },
+          {
+            "text": "In a major development for India-US trade relations, the interim trade deal has raised hopes of greater certainty and predictability for Indian businesses, exporters and MSMEs.",
+            "source": "Business Today",
+            "item_id": "f6d8a2ae00edc74c00bdb001",
+            "composed": false
+          }
+        ],
+        "source": "Business Today",
+        "corroborating": [
+          "NDTV",
+          "LiveLaw"
+        ],
+        "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/india-us-trade-deal-ficcis-anant-swarup-on-msme-boost-tariff-certainty-whats-next-573399-2026-12-15"
+      },
+      "group_size": 3,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
+      "event_id": "0c81ecb8bb161e0fb9b836bd",
+      "story_id": "0c81ecb8bb161e0fb9b836bd",
+      "headline": "Karnataka at 7.84%, Delhi at 3.56%: Why inflation varies sharply across Indian states",
+      "title": "Karnataka at 7.84%, Delhi at 3.56%: Why inflation varies sharply across Indian states",
+      "summary": "India's retail inflation rose to 6.17% in November, but regional price pressures varied sharply, with Karnataka recording 7.84% against Delhi's 3.56%. SBI Research highlights how agricultural production, transportation infrastructure and supply chains influence household living costs across states.",
+      "url": "https://www.businesstoday.in/latest/economy/story/karnataka-at-7-84-delhi-at-3-56-why-inflation-varies-sharply-across-indian-states-573432-2026-12-15",
+      "source": "Business Today",
+      "primary_source": false,
+      "tier": 3,
+      "category": "economy-finance",
+      "secondary_categories": [
+        "business-industry",
+        "transport-infrastructure"
+      ],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-15T09:31:52+00:00",
+      "published_at": "2026-12-15T09:31:52+00:00",
+      "effective_at": "2026-12-15T09:31:52+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "indiatoday": {
+          "kind": "independent",
+          "source_ids": [
+            "business-today"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.2 >= 1.2",
+        "category: economy-finance (importance 1.2, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (business-today) +1",
+        "source: specialist (business-today) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'inflation' in title weight 36",
+        "event term: 'inflation' in summary weight 21.6",
+        "scale: national scope",
+        "scale: multi-state (2 states)",
+        "recency: breaking (0.5h ago) +8",
+        "category: economy-finance (importance 1.2) +3.6",
+        "geo: national",
+        "dominant event 36, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "India's retail inflation rose to 6.17% in November, but regional price pressures varied sharply, with Karnataka recording 7.84% against Delhi's 3.56%.",
+          "SBI Research highlights how agricultural production, transportation infrastructure and supply chains influence household living costs across states."
+        ],
+        "body": [],
         "bullets": [
           {
             "icon": "📍",
             "label": "Location",
-            "text": "Irabot Bhavan"
+            "text": "November"
           }
         ],
         "sentences": [
           {
-            "text": "The announcement was made by CPI Manipur State Council Secretary Athokpam Nabachandra during a press briefing at Irabot Bhavan in Imphal on Monday, December 14.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "4bf5903cd5eec79be2e2a1bc:article",
+            "text": "India's retail inflation rose to 6.17% in November, but regional price pressures varied sharply, with Karnataka recording 7.84% against Delhi's 3.56%.",
+            "source": "Business Today",
+            "item_id": "0c81ecb8bb161e0fb9b836bd",
             "composed": false
           },
           {
-            "text": "The CPI has blamed the BJP government for the prolonged ethnic unrest in Manipur, which began on May 3, 2023.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "4bf5903cd5eec79be2e2a1bc:article",
-            "composed": false
-          },
-          {
-            "text": "He said the announcement marked the first phase of the party's electoral preparations for the 13th Manipur Legislative Assembly election, scheduled for early 2027.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "4bf5903cd5eec79be2e2a1bc:article",
-            "composed": false
-          },
-          {
-            "text": "The CPI has outlined 10 core agendas for its election campaign, placing the restoration of peace and normalcy in Manipur among its major priorities.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "4bf5903cd5eec79be2e2a1bc:article",
+            "text": "SBI Research highlights how agricultural production, transportation infrastructure and supply chains influence household living costs across states.",
+            "source": "Business Today",
+            "item_id": "0c81ecb8bb161e0fb9b836bd",
             "composed": false
           }
         ],
-        "source": "The Sentinel (Assam)",
+        "source": "Business Today",
         "corroborating": [],
-        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/cpi-announces-first-10-seats-for-manipur-assembly-election-2027-targets-bjp"
+        "url": "https://www.businesstoday.in/latest/economy/story/karnataka-at-7-84-delhi-at-3-56-why-inflation-varies-sharply-across-indian-states-573432-2026-12-15"
       },
       "group_size": 1,
       "label": "📰 NEWS",
-      "enrichment": "article"
+      "enrichment": "rss"
     },
     {
       "event_id": "7fa737d78f570f73ca45e55d",
@@ -611,7 +673,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
-        "recency: breaking (1.5h ago) +8",
+        "recency: breaking (1.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -619,37 +681,58 @@
       "geo_scope": "national",
       "state": "kerala",
       "national_significance": true,
+      "article_sentences": [
+        "New Delhi: The Supreme Court on Tuesday expressed strong dissatisfaction with the apology submitted by the Kerala Pradesh Congress Committee (KPCC) over a social media post calling for the resignation of Chief Justice of India (CJI) Surya Kant, warning that any attempt to undermine the dignity of the judiciary would be dealt with firmly.",
+        "A Bench comprising Justices Aravind Kumar and Vipul Pancholi said the remorse expressed in the affidavit filed by KPCC president Sunny Joseph did not appear genuine and lacked the sincerity expected in such a matter.",
+        "The court directed the party to file an additional affidavit explaining the circumstances under which the controversial post was published on the official X handle of Congress Kerala, identifying the person responsible and detailing the action taken against them.",
+        "Senior advocate MR Ramesh Babu, appearing for the KPCC president, submitted that the post was unauthorised and had been removed as soon as it came to the attention of the party's senior leadership.",
+        "He said the KPCC had issued a press release offering an unconditional apology, which was reiterated in the affidavit.",
+        "However, the Bench pointed out that the affidavit did not disclose the identity of the person who published the post or specify the action taken against them.",
+        "When the counsel said the individual had been denied access to the party's official social media accounts and that a committee had been formed to vet posts before publication, the court said these measures were insufficient.",
+        "Justice Aravind Kumar observed that the post had been viewed internationally and had caused considerable damage to the institution as well as the political party.",
+        "\"At this stage, we are completely dissatisfied with your approach.",
+        "This is not the way you file an affidavit.",
+        "You have to state what steps you have taken at the micro stage.",
+        "What did the higher-ups do?\" the judge asked."
+      ],
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "The Supreme Court rejected the Kerala Pradesh Congress Committee's apology for an unauthorised social media post targeting the Chief Justice of India, demanding a better affidavit and warning of strict contempt action.",
-          "The Court noted that the affidavit did not specify the name of the person who made the post and the action taken against him."
+          "New Delhi: The Supreme Court on Tuesday expressed strong dissatisfaction with the apology submitted by the Kerala Pradesh Congress Committee (KPCC) over a social media post calling for the resignation of Chief Justice of India (CJI) Surya Kant, warning that any attempt to undermine the dignity of the judiciary would be dealt with firmly.",
+          "A Bench comprising Justices Aravind Kumar and Vipul Pancholi said the remorse expressed in the affidavit filed by KPCC president Sunny Joseph did not appear genuine and lacked the sincerity expected in such a matter."
         ],
-        "body": [],
+        "body": [
+          "The court directed the party to file an additional affidavit explaining the circumstances under which the controversial post was published on the official X handle of Congress Kerala, identifying the person responsible and detailing the action taken against them.",
+          "Senior advocate MR Ramesh Babu, appearing for the KPCC president, submitted that the post was unauthorised and had been removed as soon as it came to the attention of the party's senior leadership.",
+          "He said the KPCC had issued a press release offering an unconditional apology, which was reiterated in the affidavit.",
+          "However, the Bench pointed out that the affidavit did not disclose the identity of the person who published the post or specify the action taken against them.",
+          "When the counsel said the individual had been denied access to the party's official social media accounts and that a committee had been formed to vet posts before publication, the court said these measures were insufficient.",
+          "Justice Aravind Kumar observed that the post had been viewed internationally and had caused considerable damage to the institution as well as the political party.",
+          "\"At this stage, we are completely dissatisfied with your approach.",
+          "This is not the way you file an affidavit."
+        ],
         "bullets": [],
         "sentences": [
           {
-            "text": "The Court noted that the affidavit did not specify the name of the person who made the post and the action taken against him.",
-            "source": "LiveLaw",
-            "item_id": "826a7341b8e5a8fb883abee3",
+            "text": "New Delhi: The Supreme Court on Tuesday expressed strong dissatisfaction with the apology submitted by the Kerala Pradesh Congress Committee (KPCC) over a social media post calling for the resignation of Chief Justice of India (CJI) Surya Kant, warning that any attempt to undermine the dignity of the judiciary would be dealt with firmly.",
+            "source": "Onmanorama",
+            "item_id": "7fa737d78f570f73ca45e55d:article",
             "composed": false
           },
           {
-            "text": "The Supreme Court rejected the Kerala Pradesh Congress Committee's apology for an unauthorised social media post targeting the Chief Justice of India, demanding a better affidavit and warning of strict contempt action.",
+            "text": "He said the KPCC had issued a press release offering an unconditional apology, which was reiterated in the affidavit.",
             "source": "Onmanorama",
-            "item_id": "7fa737d78f570f73ca45e55d",
+            "item_id": "7fa737d78f570f73ca45e55d:article",
             "composed": false
           }
         ],
         "source": "Onmanorama",
-        "corroborating": [
-          "LiveLaw"
-        ],
+        "corroborating": [],
         "url": "https://www.onmanorama.com/kerala/top-news/2026/12/15/will-deal-with-iron-fist-supreme-court-dissatisfied-with-kpcc-apology-for-post-against-cji.html"
       },
-      "group_size": 2,
+      "group_size": 1,
       "label": "📰 NEWS",
-      "enrichment": "rss"
+      "enrichment": "article"
     },
     {
       "event_id": "19def89eb2f8f3a727fb97f0",
@@ -698,7 +781,7 @@
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
         "scale: multi-state (3 states)",
-        "recency: breaking (1.5h ago) +8",
+        "recency: breaking (1.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 37.2, stack 45, score 45 -> HIGH"
@@ -769,98 +852,6 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "cef2bc65230c6710a9dafa6e",
-      "story_id": "cef2bc65230c6710a9dafa6e",
-      "headline": "U.S. Trade Deal: Sun Pharma, Zydus Lifesciences Among Top Pharma Stocks To Benefit | Expert Picks",
-      "title": "U.S. Trade Deal: Sun Pharma, Zydus Lifesciences Among Top Pharma Stocks To Benefit | Expert Picks",
-      "summary": "India's pharmaceutical sector stands to benefit from continued zero-duty access for generic drugs and pharmaceutical ingredients in the U.S. market under the trade deal. With US pharmaceutical imports valued at $247 billion, Indian drugmakers could gain from sustained export opportunities without additional tariff costs. Companies including Sun Pharma, Zydus Lifesciences, Dr. Reddy's, Lupin, Aurobindo Pharma and Cipla are in focus. Market expert Sunny explains why U.S.-focused pharma companies remain well positioned and identifies his top stock picks. Sun Pharma's Organon acquisition and Zydus Lifesciences' strong U.S. exposure could support earnings growth and long-term business prospects.",
-      "url": "https://www.businesstoday.in/bt-tv/market-today/video/us-trade-deal-sun-pharma-zydus-lifesciences-among-top-pharma-stocks-to-benefit-expert-picks-573334-2026-12-15",
-      "source": "Business Today",
-      "primary_source": false,
-      "tier": 3,
-      "category": "business-industry",
-      "secondary_categories": [
-        "health",
-        "international-affairs",
-        "economy-finance",
-        "crime-public-safety"
-      ],
-      "confidence": "medium",
-      "score": 79.0,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-15T07:39:56+00:00",
-      "published_at": "2026-12-15T07:39:56+00:00",
-      "effective_at": "2026-12-15T07:39:56+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "indiatoday": {
-          "kind": "independent",
-          "source_ids": [
-            "business-today"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "category: business-industry (importance 1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (business-today) +1",
-        "source: specialist (business-today) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'acquisition' in summary weight 25.2",
-        "event term: 'tariff' in summary weight 24",
-        "scale: national scope",
-        "recency: breaking (2.2h ago) +8",
-        "category: business-industry (importance 1) +1.2",
-        "geo: national",
-        "dominant event 25.2, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "India's pharmaceutical sector stands to benefit from continued zero-duty access for generic drugs and pharmaceutical ingredients in the U.S. market under the trade deal.",
-          "With US pharmaceutical imports valued at $247 billion, Indian drugmakers could gain from sustained export opportunities without additional tariff costs."
-        ],
-        "body": [
-          "Companies including Sun Pharma, Zydus Lifesciences, Dr. Reddy's, Lupin, Aurobindo Pharma and Cipla are in focus.",
-          "Market expert Sunny explains why U.S.-focused pharma companies remain well positioned and identifies his top stock picks.",
-          "Sun Pharma's Organon acquisition and Zydus Lifesciences' strong U.S. exposure could support earnings growth and long-term business prospects.",
-          "The trade deal provides enhanced access or tariff relief for particular Indian goods."
-        ],
-        "bullets": [],
-        "sentences": [
-          {
-            "text": "With US pharmaceutical imports valued at $247 billion, Indian drugmakers could gain from sustained export opportunities without additional tariff costs.",
-            "source": "Business Today",
-            "item_id": "cef2bc65230c6710a9dafa6e",
-            "composed": false
-          },
-          {
-            "text": "Market expert Sunny explains why U.S.-focused pharma companies remain well positioned and identifies his top stock picks.",
-            "source": "Business Today",
-            "item_id": "cef2bc65230c6710a9dafa6e",
-            "composed": false
-          }
-        ],
-        "source": "Business Today",
-        "corroborating": [
-          "NDTV"
-        ],
-        "url": "https://www.businesstoday.in/bt-tv/market-today/video/us-trade-deal-sun-pharma-zydus-lifesciences-among-top-pharma-stocks-to-benefit-expert-picks-573334-2026-12-15"
-      },
-      "group_size": 2,
-      "label": "📰 NEWS",
-      "enrichment": "rss"
-    },
-    {
       "event_id": "367f5dcfef07d3eaaedeb82e",
       "story_id": "367f5dcfef07d3eaaedeb82e",
       "headline": "Rupee rises against dollar after India-US trade agreement",
@@ -907,7 +898,7 @@
         "event term: 'tariff' in summary weight 24",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (2.4h ago) +8",
+        "recency: breaking (2.5h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -1018,7 +1009,7 @@
         "event term: 'final' in title weight 10",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (2.5h ago) +8",
+        "recency: breaking (2.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1104,7 +1095,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "event term: 'chief justice' in summary weight 25.2",
         "scale: national scope",
-        "recency: breaking (2.7h ago) +8",
+        "recency: breaking (2.9h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 26.4, stack 45, score 45 -> HIGH"
@@ -1199,7 +1190,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: fresh (3.4h ago) +4",
+        "recency: fresh (3.5h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1286,7 +1277,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.5h ago) +8",
+        "recency: breaking (0.6h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1389,7 +1380,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'judgment' in summary weight 10.8",
         "scale: national scope",
-        "recency: breaking (1.1h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 37.2, score 44 -> HIGH"
@@ -1504,7 +1495,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (1.1h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1572,123 +1563,6 @@
       "enrichment": "article"
     },
     {
-      "event_id": "9c489362ef5b4eb54ec2157e",
-      "story_id": "9c489362ef5b4eb54ec2157e",
-      "headline": "Supreme Court grants three-day custody parole to Al Falah University chairman to take care of his ailing wife",
-      "title": "Supreme Court grants three-day custody parole to Al Falah University chairman to take care of his ailing wife",
-      "summary": "A bench of Justices M.M. Sundresh and N.K. Singh passed the order after hearing Jawad Ahmed Siddiqui’s plea seeking interim bail or custody parole on medical and humanitarian grounds",
-      "url": "https://www.thehindu.com/news/national/supreme-court-grants-three-day-custody-parole-to-al-falah-university-chairman-to-take-care-of-his-ailing-wife/article71817014.ece",
-      "source": "The Hindu",
-      "primary_source": false,
-      "tier": 2,
-      "category": "courts-law",
-      "secondary_categories": [
-        "education",
-        "health"
-      ],
-      "confidence": "medium",
-      "score": 60.0,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-15T07:44:03+00:00",
-      "published_at": "2026-12-15T07:44:03+00:00",
-      "effective_at": "2026-12-15T07:44:03+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "thehindu": {
-          "kind": "independent",
-          "source_ids": [
-            "the-hindu"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (the-hindu) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "scale: national scope",
-        "recency: breaking (2.1h ago) +8",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 26.4, score 44 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "article_sentences": [
-        "The Supreme Court on Tuesday (December 15, 2026) granted three-day interim custody parole to Al Falah University group chairman Jawad Ahmed Siddiqui, who is in custody in two money laundering cases, to take care of his ailing wife.",
-        "A bench of Justices M.M. Sundresh and N.K. Singh passed the order after hearing Mr. Siddiqui's plea seeking interim bail or custody parole on medical and humanitarian grounds.",
-        "Additional Solicitor General S.V. Raju, appearing for the ED, vehemently opposed grant of interim parole, and said he was “affluent and influential”.",
-        "Mr. Siddiqui said his wife is a Stage-4 ovarian cancer patient and has to undergo the next cycle of chemotherapy on December 22.",
-        "Custody parole entails a prisoner being escorted by armed police to the place of visit.",
-        "Mr. Raju said the allegations against Mr. Siddiqui were serious.",
-        "He submitted that the accused was a flight risk and had criminal antecedents, including his involvement in the November 2025 Red Fort car blast case.",
-        "In July, the high court had refused to grant interim bail to Mr. Siddiqui and permitted him to meet his wife on custody parole on three dates.",
-        "Mr. Siddiqui has been arrested in two money laundering cases.",
-        "One case is linked to the alleged generation of illicit funds from the fees paid by students of the university.",
-        "He was arrested on November 18, 2025, in the case registered under the Prevention of Money Laundering Act (PMLA).",
-        "The ED's probe stems from two FIRs by the Delhi."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "The Supreme Court on Tuesday (December 15, 2026) granted three-day interim custody parole to Al Falah University group chairman Jawad Ahmed Siddiqui, who is in custody in two money laundering cases, to take care of his ailing wife.",
-          "A bench of Justices M.M. Sundresh and N.K. Singh passed the order after hearing Mr. Siddiqui's plea seeking interim bail or custody parole on medical and humanitarian grounds."
-        ],
-        "body": [
-          "Additional Solicitor General S.V. Raju, appearing for the ED, vehemently opposed grant of interim parole, and said he was “affluent and influential”.",
-          "Mr. Siddiqui said his wife is a Stage-4 ovarian cancer patient and has to undergo the next cycle of chemotherapy on December 22.",
-          "Custody parole entails a prisoner being escorted by armed police to the place of visit.",
-          "Mr. Raju said the allegations against Mr. Siddiqui were serious.",
-          "He submitted that the accused was a flight risk and had criminal antecedents, including his involvement in the November 2025 Red Fort car blast case.",
-          "In July, the high court had refused to grant interim bail to Mr. Siddiqui and permitted him to meet his wife on custody parole on three dates.",
-          "Mr. Siddiqui has been arrested in two money laundering cases.",
-          "One case is linked to the alleged generation of illicit funds from the fees paid by students of the university."
-        ],
-        "bullets": [],
-        "sentences": [
-          {
-            "text": "The Supreme Court on Tuesday (December 15, 2026) granted three-day interim custody parole to Al Falah University group chairman Jawad Ahmed Siddiqui, who is in custody in two money laundering cases, to take care of his ailing wife.",
-            "source": "The Hindu",
-            "item_id": "9c489362ef5b4eb54ec2157e:article",
-            "composed": false
-          },
-          {
-            "text": "Mr. Siddiqui said his wife is a Stage-4 ovarian cancer patient and has to undergo the next cycle of chemotherapy on December 22.",
-            "source": "The Hindu",
-            "item_id": "9c489362ef5b4eb54ec2157e:article",
-            "composed": false
-          },
-          {
-            "text": "He submitted that the accused was a flight risk and had criminal antecedents, including his involvement in the November 2025 Red Fort car blast case.",
-            "source": "The Hindu",
-            "item_id": "9c489362ef5b4eb54ec2157e:article",
-            "composed": false
-          },
-          {
-            "text": "In July, the high court had refused to grant interim bail to Mr. Siddiqui and permitted him to meet his wife on custody parole on three dates.",
-            "source": "The Hindu",
-            "item_id": "9c489362ef5b4eb54ec2157e:article",
-            "composed": false
-          }
-        ],
-        "source": "The Hindu",
-        "corroborating": [],
-        "url": "https://www.thehindu.com/news/national/supreme-court-grants-three-day-custody-parole-to-al-falah-university-chairman-to-take-care-of-his-ailing-wife/article71817014.ece"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
       "event_id": "446d545c296904aec89f97b7",
       "story_id": "446d545c296904aec89f97b7",
       "headline": "Supreme Court Issues Contempt Notice To Bar Association Over Attack On Litigants During Lok Adalat",
@@ -1730,7 +1604,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (2.6h ago) +8",
+        "recency: breaking (2.8h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1837,10 +1711,10 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (2.9h ago) +8",
+        "recency: fresh (3.1h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
-        "dominant event 44, stack 26.4, score 44 -> HIGH"
+        "dominant event 44, stack 22.4, score 44 -> HIGH"
       ],
       "geo_scope": "national",
       "state": "kerala",
@@ -1942,7 +1816,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (3.1h ago) +4",
+        "recency: fresh (3.3h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -2051,7 +1925,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (3.4h ago) +4",
+        "recency: fresh (3.5h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -2166,7 +2040,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (4.2h ago) +4",
+        "recency: fresh (4.4h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -2289,7 +2163,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariff' in title weight 40",
         "scale: national scope",
-        "recency: breaking (2.5h ago) +8",
+        "recency: breaking (2.7h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national",
         "dominant event 40, stack 29.2, score 40 -> HIGH"
