@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:52:16.861364+00:00",
+  "generated_at": "2026-12-15T04:02:37.071593+00:00",
   "count": 18,
   "stories": [
     {
@@ -54,7 +54,7 @@
         "event term: 'earthquake' in title weight 82",
         "event term: 'earthquake' in summary weight 49.2",
         "scale: state scope (delhi)",
-        "recency: breaking (1.0h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -168,7 +168,7 @@
         "event term: 'war' in title weight 82",
         "event term: 'national security' in title weight 70",
         "scale: national scope",
-        "recency: fresh (3.4h ago) +4",
+        "recency: fresh (3.5h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -294,7 +294,7 @@
         "event term: 'national security' in summary weight 42",
         "event term: 'ceasefire' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (0.3h ago) +8",
+        "recency: breaking (0.5h ago) +8",
         "category: technology-digital (importance 1) +1.2",
         "geo: national",
         "dominant event 49.2, stack 45, score 49.2 -> HIGH"
@@ -444,7 +444,7 @@
         "event term: 'war' in summary weight 49.2",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (0.7h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 49.2, stack 34.8, score 49.2 -> HIGH"
@@ -500,35 +500,34 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "35c0fd2faa05fe885e8d4775",
-      "story_id": "35c0fd2faa05fe885e8d4775",
-      "headline": "Mizoram entrepreneur turns Korean skincare discovery into bamboo water sunscreen brand",
-      "title": "Mizoram entrepreneur turns Korean skincare discovery into bamboo water sunscreen brand",
-      "summary": "Founded in 2022, Puipuii Hmar built Lawm from the Hills around skincare made with ingredients grown and processed in Mizoram. After importing products, she returned during the pandemic and shifted production locally. Sun Shield combines 20% Mizoram bamboo water with zinc oxide and titanium dioxide. Farmers, women’s groups and youth support sourcing and processing, as Hmar tackles shipping costs and delays while reaching customers beyond the state.",
-      "url": "https://timesofindia.indiatimes.com/life-style/people/while-preparing-for-government-job-exams-she-discovered-korean-skincare-in-2015-years-later-this-mizoram-entrepreneur-makes-sunscreen-with-bamboo-water-and-works-with-local-farmers/articleshow/136720551.cms",
-      "source": "Times of India",
+      "event_id": "c89a71049b1270db3a259c44",
+      "story_id": "c89a71049b1270db3a259c44",
+      "headline": "India-US trade deal: Why securing tariff certainty now matters, according to Ajay Dua and Ed Yardeni",
+      "title": "India-US trade deal: Why securing tariff certainty now matters, according to Ajay Dua and Ed Yardeni",
+      "summary": "India's interim trade deal with the US offers much-needed certainty, but the 17% tariff rate represents a concession, says former Commerce Secretary Ajay Dua. He believes India has secured a better deal than the framework discussed in February and can live with the terms. Ed Yardeni, President of Yardeni Research, says reaching an agreement now makes sense as trade is unlikely to be a priority for the next US administration. He also explains why the dollar is strengthening and why its rally may not continue unchecked.",
+      "url": "https://www.cnbctv18.com/videos/market/india-us-trade-deal-tariff-certainty-ajay-dua-ed-yardeni-20054613.htm",
+      "source": "CNBC-TV18",
       "primary_source": false,
-      "tier": 2,
-      "category": null,
+      "tier": 3,
+      "category": "international-affairs",
       "secondary_categories": [
-        "health",
-        "transport-infrastructure",
-        "agriculture-rural"
+        "economy-finance",
+        "business-industry"
       ],
       "confidence": "medium",
-      "score": 69.2,
-      "priority_score": 49.2,
+      "score": 100.0,
+      "priority_score": 45.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-15T02:31:00+00:00",
-      "published_at": "2026-12-15T02:31:00+00:00",
-      "effective_at": "2026-12-15T02:31:00+00:00",
+      "event_time": "2026-12-15T03:42:15+00:00",
+      "published_at": "2026-12-15T03:42:15+00:00",
+      "effective_at": "2026-12-15T03:42:15+00:00",
       "independent_source_groups": 1,
       "source_groups": {
-        "indiatimes": {
+        "network18": {
           "kind": "independent",
           "source_ids": [
-            "times-of-india"
+            "cnbc-tv18"
           ],
           "count": 1
         }
@@ -537,54 +536,63 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
-        "major: significance event 'pandemic'",
+        "major: category importance 1.1 >= 1.1",
+        "category: international-affairs (importance 1.1, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (times-of-india) +2",
+        "source: tier 3 (cnbc-tv18) +1",
+        "source: specialist (cnbc-tv18) +5",
         "corroboration: single independent source -> medium confidence",
-        "event term: 'pandemic' in summary weight 49.2",
-        "scale: state scope (mizoram)",
-        "recency: breaking (1.4h ago) +8",
-        "geo: national significance (local/state event)",
-        "dominant event 49.2, stack 18, score 49.2 -> HIGH",
-        "candidate gate: no category but HIGH+ priority -> allowed"
+        "event term: 'tariff' in title weight 40",
+        "event term: 'tariff' in summary weight 24",
+        "scale: national scope",
+        "recency: breaking (0.3h ago) +8",
+        "category: international-affairs (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 40, stack 45, score 45 -> HIGH"
       ],
-      "geo_scope": "state",
-      "state": "mizoram",
+      "geo_scope": "national",
+      "state": null,
       "national_significance": true,
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "Founded in 2022, Puipuii Hmar built Lawm from the Hills around skincare made with ingredients grown and processed in Mizoram.",
-          "After importing products, she returned during the pandemic and shifted production locally."
+          "India's interim trade deal with the US offers much-needed certainty, but the 17% tariff rate represents a concession, says former Commerce Secretary Ajay Dua.",
+          "He believes India has secured a better deal than the framework discussed in February and can live with the terms."
         ],
         "body": [
-          "Sun Shield combines 20% Mizoram bamboo water with zinc oxide and titanium dioxide.",
-          "Farmers, women’s groups and youth support sourcing and processing, as Hmar tackles shipping costs and delays while reaching customers beyond the state."
+          "Ed Yardeni, President of Yardeni Research, says reaching an agreement now makes sense as trade is unlikely to be a priority for the next US administration.",
+          "He also explains why the dollar is strengthening and why its rally may not continue unchecked."
         ],
         "bullets": [
           {
             "icon": "📍",
             "label": "Location",
-            "text": "Mizoram"
+            "text": "February"
           }
         ],
         "sentences": [
           {
-            "text": "Founded in 2022, Puipuii Hmar built Lawm from the Hills around skincare made with ingredients grown and processed in Mizoram.",
-            "source": "Times of India",
-            "item_id": "35c0fd2faa05fe885e8d4775",
+            "text": "He believes India has secured a better deal than the framework discussed in February and can live with the terms.",
+            "source": "CNBC-TV18",
+            "item_id": "c89a71049b1270db3a259c44",
             "composed": false
           },
           {
-            "text": "Sun Shield combines 20% Mizoram bamboo water with zinc oxide and titanium dioxide.",
-            "source": "Times of India",
-            "item_id": "35c0fd2faa05fe885e8d4775",
+            "text": "He also explains why the dollar is strengthening and why its rally may not continue unchecked.",
+            "source": "CNBC-TV18",
+            "item_id": "c89a71049b1270db3a259c44",
+            "composed": false
+          },
+          {
+            "text": "India's interim trade deal with the US offers much-needed certainty, but the 17% tariff rate represents a concession, says former Commerce Secretary Ajay Dua.",
+            "source": "CNBC-TV18",
+            "item_id": "c89a71049b1270db3a259c44",
             "composed": false
           }
         ],
-        "source": "Times of India",
+        "source": "CNBC-TV18",
         "corroborating": [],
-        "url": "https://timesofindia.indiatimes.com/life-style/people/while-preparing-for-government-job-exams-she-discovered-korean-skincare-in-2015-years-later-this-mizoram-entrepreneur-makes-sunscreen-with-bamboo-water-and-works-with-local-farmers/articleshow/136720551.cms"
+        "url": "https://www.cnbctv18.com/videos/market/india-us-trade-deal-tariff-certainty-ajay-dua-ed-yardeni-20054613.htm"
       },
       "group_size": 1,
       "label": "📰 NEWS",
@@ -633,7 +641,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariff' in title weight 40",
         "scale: national scope",
-        "recency: fresh (3.1h ago) +4",
+        "recency: fresh (3.2h ago) +4",
         "category: international-affairs (importance 1.1) +2.4",
         "geo: national",
         "dominant event 40, stack 22.4, score 40 -> HIGH"
@@ -733,7 +741,7 @@
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (0.7h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -834,7 +842,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
-        "recency: breaking (1.1h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -958,7 +966,7 @@
         "event term: 'inflation' in title weight 36",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (1.3h ago) +8",
+        "recency: breaking (1.4h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -1079,7 +1087,7 @@
         "event term: 'tariffs' in title weight 40",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (1.8h ago) +8",
+        "recency: breaking (2.0h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -1190,7 +1198,7 @@
         "event term: 'tariff' in title weight 40",
         "event term: 'tariff' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (3.7h ago) +4",
+        "recency: fresh (3.9h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -1313,7 +1321,7 @@
         "event term: 'acquisition' in summary weight 25.2",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: fresh (4.8h ago) +4",
+        "recency: fresh (5.0h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 27.6, stack 45, score 45 -> HIGH"
@@ -1427,7 +1435,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.8h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1537,7 +1545,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (3.6h ago) +4",
+        "recency: fresh (3.8h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 22.4, score 44 -> HIGH"
@@ -1651,7 +1659,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (4.0h ago) +4",
+        "recency: fresh (4.2h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 22.4, score 44 -> HIGH"
@@ -1758,7 +1766,7 @@
         "event term: 'national security' in summary weight 42",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (2.0h ago) +8",
+        "recency: breaking (2.1h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 42, stack 34.8, score 42 -> HIGH"
@@ -1856,7 +1864,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariff' in title weight 40",
         "scale: national scope",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.8h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 27.6, score 40 -> HIGH"
@@ -1969,7 +1977,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'floods' in summary weight 38.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (1.9h ago) +8",
+        "recency: breaking (2.1h ago) +8",
         "category: transport-infrastructure (importance 1) +1.2",
         "geo: national significance (local/state event)",
         "dominant event 38.4, stack 19.2, score 38.4 -> HIGH"
