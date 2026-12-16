@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T05:52:19.322068+00:00",
-  "count": 10,
+  "generated_at": "2026-12-16T06:02:36.101284+00:00",
+  "count": 11,
   "stories": [
     {
       "event_id": "abad58a19d85909ee730747e",
@@ -45,7 +45,7 @@
         "event term: 'war' in title weight 82",
         "event term: 'war' in summary weight 49.2",
         "scale: national scope",
-        "recency: breaking (0.9h ago) +8",
+        "recency: breaking (1.1h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -167,7 +167,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in title weight 82",
         "scale: national scope",
-        "recency: breaking (1.1h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 82, stack 28.8, score 82 -> IMMEDIATE"
@@ -288,7 +288,7 @@
         "event term: 'election' in title weight 58",
         "event term: 'election' in summary weight 34.8",
         "scale: national scope",
-        "recency: breaking (2.4h ago) +8",
+        "recency: breaking (2.6h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 58, stack 45, score 58 -> HIGH"
@@ -362,34 +362,41 @@
       "enrichment": "article"
     },
     {
-      "event_id": "252358dccb1415a598108912",
-      "story_id": "252358dccb1415a598108912",
-      "headline": "Xi, Takaichi break the ice at Miami G20",
-      "title": "Xi, Takaichi break the ice at Miami G20",
-      "summary": "Japanese Prime Minister Sanae Takaichi asked Chinese President Xi Jinping whether Japan could assist China’s earthquake response during a rare 90-second exchange at the G20 summit in Miami amid strained ties over Taiwan.",
-      "url": "https://telanganatoday.com/xi-takaichi-break-the-ice-at-miami-g20",
+      "event_id": "a4d56139ff18a12c7a3bbdd6",
+      "story_id": "a4d56139ff18a12c7a3bbdd6",
+      "headline": "PM Modi, others pay Vijay Diwas tributes",
+      "title": "PM Modi, others pay Vijay Diwas tributes",
+      "summary": "Prime Minister Narendra Modi, Union Home Minister Amit Shah and Uttar Pradesh Chief Minister Yogi Adityanath paid tributes to soldiers who fought in the 1971 India-Pakistan war on Vijay Diwas",
+      "url": "https://telanganatoday.com/pm-modi-others-pay-vijay-diwas-tributes",
       "source": "Telangana Today",
       "primary_source": false,
       "tier": 2,
-      "category": "international-affairs",
+      "category": null,
       "secondary_categories": [
         "national-politics",
-        "weather-disasters"
+        "international-affairs"
       ],
-      "confidence": "medium",
-      "score": 93.0,
+      "confidence": "high",
+      "score": 100.0,
       "priority_score": 49.2,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-15T23:53:50+00:00",
-      "published_at": "2026-12-15T23:53:50+00:00",
-      "effective_at": "2026-12-15T23:53:50+00:00",
-      "independent_source_groups": 1,
+      "event_time": "2026-12-16T00:19:00+00:00",
+      "published_at": "2026-12-16T00:19:00+00:00",
+      "effective_at": "2026-12-16T00:19:00+00:00",
+      "independent_source_groups": 2,
       "source_groups": {
         "ians": {
           "kind": "wire",
           "source_ids": [
             "telangana-today"
+          ],
+          "count": 1
+        },
+        "ani": {
+          "kind": "wire",
+          "source_ids": [
+            "business-standard"
           ],
           "count": 1
         }
@@ -398,88 +405,81 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "major: significance event 'earthquake'",
-        "category: international-affairs (importance 1.1, urgent=False)",
+        "major: corroborated by 2 independent sources",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
         "source: tier 2 (telangana-today) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'earthquake' in summary weight 49.2",
+        "source: event has 2 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
+        "event term: 'war' in summary weight 49.2",
         "scale: national scope",
-        "recency: fresh (6.0h ago) +4",
-        "category: international-affairs (importance 1.1) +2.4",
+        "recency: fresh (5.7h ago) +4",
         "geo: national",
-        "dominant event 49.2, stack 22.4, score 49.2 -> HIGH"
+        "dominant event 49.2, stack 26, score 49.2 -> HIGH",
+        "candidate gate: no category but HIGH+ priority -> allowed"
       ],
       "geo_scope": "national",
-      "state": null,
+      "state": "uttar pradesh",
       "national_significance": true,
       "article_sentences": [
-        "Japanese Prime Minister Sanae Takaichi asked Chinese President Xi Jinping whether Japan could assist China’s earthquake response during a rare 90-second exchange at the G20 summit in Miami amid strained ties over Taiwan.",
-        "Miami: Japanese Prime Minister Sanae Takaichi asked Chinese President Xi Jinping whether China needed Japan’s assistance following a deadly earthquake, in a rare exchange between the two leaders amid a year-long diplomatic row over Taiwan.",
-        "The conversation, which lasted about 90 seconds, appeared to be the longest between the two leaders since relations deteriorated in November 2025.",
-        "It was their second interaction in as many days at the G20 Leaders’ Summit in Miami.",
-        "Takaichi, wearing a green jacket, walked up to Xi as he was speaking with German Chancellor Friedrich Merz and British Prime Minister Andy Burnham shortly before the second day’s proceedings began on Tuesday, local time.",
-        "The two leaders spoke through interpreters as Chinese Foreign Minister Wang Yi stood alongside them.",
-        "Xi gestured as he responded to Takaichi’s questions, and the leaders shook hands at the end of the conversation.",
-        "Addressing a press conference at the conclusion of the summit, Takaichi disclosed details of her exchanges with Xi.",
-        "“Yesterday, with President Xi, I first offered greetings on our reunion, and I also offered condolences over the earthquake that occurred in China,” she said, according to an English translation of her remarks in Japanese.",
-        "“This morning, before the meeting, I asked about the situation since then in the disaster response, and asked whether there was a need for support from Japan.”",
-        "“President Xi expressed thanks for the condolences and explained the current efforts in the disaster response,” she said.",
-        "Asked about the future of relations between the two Asian neighbours, Takaichi said she wanted to continue dialogue with Beijing."
+        "New Delhi: Prime Minister Narendra Modi on Wednesday paid tributes to soldiers who forced the enemy to its knees during the India-Pakistan war of 1971, saying their sacrifice and valour continue to inspire every generation of the country.",
+        "India marks Vijay Diwas on December 16 every year to commemorate its decisive victory over Pakistan in the 1971 war, which resulted in the liberation of East Pakistan and the formation of Bangladesh.",
+        "The war ended with the surrender of Pakistani forces in Dhaka.",
+        "Pakistani Eastern Command forces under Lt Gen. A.A.K. Niazi surrendered in Dhaka in one of the largest military surrenders since World War II, with roughly 90,000-93,000 prisoners of war.",
+        "In a post on X, Modi said, \"On Vijay Diwas, on behalf of all my fellow citizens, I pay my humble respects to all those valiant soldiers who forced the enemy to its knees in the 1971 war.\"",
+        "\"Their sacrifice, valour, and dedication in serving Mother India will continue to inspire every generation of our nation,\" he added.",
+        "Union Home Minister Amit Shah also paid tributes to the soldiers in a post on X.",
+        "\"Heartfelt wishes to everyone on Vijay Diwas.",
+        "On this very day in the 1971 war, our soldiers, through their courage, valour and tactical skill, shattered all the enemy's plans and forced it to its knees,\" Shah posted on X.",
+        "\"It was a victory not only for the country's sovereignty and self-respect, but also for the defence of human values.",
+        "I salute all the brave soldiers who made the ultimate sacrifice in this campaign,\" he added.",
+        "Uttar Pradesh Chief Minister Yogi Adityanath said in a social media post, \"On this very day in 1971, Pakistan's arrogance was defeated by the indomitable courage and unparalleled valour of the Indian Army.\""
       ],
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "Japanese Prime Minister Sanae Takaichi asked Chinese President Xi Jinping whether Japan could assist China’s earthquake response during a rare 90-second exchange at the G20 summit in Miami amid strained ties over Taiwan.",
-          "Miami: Japanese Prime Minister Sanae Takaichi asked Chinese President Xi Jinping whether China needed Japan’s assistance following a deadly earthquake, in a rare exchange between the two leaders amid a year-long diplomatic row over Taiwan."
+          "New Delhi: Prime Minister Narendra Modi on Wednesday paid tributes to soldiers who forced the enemy to its knees during the India-Pakistan war of 1971, saying their sacrifice and valour continue to inspire every generation of the country.",
+          "India marks Vijay Diwas on December 16 every year to commemorate its decisive victory over Pakistan in the 1971 war, which resulted in the liberation of East Pakistan and the formation of Bangladesh."
         ],
         "body": [
-          "The conversation, which lasted about 90 seconds, appeared to be the longest between the two leaders since relations deteriorated in November 2025.",
-          "It was their second interaction in as many days at the G20 Leaders’ Summit in Miami.",
-          "Takaichi, wearing a green jacket, walked up to Xi as he was speaking with German Chancellor Friedrich Merz and British Prime Minister Andy Burnham shortly before the second day’s proceedings began on Tuesday, local time.",
-          "The two leaders spoke through interpreters as Chinese Foreign Minister Wang Yi stood alongside them.",
-          "Xi gestured as he responded to Takaichi’s questions, and the leaders shook hands at the end of the conversation.",
-          "Addressing a press conference at the conclusion of the summit, Takaichi disclosed details of her exchanges with Xi.",
-          "“Yesterday, with President Xi, I first offered greetings on our reunion, and I also offered condolences over the earthquake that occurred in China,” she said, according to an English translation of her remarks in Japanese.",
-          "“This morning, before the meeting, I asked about the situation since then in the disaster response, and asked whether there was a need for support from Japan.” “President Xi expressed thanks for the condolences and explained the current efforts in the disaster response,” she said."
+          "The war ended with the surrender of Pakistani forces in Dhaka.",
+          "Pakistani Eastern Command forces under Lt Gen. A.A.K. Niazi surrendered in Dhaka in one of the largest military surrenders since World War II, with roughly 90,000-93,000 prisoners of war.",
+          "In a post on X, Modi said, \"On Vijay Diwas, on behalf of all my fellow citizens, I pay my humble respects to all those valiant soldiers who forced the enemy to its knees in the 1971 war.\" \"Their sacrifice, valour, and dedication in serving Mother India will continue to inspire every generation of our nation,\" he added.",
+          "Union Home Minister Amit Shah also paid tributes to the soldiers in a post on X. \"Heartfelt wishes to everyone on Vijay Diwas.",
+          "On this very day in the 1971 war, our soldiers, through their courage, valour and tactical skill, shattered all the enemy's plans and forced it to its knees,\" Shah posted on X. \"It was a victory not only for the country's sovereignty and self-respect, but also for the defence of human values.",
+          "I salute all the brave soldiers who made the ultimate sacrifice in this campaign,\" he added.",
+          "Uttar Pradesh Chief Minister Yogi Adityanath said in a social media post, \"On this very day in 1971, Pakistan's arrogance was defeated by the indomitable courage and unparalleled valour of the Indian Army.\"",
+          "Prime Minister Narendra Modi, Union Home Minister Amit Shah and Uttar Pradesh Chief Minister Yogi Adityanath paid tributes to soldiers who fought in the 1971 India-Pakistan war on Vijay Diwas."
         ],
         "bullets": [
           {
             "icon": "📍",
             "label": "Location",
-            "text": "Miami"
+            "text": "Dhaka"
           }
         ],
         "sentences": [
           {
-            "text": "“Yesterday, with President Xi, I first offered greetings on our reunion, and I also offered condolences over the earthquake that occurred in China,” she said, according to an English translation of her remarks in Japanese.",
+            "text": "New Delhi: Prime Minister Narendra Modi on Wednesday paid tributes to soldiers who forced the enemy to its knees during the India-Pakistan war of 1971, saying their sacrifice and valour continue to inspire every generation of the country.",
             "source": "Telangana Today",
-            "item_id": "252358dccb1415a598108912:article",
+            "item_id": "a4d56139ff18a12c7a3bbdd6:article",
             "composed": false
           },
           {
-            "text": "The conversation, which lasted about 90 seconds, appeared to be the longest between the two leaders since relations deteriorated in November 2025.",
+            "text": "India marks Vijay Diwas on December 16 every year to commemorate its decisive victory over Pakistan in the 1971 war, which resulted in the liberation of East Pakistan and the formation of Bangladesh.",
             "source": "Telangana Today",
-            "item_id": "252358dccb1415a598108912:article",
+            "item_id": "a4d56139ff18a12c7a3bbdd6:article",
             "composed": false
           },
           {
-            "text": "Japanese Prime Minister Sanae Takaichi asked Chinese President Xi Jinping whether Japan could assist China’s earthquake response during a rare 90-second exchange at the G20 summit in Miami amid strained ties over Taiwan.",
+            "text": "The war ended with the surrender of Pakistani forces in Dhaka.",
             "source": "Telangana Today",
-            "item_id": "252358dccb1415a598108912:article",
-            "composed": false
-          },
-          {
-            "text": "Takaichi, wearing a green jacket, walked up to Xi as he was speaking with German Chancellor Friedrich Merz and British Prime Minister Andy Burnham shortly before the second day’s proceedings began on Tuesday, local time.",
-            "source": "Telangana Today",
-            "item_id": "252358dccb1415a598108912:article",
+            "item_id": "a4d56139ff18a12c7a3bbdd6:article",
             "composed": false
           }
         ],
         "source": "Telangana Today",
         "corroborating": [],
-        "url": "https://telanganatoday.com/xi-takaichi-break-the-ice-at-miami-g20"
+        "url": "https://telanganatoday.com/pm-modi-others-pay-vijay-diwas-tributes"
       },
       "group_size": 1,
       "label": "📰 NEWS",
@@ -529,7 +529,7 @@
         "event term: 'gdp' in title weight 38",
         "event term: 'gdp' in summary weight 22.8",
         "scale: national scope",
-        "recency: breaking (1.4h ago) +8",
+        "recency: breaking (1.6h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 38, stack 45, score 45 -> HIGH"
@@ -623,7 +623,7 @@
         "event term: 'tariffs' in title weight 40",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (3.0h ago) +4",
+        "recency: fresh (3.2h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -734,7 +734,7 @@
         "event term: 'tariff' in title weight 40",
         "event term: 'tariff' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (3.7h ago) +4",
+        "recency: fresh (3.8h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -811,6 +811,119 @@
       "enrichment": "article"
     },
     {
+      "event_id": "89f624f1374d6bf94446c87f",
+      "story_id": "89f624f1374d6bf94446c87f",
+      "headline": "Supreme Court Declines Urgent Listing Of Sukesh Chandrashekhar's Plea To Stall Release Of Netflix Documentary",
+      "title": "Supreme Court Declines Urgent Listing Of Sukesh Chandrashekhar's Plea To Stall Release Of Netflix Documentary",
+      "summary": "",
+      "url": "https://www.livelaw.in/top-stories/supreme-court-declines-urgent-listing-of-sukesh-chandrashekhars-plea-to-stall-release-of-netflix-documentary-562776",
+      "source": "LiveLaw",
+      "primary_source": false,
+      "tier": 3,
+      "category": "courts-law",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 60.0,
+      "priority_score": 44.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-16T05:54:30+00:00",
+      "published_at": "2026-12-16T05:54:30+00:00",
+      "effective_at": "2026-12-16T05:54:30+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "live-law": {
+          "kind": "independent",
+          "source_ids": [
+            "live-law"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.1 >= 1.1",
+        "category: courts-law (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (live-law) +1",
+        "source: specialist (live-law) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'supreme court' in title weight 44",
+        "scale: national scope",
+        "recency: breaking (0.1h ago) +8",
+        "category: courts-law (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 44, stack 30.4, score 44 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "article_sentences": [
+        "Alleged conman Sukesh Chandrashekhar has approached the Supreme Court seeking to stall the release of a Netflix documentary based on his life, scheduled to premiere on December 18.",
+        "After the Delhi High Court refused to stay the release of the documentary \"Love, Scam aur Dhokha: The Sukesh Chandrashekhar Story\", he filed a Special Leave Petition in the Supreme Court.",
+        "Though the matter was mentioned for urgent listing on Wednesday (December 16), Chief Justice of India Surya Kant declined the request, saying there was no urgency.",
+        "The counsel argued that the documentary would prejudice his ongoing trial under the Maharashtra Control of Organised Crime Act (MCOCA) and also violate statutory safeguards under of Section 74(2) of the Juvenile Justice Act, as his childhood is also depicted in the documentary as discernible from the teaser.",
+        "\"There seems to be no urgency,\" CJI Surya Kant remarked, declining the request for an urgent listing.",
+        "The counsel further argued that the documentary featured interviews with investigating officers who had not yet been examined as witnesses in the ongoing trial.",
+        "\"My entire reputation and the entire trial are at stake because this is a MCOCA trial,\" the counsel submitted.",
+        "However, the CJI was not persuaded to grant an urgent listing.",
+        "The High Court, by its judgment dated December 15, had disposed of Chandrashekhar's petition, observing that he could avail himself of the grievance redressal mechanism under the Information Technology Act.",
+        "The Court directed the concerned authority to consider and decide his grievance by December 17, one day before the documentary's scheduled premiere."
+      ],
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "Alleged conman Sukesh Chandrashekhar has approached the Supreme Court seeking to stall the release of a Netflix documentary based on his life, scheduled to premiere on December 18.",
+          "After the Delhi High Court refused to stay the release of the documentary \"Love, Scam aur Dhokha: The Sukesh Chandrashekhar Story\", he filed a Special Leave Petition in the Supreme Court."
+        ],
+        "body": [
+          "Though the matter was mentioned for urgent listing on Wednesday (December 16), Chief Justice of India Surya Kant declined the request, saying there was no urgency.",
+          "The counsel argued that the documentary would prejudice his ongoing trial under the Maharashtra Control of Organised Crime Act (MCOCA) and also violate statutory safeguards under of Section 74(2) of the Juvenile Justice Act, as his childhood is also depicted in the documentary as discernible from the teaser.",
+          "\"There seems to be no urgency,\" CJI Surya Kant remarked, declining the request for an urgent listing.",
+          "The counsel further argued that the documentary featured interviews with investigating officers who had not yet been examined as witnesses in the ongoing trial.",
+          "\"My entire reputation and the entire trial are at stake because this is a MCOCA trial,\" the counsel submitted.",
+          "However, the CJI was not persuaded to grant an urgent listing.",
+          "The High Court, by its judgment dated December 15, had disposed of Chandrashekhar's petition, observing that he could avail himself of the grievance redressal mechanism under the Information Technology Act.",
+          "The Court directed the concerned authority to consider and decide his grievance by December 17, one day before the documentary's scheduled premiere."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "Alleged conman Sukesh Chandrashekhar has approached the Supreme Court seeking to stall the release of a Netflix documentary based on his life, scheduled to premiere on December 18.",
+            "source": "LiveLaw",
+            "item_id": "89f624f1374d6bf94446c87f:article",
+            "composed": false
+          },
+          {
+            "text": "Though the matter was mentioned for urgent listing on Wednesday (December 16), Chief Justice of India Surya Kant declined the request, saying there was no urgency.",
+            "source": "LiveLaw",
+            "item_id": "89f624f1374d6bf94446c87f:article",
+            "composed": false
+          },
+          {
+            "text": "The High Court, by its judgment dated December 15, had disposed of Chandrashekhar's petition, observing that he could avail himself of the grievance redressal mechanism under the Information Technology Act.",
+            "source": "LiveLaw",
+            "item_id": "89f624f1374d6bf94446c87f:article",
+            "composed": false
+          },
+          {
+            "text": "The Court directed the concerned authority to consider and decide his grievance by December 17, one day before the documentary's scheduled premiere.",
+            "source": "LiveLaw",
+            "item_id": "89f624f1374d6bf94446c87f:article",
+            "composed": false
+          }
+        ],
+        "source": "LiveLaw",
+        "corroborating": [],
+        "url": "https://www.livelaw.in/top-stories/supreme-court-declines-urgent-listing-of-sukesh-chandrashekhars-plea-to-stall-release-of-netflix-documentary-562776"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
+      "enrichment": "article"
+    },
+    {
       "event_id": "233c8f3cd14e54c52e0118e3",
       "story_id": "233c8f3cd14e54c52e0118e3",
       "headline": "India-US interim trade deal: Legal review, Cabinet approval next; no signing timeline yet",
@@ -854,7 +967,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'cabinet approval' in title weight 42",
         "scale: national scope",
-        "recency: breaking (1.9h ago) +8",
+        "recency: breaking (2.1h ago) +8",
         "category: international-affairs (importance 1.1) +2.4",
         "geo: national",
         "dominant event 42, stack 30.4, score 42 -> HIGH"
@@ -976,7 +1089,7 @@
         "corroboration: single independent source -> medium confidence",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: breaking (0.4h ago) +8",
+        "recency: breaking (0.6h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 0, stack 40, score 40 -> HIGH"
@@ -1066,7 +1179,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariffs' in title weight 40",
         "scale: national scope",
-        "recency: breaking (1.1h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 27.6, score 40 -> HIGH"
