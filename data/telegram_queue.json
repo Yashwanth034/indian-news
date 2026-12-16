@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T09:52:11.225558+00:00",
-  "count": 17,
+  "generated_at": "2026-12-16T10:02:59.801284+00:00",
+  "count": 18,
   "stories": [
     {
       "event_id": "abad58a19d85909ee730747e",
@@ -61,7 +61,7 @@
         "event term: 'war' in title weight 82",
         "event term: 'war' in summary weight 49.2",
         "scale: national scope",
-        "recency: fresh (4.9h ago) +4",
+        "recency: fresh (5.1h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -183,7 +183,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in title weight 82",
         "scale: national scope",
-        "recency: fresh (5.1h ago) +4",
+        "recency: fresh (5.2h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 82, stack 24.8, score 82 -> IMMEDIATE"
@@ -257,6 +257,117 @@
       "enrichment": "article"
     },
     {
+      "event_id": "5c1c2c9128cc8ea8bf2e28e6",
+      "story_id": "5c1c2c9128cc8ea8bf2e28e6",
+      "headline": "India’s inflation hits 6.17%: Why are prices still rising? | The Hindu Editorial",
+      "title": "India’s inflation hits 6.17%: Why are prices still rising? | The Hindu Editorial",
+      "summary": "India’s retail inflation rose to 6.17% in November from 6.09% in October, remaining above the Reserve Bank of India’s 6% upper tolerance limit for the second consecutive month. Food inflation climbed to 9.04%, driven by sharp increases in onion, garlic and sugar prices. Rural households have been particularly affected, with inflation remaining higher in rural areas than in urban centres. Meanwhile, wholesale inflation moderated to 11.92%, and global crude oil prices declined by around 22%. However, rising import costs, a widening trade deficit and price increases announced by automakers continue to pose challenges. Why are consumer prices still rising despite falling crude oil prices and a stronger rupee? And can the RBI bring inflation back below its tolerance limit?",
+      "url": "https://www.thehindu.com/videos/indias-inflation-hits-617-why-are-prices-still-rising-the-hindu-editorial/article71822048.ece",
+      "source": "The Hindu",
+      "primary_source": false,
+      "tier": 2,
+      "category": "economy-finance",
+      "secondary_categories": [
+        "business-industry",
+        "agriculture-rural"
+      ],
+      "confidence": "high",
+      "score": 100.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-14T17:32:06+00:00",
+      "published_at": "2026-12-16T09:58:08+00:00",
+      "effective_at": "2026-12-16T09:58:08+00:00",
+      "independent_source_groups": 3,
+      "source_groups": {
+        "forbes-india": {
+          "kind": "independent",
+          "source_ids": [
+            "forbes-india"
+          ],
+          "count": 1
+        },
+        "indiatimes": {
+          "kind": "independent",
+          "source_ids": [
+            "economic-times"
+          ],
+          "count": 1
+        },
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "businessline",
+            "the-hindu"
+          ],
+          "count": 2
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: corroborated by 3 independent sources",
+        "major: category importance 1.2 >= 1.2",
+        "category: economy-finance (importance 1.2, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (the-hindu) +2",
+        "source: event has 4 copies, primary source counted once",
+        "corroboration: 3 independent source groups -> high confidence",
+        "event term: 'inflation' in title weight 36",
+        "event term: 'inflation' in summary weight 21.6",
+        "scale: national scope",
+        "recency: 40.5h old, no boost",
+        "category: economy-finance (importance 1.2) +3.6",
+        "geo: national",
+        "dominant event 36, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "India’s retail inflation rose to 6.17% in November from 6.09% in October, remaining above the Reserve Bank of India’s 6% upper tolerance limit for the second consecutive month.",
+          "Food inflation climbed to 9.04%, driven by sharp increases in onion, garlic and sugar prices."
+        ],
+        "body": [
+          "Rural households have been particularly affected, with inflation remaining higher in rural areas than in urban centres.",
+          "However, rising import costs, a widening trade deficit and price increases announced by automakers continue to pose challenges.",
+          "Why are consumer prices still rising despite falling crude oil prices and a stronger rupee?",
+          "And can the RBI bring inflation back below its tolerance limit?"
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "November"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "India’s retail inflation rose to 6.17% in November from 6.09% in October, remaining above the Reserve Bank of India’s 6% upper tolerance limit for the second consecutive month.",
+            "source": "The Hindu",
+            "item_id": "5c1c2c9128cc8ea8bf2e28e6",
+            "composed": false
+          },
+          {
+            "text": "Food inflation climbed to 9.04%, driven by sharp increases in onion, garlic and sugar prices.",
+            "source": "The Hindu",
+            "item_id": "5c1c2c9128cc8ea8bf2e28e6",
+            "composed": false
+          }
+        ],
+        "source": "The Hindu",
+        "corroborating": [],
+        "url": "https://www.thehindu.com/videos/indias-inflation-hits-617-why-are-prices-still-rising-the-hindu-editorial/article71822048.ece"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
+      "enrichment": "rss"
+    },
+    {
       "event_id": "cf882999436cf80127e89956",
       "story_id": "cf882999436cf80127e89956",
       "headline": "FD rates rise after RBI repo rate hike: SBI, HDFC Bank, AU SFB, BoB revise rates; should you lock in?",
@@ -299,7 +410,7 @@
         "event term: 'repo rate' in title weight 42",
         "event term: 'repo rate' in summary weight 25.2",
         "scale: national scope",
-        "recency: breaking (0.3h ago) +8",
+        "recency: breaking (0.5h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -385,7 +496,7 @@
         "event term: 'national security' in summary weight 42",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (0.5h ago) +8",
+        "recency: breaking (0.6h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -500,7 +611,7 @@
         "event term: 'final' in summary weight 6",
         "event term: 'chief justice' in summary weight 25.2",
         "scale: state scope (delhi)",
-        "recency: breaking (1.3h ago) +8",
+        "recency: breaking (1.5h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 34.8, stack 45, score 45 -> HIGH"
@@ -606,7 +717,7 @@
         "event term: 'supreme court' in summary weight 26.4",
         "event term: 'chief justice' in summary weight 25.2",
         "scale: state scope (west bengal)",
-        "recency: breaking (2.0h ago) +8",
+        "recency: breaking (2.2h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 26.4, stack 45, score 45 -> HIGH"
@@ -718,7 +829,7 @@
         "event term: 'ceasefire' in summary weight 24",
         "event term: 'tariff' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (2.2h ago) +8",
+        "recency: breaking (2.4h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -830,7 +941,7 @@
         "event term: 'tariff' in summary weight 24",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (2.9h ago) +8",
+        "recency: fresh (3.1h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -975,7 +1086,7 @@
         "event term: 'drought' in title weight 36",
         "event term: 'drought' in summary weight 21.6",
         "scale: state scope (maharashtra)",
-        "recency: fresh (4.1h ago) +4",
+        "recency: fresh (4.3h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -1095,7 +1206,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (0.3h ago) +8",
+        "recency: breaking (0.5h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1197,7 +1308,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (1.7h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1314,7 +1425,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (2.4h ago) +8",
+        "recency: breaking (2.6h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1429,7 +1540,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (3.4h ago) +4",
+        "recency: fresh (3.6h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1550,7 +1661,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (4.0h ago) +4",
+        "recency: fresh (4.1h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1664,7 +1775,7 @@
         "event term: 'ipl' in summary weight 8.4",
         "scale: national scope",
         "scale: multi-state (3 states)",
-        "recency: breaking (2.3h ago) +8",
+        "recency: breaking (2.5h ago) +8",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 14, stack 42.4, score 42.4 -> HIGH"
@@ -1744,7 +1855,7 @@
         "event term: 'supreme court' in summary weight 26.4",
         "event term: 'appointed' in summary weight 21.6",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (1.7h ago) +8",
+        "recency: breaking (1.9h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 26.4, stack 41, score 41 -> HIGH"
@@ -1858,7 +1969,7 @@
         "corroboration: 2 independent source groups -> high confidence",
         "event term: 'tariff' in title weight 40",
         "scale: national scope",
-        "recency: fresh (3.1h ago) +4",
+        "recency: fresh (3.3h ago) +4",
         "category: business-industry (importance 1) +1.2",
         "geo: national",
         "dominant event 40, stack 31.2, score 40 -> HIGH"
