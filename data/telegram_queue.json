@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T03:42:25.172499+00:00",
-  "count": 4,
+  "generated_at": "2026-12-16T03:52:43.417611+00:00",
+  "count": 3,
   "stories": [
     {
       "event_id": "6cafafad3a916d8be5603868",
@@ -50,7 +50,7 @@
         "event term: 'election' in title weight 58",
         "event term: 'election' in summary weight 34.8",
         "scale: national scope",
-        "recency: breaking (0.3h ago) +8",
+        "recency: breaking (0.4h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 58, stack 45, score 58 -> HIGH"
@@ -167,7 +167,7 @@
         "event term: 'tariffs' in title weight 40",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (0.9h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -235,34 +235,33 @@
       "enrichment": "article"
     },
     {
-      "event_id": "1d9ea1be6bcc5e32d033d09b",
-      "story_id": "1d9ea1be6bcc5e32d033d09b",
-      "headline": "Trump says India to buy most of its coal from US, cut tariffs after interim trade pact",
-      "title": "Trump says India to buy most of its coal from US, cut tariffs after interim trade pact",
-      "summary": "Trump said India would buy nearly all its coal from America under the interim trade agreement. He also said New Delhi would reduce tariffs and purchase at least $500 billion in US products. India's commerce minister said the proposed purchases expressed intent, with actual procurement depending on commercial terms and availability. Both countries announced completion of negotiations on the agreement's first phase during the G20 summit in Miami.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/trump-says-india-to-buy-most-of-its-coal-from-us-cut-down-tariffs-after-interim-trade-pact/articleshow/136774348.cms",
-      "source": "Times of India",
+      "event_id": "7b4c3021ddaf113af7a2d399",
+      "story_id": "7b4c3021ddaf113af7a2d399",
+      "headline": "India’s current account deficit may hit 1.7% of GDP in FY27; lower oil prices offer relief",
+      "title": "India’s current account deficit may hit 1.7% of GDP in FY27; lower oil prices offer relief",
+      "summary": "Rising imports and a weakening services surplus are putting pressure on India’s external balance, even as foreign investment inflows offer support.",
+      "url": "https://www.thehindubusinessline.com/economy/indias-current-account-deficit-may-hit-17-of-gdp-in-fy27-lower-oil-prices-offer-relief/article71820856.ece",
+      "source": "The Hindu BusinessLine",
       "primary_source": false,
-      "tier": 2,
+      "tier": 3,
       "category": "economy-finance",
       "secondary_categories": [
-        "energy-environment",
         "business-industry"
       ],
       "confidence": "medium",
-      "score": 100.0,
-      "priority_score": 45.0,
+      "score": 67.0,
+      "priority_score": 38.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-16T00:32:46+00:00",
-      "published_at": "2026-12-16T00:32:46+00:00",
-      "effective_at": "2026-12-16T00:32:46+00:00",
+      "event_time": "2026-12-16T03:37:32+00:00",
+      "published_at": "2026-12-16T03:37:32+00:00",
+      "effective_at": "2026-12-16T03:37:32+00:00",
       "independent_source_groups": 1,
       "source_groups": {
-        "indiatimes": {
+        "thehindu": {
           "kind": "independent",
           "source_ids": [
-            "times-of-india"
+            "businessline"
           ],
           "count": 1
         }
@@ -274,182 +273,85 @@
         "major: category importance 1.2 >= 1.2",
         "category: economy-finance (importance 1.2, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (times-of-india) +2",
+        "source: tier 3 (businessline) +1",
+        "source: specialist (businessline) +5",
         "corroboration: single independent source -> medium confidence",
-        "event term: 'tariffs' in title weight 40",
-        "event term: 'tariffs' in summary weight 24",
+        "event term: 'gdp' in title weight 38",
         "scale: national scope",
-        "recency: fresh (3.2h ago) +4",
+        "recency: breaking (0.3h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
-        "dominant event 40, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": "delhi",
-      "national_significance": true,
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "Trump said India would buy nearly all its coal from America under the interim trade agreement.",
-          "He also said New Delhi would reduce tariffs and purchase at least $500 billion in US products."
-        ],
-        "body": [
-          "India's commerce minister said the proposed purchases expressed intent, with actual procurement depending on commercial terms and availability.",
-          "Both countries announced completion of negotiations on the agreement's first phase during the G20 summit in Miami.",
-          "India US interim trade deal focuses on purchase commitments and tariff cuts."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "US"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "He also said New Delhi would reduce tariffs and purchase at least $500 billion in US products.",
-            "source": "Times of India",
-            "item_id": "1d9ea1be6bcc5e32d033d09b",
-            "composed": false
-          },
-          {
-            "text": "Both countries announced completion of negotiations on the agreement's first phase during the G20 summit in Miami.",
-            "source": "Times of India",
-            "item_id": "1d9ea1be6bcc5e32d033d09b",
-            "composed": false
-          },
-          {
-            "text": "Trump said India would buy nearly all its coal from America under the interim trade agreement.",
-            "source": "Times of India",
-            "item_id": "1d9ea1be6bcc5e32d033d09b",
-            "composed": false
-          }
-        ],
-        "source": "Times of India",
-        "corroborating": [
-          "India Today"
-        ],
-        "url": "https://timesofindia.indiatimes.com/business/india-business/trump-says-india-to-buy-most-of-its-coal-from-us-cut-down-tariffs-after-interim-trade-pact/articleshow/136774348.cms"
-      },
-      "group_size": 2,
-      "label": "📰 NEWS",
-      "enrichment": "rss"
-    },
-    {
-      "event_id": "2d7ee1428f937fc16b0880c0",
-      "story_id": "2d7ee1428f937fc16b0880c0",
-      "headline": "Will hear delimitation plea, but we’re not Parliament 3rd arm: Supreme Court",
-      "title": "Will hear delimitation plea, but we’re not Parliament 3rd arm: Supreme Court",
-      "summary": "",
-      "url": "https://timesofindia.indiatimes.com/india/will-hear-delimitation-plea-but-were-not-parliament-3rd-arm-supreme-court/articleshow/136771578.cms",
-      "source": "Times of India",
-      "primary_source": false,
-      "tier": 2,
-      "category": "courts-law",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 70.0,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-15T21:47:56+00:00",
-      "published_at": "2026-12-15T21:47:56+00:00",
-      "effective_at": "2026-12-15T21:47:56+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "indiatimes": {
-          "kind": "independent",
-          "source_ids": [
-            "times-of-india"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (times-of-india) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "scale: national scope",
-        "recency: fresh (5.9h ago) +4",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 22.4, score 44 -> HIGH"
+        "dominant event 38, stack 31.6, score 38 -> HIGH"
       ],
       "geo_scope": "national",
       "state": null,
       "national_significance": true,
       "article_sentences": [
-        "NEW DELHI: Observing that it was not the third chamber of Parliament and that the role of the judiciary was limited in matters of constitutional amendments, the Supreme Court on Tuesday agreed to hear in the first week of January a petition challenging the delimitation law to the extent that it mandates a 50% increase in seats in the Lok Sabha and state assemblies to implement the one-third quota for women.",
-        "Appearing before a bench of CJI Surya Kant and Justices Joymalya Bagchi and V Mohana, senior advocate.",
-        "Vikas Singh urged the bench to list the case this week.",
-        "He questioned linking the Delimitation Act to the implementation of reservation for women in Parliament.",
-        "Singh said, “33% reservation for women is already there.",
-        "You cannot increase the number of seats when the only reasoning given is reservation.” The bench, however, said it was not possible to list the case this week and that it could be taken up after the winter break.",
-        "“We will list it in the opening week of Jan,” the CJI said.",
-        "Quota possible within Parliament’s existing strength: Petitioner.",
-        "The court was hearing a petition filed by lawyer Priyanka Dwivedi seeking that Section 10 of the Delimitation Act, 2026, which provides for a 50% increase in the number of seats in the Lok Sabha and assemblies, be declared unconstitutional and void, being consequential upon and giving effect to the impugned increase in seats.",
-        "“Reservation can be implemented within the existing strength.",
-        "The enlargement does not advance the date of its taking effect, which Article 334A(4) and Section 11(5) postpone to the next general election in any event.",
-        "The Union’s own explanation was that it protects existing seats."
+        "India’s current account deficit (CAD) could rise to 1.7 per cent of GDP in FY27, but may improve in the coming quarters if crude oil prices remain lower, according to reports by ICICI Bank, Emkay Research and Union Bank of India.",
+        "While all three research teams have placed the FY27 CAD estimate around 1.7 per cent of GDP, Emkay Research sees scope for the deficit to narrow to 1.4 per cent if average Brent crude prices settle at USD 90 per barrel.",
+        "“We maintain FY27E CAD/GDP at 1.7%, but note downside potential if oil prices remain lower, with CAD/GDP dipping to 1.4% at $90/bbl average Brent,” Emkay Research said.",
+        "Union Bank of India (UBI) has estimated the CAD at around 1.7 per cent of GDP, provided crude oil prices remain in the range of USD 90-92 per barrel for the rest of FY27.",
+        "It cautioned that every USD 10 per barrel movement in crude prices could affect India’s annual current account balance by nearly USD 15 billion.",
+        "ICICI Bank expects the current account deficit to increase from 0.9 per cent of GDP in FY26 to 1.7 per cent in FY27, before improving in the fourth quarter of FY27 and FY28.",
+        "It attributed the expected improvement to lower oil prices and some moderation in logistics costs, which had pushed up services imports.",
+        "“Along with lower oil prices, this should bring better balance to CAD in Q4FY27 and FY28,” ICICI Bank said.",
+        "The assessments come against the backdrop of a sharp deterioration in India’s trade balance in November.",
+        "The merchandise trade deficit widened to a record USD 49.6 billion, as imports rose to USD 91.7 billion, while exports stood at around USD 42 billion.",
+        "Higher oil, gold and silver imports contributed to the widening deficit.",
+        "The oil deficit rose to around USD 21 billion, while gold imports increased sharply on festive demand."
       ],
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "NEW DELHI: Observing that it was not the third chamber of Parliament and that the role of the judiciary was limited in matters of constitutional amendments, the Supreme Court on Tuesday agreed to hear in the first week of January a petition challenging the delimitation law to the extent that it mandates a 50% increase in seats in the Lok Sabha and state assemblies to implement the one-third quota for women.",
-          "Appearing before a bench of CJI Surya Kant and Justices Joymalya Bagchi and V Mohana, senior advocate."
+          "India’s current account deficit (CAD) could rise to 1.7 per cent of GDP in FY27, but may improve in the coming quarters if crude oil prices remain lower, according to reports by ICICI Bank, Emkay Research and Union Bank of India.",
+          "While all three research teams have placed the FY27 CAD estimate around 1.7 per cent of GDP, Emkay Research sees scope for the deficit to narrow to 1.4 per cent if average Brent crude prices settle at USD 90 per barrel."
         ],
         "body": [
-          "Vikas Singh urged the bench to list the case this week.",
-          "He questioned linking the Delimitation Act to the implementation of reservation for women in Parliament.",
-          "Singh said, “33% reservation for women is already there.",
-          "You cannot increase the number of seats when the only reasoning given is reservation.” The bench, however, said it was not possible to list the case this week and that it could be taken up after the winter break.",
-          "“We will list it in the opening week of Jan,” the CJI said.",
-          "Quota possible within Parliament’s existing strength: Petitioner.",
-          "The court was hearing a petition filed by lawyer Priyanka Dwivedi seeking that Section 10 of the Delimitation Act, 2026, which provides for a 50% increase in the number of seats in the Lok Sabha and assemblies, be declared unconstitutional and void, being consequential upon and giving effect to the impugned increase in seats.",
-          "“Reservation can be implemented within the existing strength."
+          "“We maintain FY27E CAD/GDP at 1.7%, but note downside potential if oil prices remain lower, with CAD/GDP dipping to 1.4% at $90/bbl average Brent,” Emkay Research said.",
+          "Union Bank of India (UBI) has estimated the CAD at around 1.7 per cent of GDP, provided crude oil prices remain in the range of USD 90-92 per barrel for the rest of FY27.",
+          "It cautioned that every USD 10 per barrel movement in crude prices could affect India’s annual current account balance by nearly USD 15 billion.",
+          "ICICI Bank expects the current account deficit to increase from 0.9 per cent of GDP in FY26 to 1.7 per cent in FY27, before improving in the fourth quarter of FY27 and FY28.",
+          "It attributed the expected improvement to lower oil prices and some moderation in logistics costs, which had pushed up services imports.",
+          "“Along with lower oil prices, this should bring better balance to CAD in Q4FY27 and FY28,” ICICI Bank said.",
+          "The assessments come against the backdrop of a sharp deterioration in India’s trade balance in November.",
+          "The merchandise trade deficit widened to a record USD 49.6 billion, as imports rose to USD 91.7 billion, while exports stood at around USD 42 billion."
         ],
         "bullets": [
           {
             "icon": "📍",
             "label": "Location",
-            "text": "Parliament"
+            "text": "FY"
           }
         ],
         "sentences": [
           {
-            "text": "NEW DELHI: Observing that it was not the third chamber of Parliament and that the role of the judiciary was limited in matters of constitutional amendments, the Supreme Court on Tuesday agreed to hear in the first week of January a petition challenging the delimitation law to the extent that it mandates a 50% increase in seats in the Lok Sabha and state assemblies to implement the one-third quota for women.",
-            "source": "Times of India",
-            "item_id": "2d7ee1428f937fc16b0880c0:article",
+            "text": "India’s current account deficit (CAD) could rise to 1.7 per cent of GDP in FY27, but may improve in the coming quarters if crude oil prices remain lower, according to reports by ICICI Bank, Emkay Research and Union Bank of India.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "7b4c3021ddaf113af7a2d399:article",
             "composed": false
           },
           {
-            "text": "He questioned linking the Delimitation Act to the implementation of reservation for women in Parliament.",
-            "source": "Times of India",
-            "item_id": "2d7ee1428f937fc16b0880c0:article",
+            "text": "The assessments come against the backdrop of a sharp deterioration in India’s trade balance in November.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "7b4c3021ddaf113af7a2d399:article",
             "composed": false
           },
           {
-            "text": "The court was hearing a petition filed by lawyer Priyanka Dwivedi seeking that Section 10 of the Delimitation Act, 2026, which provides for a 50% increase in the number of seats in the Lok Sabha and assemblies, be declared unconstitutional and void, being consequential upon and giving effect to the impugned increase in seats.",
-            "source": "Times of India",
-            "item_id": "2d7ee1428f937fc16b0880c0:article",
+            "text": "While all three research teams have placed the FY27 CAD estimate around 1.7 per cent of GDP, Emkay Research sees scope for the deficit to narrow to 1.4 per cent if average Brent crude prices settle at USD 90 per barrel.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "7b4c3021ddaf113af7a2d399:article",
             "composed": false
           },
           {
-            "text": "Singh said, “33% reservation for women is already there.",
-            "source": "Times of India",
-            "item_id": "2d7ee1428f937fc16b0880c0:article",
+            "text": "ICICI Bank expects the current account deficit to increase from 0.9 per cent of GDP in FY26 to 1.7 per cent in FY27, before improving in the fourth quarter of FY27 and FY28.",
+            "source": "The Hindu BusinessLine",
+            "item_id": "7b4c3021ddaf113af7a2d399:article",
             "composed": false
           }
         ],
-        "source": "Times of India",
+        "source": "The Hindu BusinessLine",
         "corroborating": [],
-        "url": "https://timesofindia.indiatimes.com/india/will-hear-delimitation-plea-but-were-not-parliament-3rd-arm-supreme-court/articleshow/136771578.cms"
+        "url": "https://www.thehindubusinessline.com/economy/indias-current-account-deficit-may-hit-17-of-gdp-in-fy27-lower-oil-prices-offer-relief/article71820856.ece"
       },
       "group_size": 1,
       "label": "📰 NEWS",
