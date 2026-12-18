@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T04:12:14.268454+00:00",
-  "count": 5,
+  "generated_at": "2026-12-18T04:22:11.039146+00:00",
+  "count": 6,
   "stories": [
     {
       "event_id": "c7361d558669b7fb91d9046e",
@@ -47,7 +47,7 @@
         "event term: 'earthquake' in title weight 82",
         "event term: 'earthquake' in summary weight 49.2",
         "scale: state scope (ladakh)",
-        "recency: breaking (1.1h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -169,7 +169,7 @@
         "event term: 'customs duty' in summary weight 24",
         "scale: state scope (jammu and kashmir)",
         "scale: 1 people-affected figures",
-        "recency: breaking (1.3h ago) +8",
+        "recency: breaking (1.5h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national significance (local/state event)",
         "dominant event 38.4, stack 45, score 45 -> HIGH"
@@ -300,7 +300,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (2.1h ago) +8",
+        "recency: breaking (2.2h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 26.4, stack 45, score 45 -> HIGH"
@@ -357,6 +357,122 @@
       "enrichment": "rss"
     },
     {
+      "event_id": "3ea703bd36340dd2be3051b2",
+      "story_id": "3ea703bd36340dd2be3051b2",
+      "headline": "India-US trade deal: Trump claims zero tariffs, $600 billion in purchases",
+      "title": "India-US trade deal: Trump claims zero tariffs, $600 billion in purchases",
+      "summary": "",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/great-deals-trump-says-india-agreed-to-zero-tariffs-600-billion-us-purchases-after-trade-talks/articleshow/136839071.cms",
+      "source": "Times of India",
+      "primary_source": false,
+      "tier": 2,
+      "category": "economy-finance",
+      "secondary_categories": [
+        "international-affairs"
+      ],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 40.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-18T04:12:05+00:00",
+      "published_at": "2026-12-18T04:12:05+00:00",
+      "effective_at": "2026-12-18T04:12:05+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "indiatimes": {
+          "kind": "independent",
+          "source_ids": [
+            "times-of-india"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.2 >= 1.2",
+        "category: economy-finance (importance 1.2, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (times-of-india) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'tariffs' in title weight 40",
+        "scale: national scope",
+        "recency: breaking (0.2h ago) +8",
+        "category: economy-finance (importance 1.2) +3.6",
+        "geo: national",
+        "dominant event 40, stack 27.6, score 40 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "article_sentences": [
+        "Speaking at the America Business Forum, hosted by former Fox News anchor Maria Bartiromo, on Thursday, Trump cited India as an example of what he described as the progress of his administration's trade agenda.",
+        "“We made numerous deals; a lot of deals are in the wings, great deals,” he said.",
+        "Claiming that India had agreed to remove tariffs on American exports after he insisted on the condition during negotiations, Trump said, “As an example, India, there'll be no tariffs.",
+        "They charged us tremendous tariffs.",
+        "I told them we're not going to make a deal unless—and they agreed, and there are no tariffs.",
+        "You do business in India, there's no more tariffs.”",
+        "He also referred to Vietnam, saying, “Same thing with Vietnam.”",
+        "Trump then made a claim about India's proposed purchases from the US, putting the figure at $600 billion.",
+        "“And India, by the way, is going to spend 600 billion dollars in the United States.",
+        "600 billion.",
+        "So think about that,” he said.",
+        "The remarks come after India and the US substantially concluded negotiations on an interim trade agreement this week."
+      ],
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "Speaking at the America Business Forum, hosted by former Fox News anchor Maria Bartiromo, on Thursday, Trump cited India as an example of what he described as the progress of his administration's trade agenda.",
+          "“We made numerous deals; a lot of deals are in the wings, great deals,” he said."
+        ],
+        "body": [
+          "Claiming that India had agreed to remove tariffs on American exports after he insisted on the condition during negotiations, Trump said, “As an example, India, there'll be no tariffs.",
+          "They charged us tremendous tariffs.",
+          "I told them we're not going to make a deal unless—and they agreed, and there are no tariffs.",
+          "You do business in India, there's no more tariffs.” He also referred to Vietnam, saying, “Same thing with Vietnam.” Trump then made a claim about India's proposed purchases from the US, putting the figure at $600 billion.",
+          "“And India, by the way, is going to spend 600 billion dollars in the United States.",
+          "600 billion.",
+          "So think about that,” he said.",
+          "The remarks come after India and the US substantially concluded negotiations on an interim trade agreement this week."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "India"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Speaking at the America Business Forum, hosted by former Fox News anchor Maria Bartiromo, on Thursday, Trump cited India as an example of what he described as the progress of his administration's trade agenda.",
+            "source": "Times of India",
+            "item_id": "3ea703bd36340dd2be3051b2:article",
+            "composed": false
+          },
+          {
+            "text": "You do business in India, there's no more tariffs.”",
+            "source": "Times of India",
+            "item_id": "3ea703bd36340dd2be3051b2:article",
+            "composed": false
+          },
+          {
+            "text": "Trump then made a claim about India's proposed purchases from the US, putting the figure at $600 billion.",
+            "source": "Times of India",
+            "item_id": "3ea703bd36340dd2be3051b2:article",
+            "composed": false
+          }
+        ],
+        "source": "Times of India",
+        "corroborating": [],
+        "url": "https://timesofindia.indiatimes.com/business/india-business/great-deals-trump-says-india-agreed-to-zero-tariffs-600-billion-us-purchases-after-trade-talks/articleshow/136839071.cms"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
+      "enrichment": "article"
+    },
+    {
       "event_id": "6800c846691dfee5f319ef13",
       "story_id": "6800c846691dfee5f319ef13",
       "headline": "Centre sanctions Rs 43.62 cr for 236 new EV charging stations across Keralam",
@@ -397,7 +513,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'sanctions' in title weight 40",
         "scale: national scope",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.4h ago) +8",
         "category: international-affairs (importance 1.1) +2.4",
         "geo: national",
         "dominant event 40, stack 26.4, score 40 -> HIGH"
@@ -419,7 +535,7 @@
         "(Except for the headline, this story has not been edited by Mathrubhumi and is published from a syndicated feed.)",
         "Disclaimer: Kindly avoid objectionable, derogatory, unlawful and lewd comments, while responding to reports."
       ],
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "Thiruvananthapuram: The Union Ministry of Heavy Industries has sanctioned Rs 43.62 crore to the KSEB for setting up 236 new electric vehicles charging stations at 190 locations across the state under the second phase of the PM E-DRIVE scheme, officials said on Friday.",
@@ -473,7 +589,7 @@
         "url": "https://english.mathrubhumi.com/news/kerala/kseb-gets-funds-for-ev-charging-stations-kerala-ptia446w16t"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
       "enrichment": "article"
     },
     {
@@ -528,7 +644,7 @@
         "corroboration: 2 independent source groups -> high confidence",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (1.4h ago) +8",
+        "recency: breaking (1.6h ago) +8",
         "category: health (importance 1.1) +2.4",
         "geo: national",
         "dominant event 0, stack 38.4, score 38.4 -> HIGH"
