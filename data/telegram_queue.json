@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:32:50.829913+00:00",
+  "generated_at": "2026-12-19T18:42:21.903990+00:00",
   "count": 5,
   "stories": [
     {
@@ -48,7 +48,7 @@
         "event term: 'loc' in title weight 62",
         "event term: 'loc' in summary weight 37.2",
         "scale: national scope",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.4h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 62, stack 45, score 62 -> URGENT"
@@ -56,7 +56,7 @@
       "geo_scope": "national",
       "state": "jammu and kashmir",
       "national_significance": true,
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "Srinagar, Dec 19: How a rare Markhor ended up in a populated village near the Line of Control (LoC) in north Kashmir’s Uri remains a mystery, with locals claiming the injured wild goat crossed from Pakistan-occupied Kashmir (PoK) through Hajipeer Nala, while wildlife officials say the heavily fortified border fence makes such a crossing highly unlikely.",
@@ -139,7 +139,7 @@
         "url": "https://www.greaterkashmir.com/kashmir/markhor-rescue-near-loc-leaves-its-origins-shrouded-in-mystery-12929126"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
       "enrichment": "rss"
     },
     {
@@ -189,7 +189,7 @@
         "event term: 'election' in summary weight 34.8",
         "event term: 'verdict' in summary weight 13.2",
         "scale: national scope",
-        "recency: breaking (2.6h ago) +8",
+        "recency: breaking (2.7h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 58, stack 45, score 58 -> HIGH"
@@ -305,7 +305,7 @@
         "event term: 'inflation' in title weight 36",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (2.4h ago) +8",
+        "recency: breaking (2.6h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -358,7 +358,7 @@
         "government-policy",
         "crime-public-safety"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "score": 100.0,
       "priority_score": 42.0,
       "priority_level": "HIGH",
@@ -366,7 +366,7 @@
       "event_time": "2026-12-19T12:58:50+00:00",
       "published_at": "2026-12-19T12:58:50+00:00",
       "effective_at": "2026-12-19T12:58:50+00:00",
-      "independent_source_groups": 1,
+      "independent_source_groups": 2,
       "source_groups": {
         "greater-kashmir": {
           "kind": "independent",
@@ -381,26 +381,34 @@
             "rising-kashmir"
           ],
           "count": 1
+        },
+        "ians": {
+          "kind": "wire",
+          "source_ids": [
+            "idrw"
+          ],
+          "count": 1
         }
       },
       "is_wire_echo": false,
       "status": "queued",
       "reasons": [
         "major: geo national significance",
+        "major: corroborated by 2 independent sources",
         "major: category importance 1.3 >= 1.2",
         "major: urgent category",
         "major: significance event 'national security'",
         "category: defence-security (importance 1.3, urgent=True)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
         "source: tier 2 (greater-kashmir) +2",
-        "source: event has 2 copies, primary source counted once",
-        "corroboration: single independent source -> medium confidence",
+        "source: event has 3 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
         "event term: 'national security' in summary weight 42",
         "scale: state scope (jammu and kashmir)",
-        "recency: fresh (5.6h ago) +4",
+        "recency: fresh (5.7h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national significance (local/state event)",
-        "dominant event 42, stack 18.8, score 42 -> HIGH"
+        "dominant event 42, stack 24.8, score 42 -> HIGH"
       ],
       "geo_scope": "state",
       "state": "jammu and kashmir",
@@ -487,7 +495,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'sanctions' in title weight 40",
         "scale: national scope",
-        "recency: fresh (5.1h ago) +4",
+        "recency: fresh (5.3h ago) +4",
         "category: international-affairs (importance 1.1) +2.4",
         "geo: national",
         "dominant event 40, stack 22.4, score 40 -> HIGH"
