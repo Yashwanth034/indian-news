@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T04:02:11.987106+00:00",
-  "count": 9,
+  "generated_at": "2026-12-19T04:12:00.742319+00:00",
+  "count": 10,
   "stories": [
     {
       "event_id": "8094ecfdf8c7c46098d14068",
@@ -53,7 +53,7 @@
         "event term: 'earthquake' in title weight 82",
         "event term: 'earthquake' in summary weight 49.2",
         "scale: national scope",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.4h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -61,7 +61,7 @@
       "geo_scope": "national",
       "state": null,
       "national_significance": true,
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "Tokyo, Dec 19: A powerful offshore quake registering a magnitude of 7.4 struck near Japan's northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country's meteorological agency said.",
@@ -124,7 +124,89 @@
         "url": "https://www.greaterkashmir.com/world/japan-warns-of-possible-major-earthquake-after-magnitude-74-quake-off-hokkaido-12926995"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
+      "event_id": "e5b3739817ff91864f1d89df",
+      "story_id": "e5b3739817ff91864f1d89df",
+      "headline": "Kolkata couple takes Rs 51.25 lakh home loan, gets no flat; builder told to refund",
+      "title": "Kolkata couple takes Rs 51.25 lakh home loan, gets no flat; builder told to refund",
+      "summary": "After a couple’s apartment remained unfinished beyond its extended handover date, a Kolkata consumer commission ordered the developer to return Rs 6.80 lakh and Rs 11,500 in documentation charges. It rejected the company’s unsupported explanations involving unpaid installments, approval delays and pandemic restrictions. The ruling also grants Rs 50,000 compensation and Rs 10,000 in legal costs, due within 60 days, with four partners jointly responsible.",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/a-kolkata-couple-books-rs-64-73-lakh-apartment-pays-rs-6-80-lakh-and-takes-rs-51-25-lakh-home-loan-developer-fails-to-complete-construction-by-extended-deadline-consumer-commission-orders-refund-rs-50000-compensation-and-rs-10000-legal-costs/articleshow/136867778.cms",
+      "source": "Times of India",
+      "primary_source": false,
+      "tier": 2,
+      "category": null,
+      "secondary_categories": [
+        "health"
+      ],
+      "confidence": "medium",
+      "score": 69.2,
+      "priority_score": 49.2,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-19T03:48:15+00:00",
+      "published_at": "2026-12-19T03:48:15+00:00",
+      "effective_at": "2026-12-19T03:48:15+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "indiatimes": {
+          "kind": "independent",
+          "source_ids": [
+            "times-of-india"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: significance event 'pandemic'",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (times-of-india) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'pandemic' in summary weight 49.2",
+        "scale: state scope (west bengal)",
+        "recency: breaking (0.4h ago) +8",
+        "geo: national significance (local/state event)",
+        "dominant event 49.2, stack 18, score 49.2 -> HIGH",
+        "candidate gate: no category but HIGH+ priority -> allowed"
+      ],
+      "geo_scope": "local",
+      "state": "west bengal",
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "After a couple’s apartment remained unfinished beyond its extended handover date, a Kolkata consumer commission ordered the developer to return Rs 6.80 lakh and Rs 11,500 in documentation charges.",
+          "It rejected the company’s unsupported explanations involving unpaid installments, approval delays and pandemic restrictions."
+        ],
+        "body": [
+          "The ruling also grants Rs 50,000 compensation and Rs 10,000 in legal costs, due within 60 days, with four partners jointly responsible."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "After a couple’s apartment remained unfinished beyond its extended handover date, a Kolkata consumer commission ordered the developer to return Rs 6.80 lakh and Rs 11,500 in documentation charges.",
+            "source": "Times of India",
+            "item_id": "e5b3739817ff91864f1d89df",
+            "composed": false
+          },
+          {
+            "text": "The ruling also grants Rs 50,000 compensation and Rs 10,000 in legal costs, due within 60 days, with four partners jointly responsible.",
+            "source": "Times of India",
+            "item_id": "e5b3739817ff91864f1d89df",
+            "composed": false
+          }
+        ],
+        "source": "Times of India",
+        "corroborating": [],
+        "url": "https://timesofindia.indiatimes.com/city/kolkata/a-kolkata-couple-books-rs-64-73-lakh-apartment-pays-rs-6-80-lakh-and-takes-rs-51-25-lakh-home-loan-developer-fails-to-complete-construction-by-extended-deadline-consumer-commission-orders-refund-rs-50000-compensation-and-rs-10000-legal-costs/articleshow/136867778.cms"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
       "enrichment": "rss"
     },
     {
@@ -170,7 +252,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (0.3h ago) +8",
+        "recency: breaking (0.5h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -292,7 +374,7 @@
         "event term: 'customs duty' in summary weight 24",
         "scale: national scope",
         "scale: multi-state (3 states)",
-        "recency: breaking (0.9h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -409,7 +491,7 @@
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (1.0h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -517,7 +599,7 @@
         "event term: 'sanctions' in summary weight 24",
         "event term: 'acquisition' in summary weight 25.2",
         "scale: national scope",
-        "recency: breaking (1.8h ago) +8",
+        "recency: breaking (2.0h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -621,7 +703,7 @@
         "event term: 'tariff' in summary weight 24",
         "event term: 'customs duty' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (5.4h ago) +4",
+        "recency: fresh (5.6h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -731,7 +813,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (1.5h ago) +8",
+        "recency: breaking (1.6h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -856,7 +938,7 @@
         "event term: 'judgment' in summary weight 10.8",
         "scale: national scope",
         "scale: multi-state (3 states)",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 26.4, stack 43.2, score 43.2 -> HIGH"
@@ -987,7 +1069,7 @@
         "event term: 'final' in summary weight 6",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (1.1h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: international-affairs (importance 1.1) +2.4",
         "geo: national",
         "dominant event 24, stack 38.4, score 38.4 -> HIGH"
