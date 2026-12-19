@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T13:12:08.150231+00:00",
-  "count": 6,
+  "generated_at": "2026-12-19T13:22:13.337999+00:00",
+  "count": 5,
   "stories": [
     {
       "event_id": "ebf09703fd84e8868dab5cba",
@@ -59,7 +59,7 @@
         "event term: 'election' in title weight 58",
         "event term: 'election' in summary weight 34.8",
         "scale: state scope (telangana)",
-        "recency: breaking (2.7h ago) +8",
+        "recency: breaking (2.9h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 58, stack 45, score 58 -> HIGH"
@@ -162,7 +162,7 @@
         "event term: 'election' in summary weight 34.8",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: fresh (3.0h ago) +4",
+        "recency: fresh (3.2h ago) +4",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 58, stack 45, score 58 -> HIGH"
@@ -272,7 +272,7 @@
         "event term: 'inflation' in title weight 36",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: fresh (5.0h ago) +4",
+        "recency: fresh (5.2h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -359,7 +359,7 @@
         "event term: 'union budget' in title weight 44",
         "event term: 'gdp' in summary weight 22.8",
         "scale: national scope",
-        "recency: fresh (5.0h ago) +4",
+        "recency: fresh (5.2h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -469,6 +469,13 @@
             "greater-kashmir"
           ],
           "count": 1
+        },
+        "rising-kashmir": {
+          "kind": "independent",
+          "source_ids": [
+            "rising-kashmir"
+          ],
+          "count": 1
         }
       },
       "is_wire_echo": false,
@@ -481,10 +488,11 @@
         "category: defence-security (importance 1.3, urgent=True)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
         "source: tier 2 (greater-kashmir) +2",
+        "source: event has 2 copies, primary source counted once",
         "corroboration: single independent source -> medium confidence",
         "event term: 'national security' in summary weight 42",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.4h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national significance (local/state event)",
         "dominant event 42, stack 22.8, score 42 -> HIGH"
@@ -492,7 +500,7 @@
       "geo_scope": "state",
       "state": "jammu and kashmir",
       "national_significance": true,
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "Srinagar, Dec 19: Additional Director General of Police (ADGP), CID, J&K, Manish Kishor Sinha, chaired a conference on PRAHAAR, India’s National Counter-Terrorism Policy and Strategy, today at Police Control Room (PCR) Kashmir.",
@@ -530,125 +538,8 @@
         "url": "https://www.greaterkashmir.com/kashmir/adgp-cid-chairs-conference-on-national-counter-terrorism-policy-and-strategy-prahaar-at-pcr-kashmir-12928566"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
-      "enrichment": "rss"
-    },
-    {
-      "event_id": "c8379a3b329a511483ee57a3",
-      "story_id": "c8379a3b329a511483ee57a3",
-      "headline": "Two Indian companies, their three officials target of US’ Iran-related sanctions",
-      "title": "Two Indian companies, their three officials target of US’ Iran-related sanctions",
-      "summary": "US actions also target companies based in Iran, Turkiye, China, Pakistan, Oman and the United Arab Emirates",
-      "url": "https://www.thehindubusinessline.com/companies/two-indian-companies-their-three-officials-target-of-us-iran-related-sanctions/article71834150.ece",
-      "source": "The Hindu BusinessLine",
-      "primary_source": false,
-      "tier": 3,
-      "category": "international-affairs",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 65.0,
-      "priority_score": 40.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-19T07:27:52+00:00",
-      "published_at": "2026-12-19T07:27:52+00:00",
-      "effective_at": "2026-12-19T07:27:52+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "thehindu": {
-          "kind": "independent",
-          "source_ids": [
-            "businessline"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: international-affairs (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (businessline) +1",
-        "source: specialist (businessline) +5",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'sanctions' in title weight 40",
-        "scale: national scope",
-        "recency: fresh (5.7h ago) +4",
-        "category: international-affairs (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 40, stack 26.4, score 40 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "article_sentences": [
-        "The US has imposed sanctions on an India-based customs broker and a shipping agent and associated officials for facilitating trade in Iranian petroleum products.",
-        "Tuticorin-based Aacen Shipping Agencies and its principal executive officer G R Krishnamurthi have been sanctioned for knowingly engaging in a significant transaction for the purchase, acquisition, sale, transport, or marketing of petrochemical products from Iran, a Department of State statement said on Friday.",
-        "Mumbai-based customs broker U M Khona and Co and its principal executive officers Harsh Jayant Lapsia and Jayant Laxmichand Lapsia have been sanctioned for facilitating the import of multiple shipments of Iranian-origin petrochemical products into India, the State Department said.",
-        "“This action is part of Operation Economic Outcast, the whole-of-government campaign to sever the economic lifelines that sustain the Iranian regime,” State Department spokesman Thomas Pigott said in a statement on Friday.",
-        "He said the Department of State sanctioned a customs broker, a shipping agent, two vessel management companies, and three individuals, and identified one vessel as blocked property for enabling the trade in Iranian petroleum products or petrochemical products.",
-        "Pigott said the Department of State also sanctioned eight entities and one individual in connection with trade in Iranian-origin petroleum products and petrochemical products.",
-        "As a result of the sanctions-related actions, all property and interests in property of the designated persons that are in the US or in the possession or control of US persons are blocked and must be reported to the Department of Treasury’s Office of Foreign Assets Control (OFAC).",
-        "The OFAC also issued a general license authorising the wind-down of transactions involving newly sanctioned Mumbai-based U M Khona and Co.",
-        "Friday’s actions also targeted companies based in Iran, Turkiye, China, Pakistan, Oman and the United Arab Emirates."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "The US has imposed sanctions on an India-based customs broker and a shipping agent and associated officials for facilitating trade in Iranian petroleum products.",
-          "Tuticorin-based Aacen Shipping Agencies and its principal executive officer G R Krishnamurthi have been sanctioned for knowingly engaging in a significant transaction for the purchase, acquisition, sale, transport, or marketing of petrochemical products from Iran, a Department of State statement said on Friday."
-        ],
-        "body": [
-          "Mumbai-based customs broker U M Khona and Co and its principal executive officers Harsh Jayant Lapsia and Jayant Laxmichand Lapsia have been sanctioned for facilitating the import of multiple shipments of Iranian-origin petrochemical products into India, the State Department said.",
-          "“This action is part of Operation Economic Outcast, the whole-of-government campaign to sever the economic lifelines that sustain the Iranian regime,” State Department spokesman Thomas Pigott said in a statement on Friday.",
-          "He said the Department of State sanctioned a customs broker, a shipping agent, two vessel management companies, and three individuals, and identified one vessel as blocked property for enabling the trade in Iranian petroleum products or petrochemical products.",
-          "Pigott said the Department of State also sanctioned eight entities and one individual in connection with trade in Iranian-origin petroleum products and petrochemical products.",
-          "As a result of the sanctions-related actions, all property and interests in property of the designated persons that are in the US or in the possession or control of US persons are blocked and must be reported to the Department of Treasury’s Office of Foreign Assets Control (OFAC).",
-          "The OFAC also issued a general license authorising the wind-down of transactions involving newly sanctioned Mumbai-based U M Khona and Co.",
-          "Friday’s actions also targeted companies based in Iran, Turkiye, China, Pakistan, Oman and the United Arab Emirates."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Iranian"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Tuticorin-based Aacen Shipping Agencies and its principal executive officer G R Krishnamurthi have been sanctioned for knowingly engaging in a significant transaction for the purchase, acquisition, sale, transport, or marketing of petrochemical products from Iran, a Department of State statement said on Friday.",
-            "source": "The Hindu BusinessLine",
-            "item_id": "c8379a3b329a511483ee57a3:article",
-            "composed": false
-          },
-          {
-            "text": "Friday’s actions also targeted companies based in Iran, Turkiye, China, Pakistan, Oman and the United Arab Emirates.",
-            "source": "The Hindu BusinessLine",
-            "item_id": "c8379a3b329a511483ee57a3:article",
-            "composed": false
-          },
-          {
-            "text": "He said the Department of State sanctioned a customs broker, a shipping agent, two vessel management companies, and three individuals, and identified one vessel as blocked property for enabling the trade in Iranian petroleum products or petrochemical products.",
-            "source": "The Hindu BusinessLine",
-            "item_id": "c8379a3b329a511483ee57a3:article",
-            "composed": false
-          },
-          {
-            "text": "Pigott said the Department of State also sanctioned eight entities and one individual in connection with trade in Iranian-origin petroleum products and petrochemical products.",
-            "source": "The Hindu BusinessLine",
-            "item_id": "c8379a3b329a511483ee57a3:article",
-            "composed": false
-          }
-        ],
-        "source": "The Hindu BusinessLine",
-        "corroborating": [],
-        "url": "https://www.thehindubusinessline.com/companies/two-indian-companies-their-three-officials-target-of-us-iran-related-sanctions/article71834150.ece"
-      },
-      "group_size": 1,
       "label": "📰 NEWS",
-      "enrichment": "article"
+      "enrichment": "rss"
     }
   ]
 }
