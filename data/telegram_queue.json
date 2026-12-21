@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T15:02:27.898263+00:00",
-  "count": 11,
+  "generated_at": "2026-12-21T15:12:20.663603+00:00",
+  "count": 12,
   "stories": [
     {
       "event_id": "534da8d431108d364abe66c1",
@@ -47,7 +47,7 @@
         "event term: 'earthquake' in title weight 82",
         "event term: 'earthquake' in summary weight 49.2",
         "scale: national scope",
-        "recency: breaking (0.7h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -146,7 +146,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in title weight 82",
         "scale: national scope",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "geo: national",
         "dominant event 82, stack 28, score 82 -> IMMEDIATE",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -270,7 +270,7 @@
         "corroboration: 2 independent source groups -> high confidence",
         "event term: 'war' in summary weight 49.2",
         "scale: national scope",
-        "recency: 29.2h old, no boost",
+        "recency: 29.4h old, no boost",
         "geo: national",
         "dominant event 49.2, stack 22, score 49.2 -> HIGH",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -395,10 +395,10 @@
         "event term: 'pandemic' in summary weight 49.2",
         "scale: national scope",
         "scale: multi-state (5 states)",
-        "recency: breaking (2.9h ago) +8",
+        "recency: fresh (3.0h ago) +4",
         "category: business-industry (importance 1) +1.2",
         "geo: national",
-        "dominant event 49.2, stack 35.2, score 49.2 -> HIGH"
+        "dominant event 49.2, stack 31.2, score 49.2 -> HIGH"
       ],
       "geo_scope": "national",
       "state": null,
@@ -555,7 +555,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (2.1h ago) +8",
+        "recency: breaking (2.3h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -647,7 +647,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (1.3h ago) +8",
+        "recency: breaking (1.4h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -758,7 +758,7 @@
         "event term: 'union budget' in title weight 44",
         "event term: 'union budget' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (1.9h ago) +8",
+        "recency: breaking (2.1h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -838,6 +838,121 @@
       "enrichment": "article"
     },
     {
+      "event_id": "170b097ee422e5866515105a",
+      "story_id": "170b097ee422e5866515105a",
+      "headline": "Supreme Court Refuses To Allow Termination Of 32-Week Pregnancy, Cites 99% Chance Of Foetus Being Born Alive",
+      "title": "Supreme Court Refuses To Allow Termination Of 32-Week Pregnancy, Cites 99% Chance Of Foetus Being Born Alive",
+      "summary": "",
+      "url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-allow-termination-of-32-week-pregnancy-cites-99-chance-of-foetus-being-born-alive-563564",
+      "source": "LiveLaw",
+      "primary_source": false,
+      "tier": 3,
+      "category": "courts-law",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 60.0,
+      "priority_score": 44.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-21T15:10:30+00:00",
+      "published_at": "2026-12-21T15:10:30+00:00",
+      "effective_at": "2026-12-21T15:10:30+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "live-law": {
+          "kind": "independent",
+          "source_ids": [
+            "live-law"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.1 >= 1.1",
+        "category: courts-law (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (live-law) +1",
+        "source: specialist (live-law) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'supreme court' in title weight 44",
+        "scale: national scope",
+        "recency: breaking (0.0h ago) +8",
+        "category: courts-law (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 44, stack 30.4, score 44 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "article_sentences": [
+        "The Supreme Court today (December 21) refused to grant relief to a 33-year-old unmarried woman seeking termination of her 32-week pregnancy, observing that the medical opinion indicated a 99% chance of the foetus being born alive.",
+        "A vacation bench comprising Chief Justice of India Surya Kant and Justice Joymalya Bagchi, while declining to interfere with the matter at this stage, requested the Karnataka High Court to consider sympathetically any further prayers that the woman may make in light of changed circumstances.",
+        "The Court noted that the matter was already pending before a Division Bench of the Karnataka High Court and was scheduled to be heard on January 6, 2027.",
+        "\"Having regard to the fact that the gestational age of the pregnancy is about 32 weeks, and, as per the medical opinion recorded in the impugned order, that there is a 99% chance of the foetus being born alive, we are not inclined to interfere at this stage,\" the Court observed.",
+        "The bench, however, clarified that the woman could approach the High Court with further prayers seeking modification of relief or other directions, should circumstances change.",
+        "\"We request the High Court to consider all such prayers sympathetically and grant effective relief in accordance with law,\" the Court ordered while disposing of the Special Leave Petition.",
+        "The woman had approached the Karnataka High Court seeking permission to terminate her pregnancy, which resulted from a brief consensual relationship with her former partner.",
+        "The relationship ended shortly after she conceived.",
+        "On November 30, a single judge of the High Court, Justice C.M. Poonacha, had permitted termination of the pregnancy, taking into account the woman's bodily autonomy and her right to life and dignity under Article 21 of the Constitution.",
+        "The single judge observed that since the woman did not wish to continue with the pregnancy or bear the child, her autonomy and constitutional rights warranted granting the relief sought.",
+        "The woman had submitted that she conceived despite taking due care and caution along with her partner.",
+        "She stated that she remained unaware of the pregnancy until November 7, when she was already 27 weeks and six days pregnant, owing to irregular menstrual cycles associated with Polycystic Ovarian Disease (PCOD)."
+      ],
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "The Supreme Court today (December 21) refused to grant relief to a 33-year-old unmarried woman seeking termination of her 32-week pregnancy, observing that the medical opinion indicated a 99% chance of the foetus being born alive.",
+          "A vacation bench comprising Chief Justice of India Surya Kant and Justice Joymalya Bagchi, while declining to interfere with the matter at this stage, requested the Karnataka High Court to consider sympathetically any further prayers that the woman may make in light of changed circumstances."
+        ],
+        "body": [
+          "The Court noted that the matter was already pending before a Division Bench of the Karnataka High Court and was scheduled to be heard on January 6, 2027.",
+          "\"Having regard to the fact that the gestational age of the pregnancy is about 32 weeks, and, as per the medical opinion recorded in the impugned order, that there is a 99% chance of the foetus being born alive, we are not inclined to interfere at this stage,\" the Court observed.",
+          "The bench, however, clarified that the woman could approach the High Court with further prayers seeking modification of relief or other directions, should circumstances change.",
+          "\"We request the High Court to consider all such prayers sympathetically and grant effective relief in accordance with law,\" the Court ordered while disposing of the Special Leave Petition.",
+          "The woman had approached the Karnataka High Court seeking permission to terminate her pregnancy, which resulted from a brief consensual relationship with her former partner.",
+          "The relationship ended shortly after she conceived.",
+          "On November 30, a single judge of the High Court, Justice C.M. Poonacha, had permitted termination of the pregnancy, taking into account the woman's bodily autonomy and her right to life and dignity under Article 21 of the Constitution.",
+          "The single judge observed that since the woman did not wish to continue with the pregnancy or bear the child, her autonomy and constitutional rights warranted granting the relief sought."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "The Court noted that the matter was already pending before a Division Bench of the Karnataka High Court and was scheduled to be heard on January 6, 2027.",
+            "source": "LiveLaw",
+            "item_id": "170b097ee422e5866515105a:article",
+            "composed": false
+          },
+          {
+            "text": "The Supreme Court today (December 21) refused to grant relief to a 33-year-old unmarried woman seeking termination of her 32-week pregnancy, observing that the medical opinion indicated a 99% chance of the foetus being born alive.",
+            "source": "LiveLaw",
+            "item_id": "170b097ee422e5866515105a:article",
+            "composed": false
+          },
+          {
+            "text": "On November 30, a single judge of the High Court, Justice C.M. Poonacha, had permitted termination of the pregnancy, taking into account the woman's bodily autonomy and her right to life and dignity under Article 21 of the Constitution.",
+            "source": "LiveLaw",
+            "item_id": "170b097ee422e5866515105a:article",
+            "composed": false
+          },
+          {
+            "text": "A vacation bench comprising Chief Justice of India Surya Kant and Justice Joymalya Bagchi, while declining to interfere with the matter at this stage, requested the Karnataka High Court to consider sympathetically any further prayers that the woman may make in light of changed circumstances.",
+            "source": "LiveLaw",
+            "item_id": "170b097ee422e5866515105a:article",
+            "composed": false
+          }
+        ],
+        "source": "LiveLaw",
+        "corroborating": [],
+        "url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-allow-termination-of-32-week-pregnancy-cites-99-chance-of-foetus-being-born-alive-563564"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
+      "enrichment": "article"
+    },
+    {
       "event_id": "c66ae6b55057ce63e3cced93",
       "story_id": "c66ae6b55057ce63e3cced93",
       "headline": "Supreme Court Inquiry Against Public Service Commission Members Will Not End Their Term : SC",
@@ -879,7 +994,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (3.1h ago) +4",
+        "recency: fresh (3.3h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -995,7 +1110,7 @@
         "event term: 'ipl' in summary weight 8.4",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: breaking (1.7h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 14, stack 42.4, score 42.4 -> HIGH"
@@ -1120,7 +1235,7 @@
         "event term: 'national security' in summary weight 42",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: fresh (3.4h ago) +4",
+        "recency: fresh (3.6h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 42, stack 28.8, score 42 -> HIGH"
@@ -1223,7 +1338,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'floods' in summary weight 38.4",
         "scale: state scope (assam)",
-        "recency: fresh (3.2h ago) +4",
+        "recency: fresh (3.4h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 38.4, stack 24, score 38.4 -> HIGH"
