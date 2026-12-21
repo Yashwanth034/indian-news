@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:52:06.484636+00:00",
+  "generated_at": "2026-12-21T19:02:30.190213+00:00",
   "count": 8,
   "stories": [
     {
@@ -42,7 +42,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in title weight 82",
         "scale: national scope",
-        "recency: breaking (2.1h ago) +8",
+        "recency: breaking (2.2h ago) +8",
         "geo: national",
         "dominant event 82, stack 28, score 82 -> IMMEDIATE",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -160,7 +160,7 @@
         "event term: 'earthquake' in title weight 82",
         "event term: 'earthquake' in summary weight 49.2",
         "scale: national scope",
-        "recency: fresh (4.5h ago) +4",
+        "recency: fresh (4.7h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -270,7 +270,7 @@
         "event term: 'supreme court' in title weight 44",
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
-        "recency: fresh (3.7h ago) +4",
+        "recency: fresh (3.9h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -393,7 +393,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.8h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 26.4, stack 45, score 45 -> HIGH"
@@ -508,7 +508,7 @@
         "event term: 'gdp' in summary weight 22.8",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (0.7h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 26.4, stack 45, score 45 -> HIGH"
@@ -630,7 +630,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 26.4, stack 45, score 45 -> HIGH"
@@ -790,7 +790,7 @@
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (1.1h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -851,31 +851,31 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "371f597baa066a80572880bf",
-      "story_id": "371f597baa066a80572880bf",
-      "headline": "Centre Notifies Appointments Of Justice Ashwini Kumar Mishra And ASG KM Nataraj As Judges Of Supreme Court",
-      "title": "Centre Notifies Appointments Of Justice Ashwini Kumar Mishra And ASG KM Nataraj As Judges Of Supreme Court",
-      "summary": "",
-      "url": "https://www.livelaw.in/top-stories/centre-notifies-appointments-of-justice-ashwini-kumar-mishra-and-asg-km-nataraj-as-judges-of-supreme-court-563544",
-      "source": "LiveLaw",
+      "event_id": "9e33e3d34cc94bae2793b8f5",
+      "story_id": "9e33e3d34cc94bae2793b8f5",
+      "headline": "President appoints J. Mishra, Nataraj as Supreme Court judges",
+      "title": "President appoints J. Mishra, Nataraj as Supreme Court judges",
+      "summary": "Chief Justice of India Surya Kant is scheduled to swear them in at a ceremony in the Supreme Court, bringing the court to its full sanctioned judicial strength of 38 judges",
+      "url": "https://www.thehindu.com/news/national/president-appoints-j-mishra-nataraj-as-supreme-court-judges/article71841296.ece",
+      "source": "The Hindu",
       "primary_source": false,
-      "tier": 3,
+      "tier": 2,
       "category": "courts-law",
       "secondary_categories": [],
       "confidence": "medium",
-      "score": 85.0,
-      "priority_score": 44.0,
+      "score": 79.0,
+      "priority_score": 45.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-21T12:54:52+00:00",
-      "published_at": "2026-12-21T12:54:52+00:00",
-      "effective_at": "2026-12-21T12:54:52+00:00",
+      "event_time": "2026-12-21T16:52:25+00:00",
+      "published_at": "2026-12-21T16:52:25+00:00",
+      "effective_at": "2026-12-21T16:52:25+00:00",
       "independent_source_groups": 1,
       "source_groups": {
-        "live-law": {
+        "thehindu": {
           "kind": "independent",
           "source_ids": [
-            "live-law"
+            "the-hindu"
           ],
           "count": 1
         }
@@ -887,58 +887,83 @@
         "major: category importance 1.1 >= 1.1",
         "category: courts-law (importance 1.1, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (live-law) +1",
-        "source: specialist (live-law) +5",
+        "source: tier 2 (the-hindu) +2",
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
+        "event term: 'supreme court' in summary weight 26.4",
+        "event term: 'chief justice' in summary weight 25.2",
+        "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
-        "recency: fresh (6.0h ago) +4",
+        "recency: breaking (2.2h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
-        "dominant event 44, stack 26.4, score 44 -> HIGH"
+        "dominant event 44, stack 45, score 45 -> HIGH"
       ],
       "geo_scope": "national",
       "state": null,
       "national_significance": true,
       "article_sentences": [
-        "The Central Government has notified the elevation of Justice Ashwani Kumar Mishra, Chief Justice, High Court of Punjab and Haryana, and Additional Solicitor General of India, KM Nataraj, as a Judge of the Supreme Court of India.",
-        "The notification comes with days of recommendation from the Supreme Court Collegium.",
-        "The new judges will take oath tomorrow 11 AM.",
-        "With two more judges, the Supreme Court is set to function in its full sanctioned strength of 38 judges."
+        "President Droupadi Murmu appointed Punjab and Haryana High Court Chief Justice Ashwani Kumar Mishra and senior advocate K.M. Nataraj as Supreme Court judges on Monday (December 21, 2026), just days after the Supreme Court Collegium recommended their names.",
+        "Chief Justice of India (CJI) Surya Kant is scheduled to swear them in on Tuesday (December 22) at a ceremony in the Supreme Court, bringing the court to its full sanctioned judicial strength of 38 judges.",
+        "Both judges, as per the seniority norm, are lined up to be Chief Justices of India in the next decade.",
+        "Justice Mishra, in the current line of succession, would be the 61st CJI from May 28, 2033, to November 15, 2033, followed by Mr. Nataraj till March 3, 2034.",
+        "Justice Mishra’s name was recommended by the Supreme Court Collegium on December 16, following multiple unresolved meetings on November 5, 7 and 18, and December 11.",
+        "Viduthalai Chiruthaigal Katchi (VCK) MPs Thol.",
+        "Thirumaavalavan and D. Ravikumar had recently written to President Murmu, asking her to reconsider Justice Mishra’s name.",
+        "They said the judge’s name was recommended superseding 23 other judges, particularly those belonging to marginalised sections, women, and other faiths.",
+        "Justice Mishra would bring the Allahabad High Court representation in the Supreme Court to five judges.",
+        "This is when many High Courts, such as Jammu & Kashmir and Ladakh, Meghalaya, Orissa, Himachal Pradesh, Sikkim, Tripura, and Uttarakhand do not have a single representation on the Supreme Court Bench.",
+        "Besides, the December 16 Collegium resolution did not explain why multiple meetings were necessary to clear Justice Mishra’s name and what qualities – the requirement of regional representation, seniority and exceptional merit – catapulted the judge over his peers serving on the various High Court Benches across the country.",
+        "Mr. Nataraj is one of the rare instances of a serving Additional Solicitor General of India being directly elevated to the Supreme Court Bench."
       ],
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "The Central Government has notified the elevation of Justice Ashwani Kumar Mishra, Chief Justice, High Court of Punjab and Haryana, and Additional Solicitor General of India, KM Nataraj, as a Judge of the Supreme Court of India.",
-          "The notification comes with days of recommendation from the Supreme Court Collegium."
+          "President Droupadi Murmu appointed Punjab and Haryana High Court Chief Justice Ashwani Kumar Mishra and senior advocate K.M. Nataraj as Supreme Court judges on Monday (December 21, 2026), just days after the Supreme Court Collegium recommended their names.",
+          "Chief Justice of India (CJI) Surya Kant is scheduled to swear them in on Tuesday (December 22) at a ceremony in the Supreme Court, bringing the court to its full sanctioned judicial strength of 38 judges."
         ],
         "body": [
-          "The new judges will take oath tomorrow 11 AM.",
-          "With two more judges, the Supreme Court is set to function in its full sanctioned strength of 38 judges.",
-          "Chief Justice of India Surya Kant is scheduled to swear them in at a ceremony in the Supreme Court, bringing the court to its full sanctioned judicial strength of 38 judges."
+          "Both judges, as per the seniority norm, are lined up to be Chief Justices of India in the next decade.",
+          "Justice Mishra, in the current line of succession, would be the 61st CJI from May 28, 2033, to November 15, 2033, followed by Mr. Nataraj till March 3, 2034.",
+          "Justice Mishra’s name was recommended by the Supreme Court Collegium on December 16, following multiple unresolved meetings on November 5, 7 and 18, and December 11.",
+          "Viduthalai Chiruthaigal Katchi (VCK) MPs Thol.",
+          "Thirumaavalavan and D. Ravikumar had recently written to President Murmu, asking her to reconsider Justice Mishra’s name.",
+          "They said the judge’s name was recommended superseding 23 other judges, particularly those belonging to marginalised sections, women, and other faiths.",
+          "Justice Mishra would bring the Allahabad High Court representation in the Supreme Court to five judges.",
+          "This is when many High Courts, such as Jammu & Kashmir and Ladakh, Meghalaya, Orissa, Himachal Pradesh, Sikkim, Tripura, and Uttarakhand do not have a single representation on the Supreme Court Bench."
         ],
         "bullets": [],
         "sentences": [
           {
-            "text": "The new judges will take oath tomorrow 11 AM.",
-            "source": "LiveLaw",
-            "item_id": "371f597baa066a80572880bf:article",
+            "text": "Justice Mishra, in the current line of succession, would be the 61st CJI from May 28, 2033, to November 15, 2033, followed by Mr. Nataraj till March 3, 2034.",
+            "source": "The Hindu",
+            "item_id": "9e33e3d34cc94bae2793b8f5:article",
             "composed": false
           },
           {
-            "text": "With two more judges, the Supreme Court is set to function in its full sanctioned strength of 38 judges.",
-            "source": "LiveLaw",
-            "item_id": "371f597baa066a80572880bf:article",
+            "text": "President Droupadi Murmu appointed Punjab and Haryana High Court Chief Justice Ashwani Kumar Mishra and senior advocate K.M. Nataraj as Supreme Court judges on Monday (December 21, 2026), just days after the Supreme Court Collegium recommended their names.",
+            "source": "The Hindu",
+            "item_id": "9e33e3d34cc94bae2793b8f5:article",
+            "composed": false
+          },
+          {
+            "text": "Chief Justice of India (CJI) Surya Kant is scheduled to swear them in on Tuesday (December 22) at a ceremony in the Supreme Court, bringing the court to its full sanctioned judicial strength of 38 judges.",
+            "source": "The Hindu",
+            "item_id": "9e33e3d34cc94bae2793b8f5:article",
+            "composed": false
+          },
+          {
+            "text": "Justice Mishra’s name was recommended by the Supreme Court Collegium on December 16, following multiple unresolved meetings on November 5, 7 and 18, and December 11.",
+            "source": "The Hindu",
+            "item_id": "9e33e3d34cc94bae2793b8f5:article",
             "composed": false
           }
         ],
-        "source": "LiveLaw",
-        "corroborating": [
-          "The Hindu"
-        ],
-        "url": "https://www.livelaw.in/top-stories/centre-notifies-appointments-of-justice-ashwini-kumar-mishra-and-asg-km-nataraj-as-judges-of-supreme-court-563544"
+        "source": "The Hindu",
+        "corroborating": [],
+        "url": "https://www.thehindu.com/news/national/president-appoints-j-mishra-nataraj-as-supreme-court-judges/article71841296.ece"
       },
-      "group_size": 2,
+      "group_size": 1,
       "label": "📰 NEWS",
       "enrichment": "article"
     }
