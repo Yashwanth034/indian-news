@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T17:53:10.495779+00:00",
-  "count": 9,
+  "generated_at": "2026-12-24T18:02:46.831105+00:00",
+  "count": 10,
   "stories": [
     {
       "event_id": "60ebd1f806d9b525ca230b88",
@@ -42,7 +42,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'air crash' in title weight 72",
         "scale: state scope (maharashtra)",
-        "recency: breaking (0.3h ago) +8",
+        "recency: breaking (0.4h ago) +8",
         "geo: national significance (local/state event)",
         "dominant event 72, stack 18, score 72 -> URGENT",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -133,7 +133,7 @@
       "tier": 2,
       "category": "sports",
       "secondary_categories": [],
-      "confidence": "medium",
+      "confidence": "high",
       "score": 79.2,
       "priority_score": 49.2,
       "priority_level": "HIGH",
@@ -141,12 +141,19 @@
       "event_time": "2026-12-24T16:12:58+00:00",
       "published_at": "2026-12-24T16:12:58+00:00",
       "effective_at": "2026-12-24T16:12:58+00:00",
-      "independent_source_groups": 1,
+      "independent_source_groups": 2,
       "source_groups": {
         "indiatimes": {
           "kind": "independent",
           "source_ids": [
             "times-of-india"
+          ],
+          "count": 1
+        },
+        "pti": {
+          "kind": "wire",
+          "source_ids": [
+            "greater-kashmir"
           ],
           "count": 1
         }
@@ -155,16 +162,18 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
+        "major: corroborated by 2 independent sources",
         "category: sports (importance 0.6, urgent=False)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
         "source: tier 2 (times-of-india) +2",
-        "corroboration: single independent source -> medium confidence",
+        "source: event has 2 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
         "event term: 'war' in summary weight 49.2",
         "scale: national scope",
-        "recency: breaking (1.7h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: sports (importance 0.6) +0",
         "geo: national",
-        "dominant event 49.2, stack 24, score 49.2 -> HIGH"
+        "dominant event 49.2, stack 30, score 49.2 -> HIGH"
       ],
       "geo_scope": "national",
       "state": "west bengal",
@@ -248,7 +257,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in summary weight 49.2",
         "scale: national scope",
-        "recency: fresh (4.3h ago) +4",
+        "recency: fresh (4.4h ago) +4",
         "geo: national",
         "dominant event 49.2, stack 24, score 49.2 -> HIGH",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -381,7 +390,7 @@
         "event term: 'final' in summary weight 6",
         "scale: national scope",
         "scale: multi-state (5 states)",
-        "recency: fresh (4.8h ago) +4",
+        "recency: fresh (5.0h ago) +4",
         "category: science-space (importance 1) +1.2",
         "geo: national",
         "dominant event 49.2, stack 37.2, score 49.2 -> HIGH"
@@ -573,7 +582,7 @@
         "event term: 'drought' in title weight 36",
         "event term: 'drought' in summary weight 21.6",
         "scale: state scope (maharashtra)",
-        "recency: breaking (0.4h ago) +8",
+        "recency: breaking (0.5h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -692,7 +701,7 @@
         "event term: 'tariff' in title weight 40",
         "event term: 'tariff' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (1.8h ago) +8",
+        "recency: breaking (2.0h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -811,7 +820,7 @@
         "event term: 'monetary policy' in summary weight 24",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: fresh (4.1h ago) +4",
+        "recency: fresh (4.3h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -876,6 +885,99 @@
       "enrichment": "rss"
     },
     {
+      "event_id": "e94b528fc8d71b762e0524b0",
+      "story_id": "e94b528fc8d71b762e0524b0",
+      "headline": "Cabinet clears Railways Act changes to pave way for bullet train operations",
+      "title": "Cabinet clears Railways Act changes to pave way for bullet train operations",
+      "summary": "Cabinet approved Railways Act amendments enabling India's bullet train and supporting future high-speed rail corridors. Amendments empower Commissioner of Railway Safety to certify high-speed trains and tracks beyond current limits. Mumbai-Ahmedabad services are expected to begin in late 2027 after high-speed safety certification is completed. Amendments encourage private participation through partnerships and land pooling around stations and high-speed rail corridors.",
+      "url": "https://timesofindia.indiatimes.com/india/cabinet-clears-railways-act-changes-to-pave-way-for-bullet-train-operations/articleshow/137024381.cms",
+      "source": "Times of India",
+      "primary_source": false,
+      "tier": 2,
+      "category": "transport-infrastructure",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 44.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-24T17:54:09+00:00",
+      "published_at": "2026-12-24T17:54:09+00:00",
+      "effective_at": "2026-12-24T17:54:09+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "indiatimes": {
+          "kind": "independent",
+          "source_ids": [
+            "times-of-india"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "category: transport-infrastructure (importance 1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (times-of-india) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'cabinet clears' in title weight 44",
+        "scale: national scope",
+        "scale: multi-state (2 states)",
+        "recency: breaking (0.1h ago) +8",
+        "category: transport-infrastructure (importance 1) +1.2",
+        "geo: national",
+        "dominant event 44, stack 31.2, score 44 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "Cabinet approved Railways Act amendments enabling India's bullet train and supporting future high-speed rail corridors.",
+          "Amendments empower Commissioner of Railway Safety to certify high-speed trains and tracks beyond current limits."
+        ],
+        "body": [
+          "Amendments encourage private participation through partnerships and land pooling around stations and high-speed rail corridors."
+        ],
+        "bullets": [
+          {
+            "icon": "➡️",
+            "label": "Next",
+            "text": "Mumbai-Ahmedabad services are expected to begin in late 2027 after high-speed safety certification is completed."
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Cabinet approved Railways Act amendments enabling India's bullet train and supporting future high-speed rail corridors.",
+            "source": "Times of India",
+            "item_id": "e94b528fc8d71b762e0524b0",
+            "composed": false
+          },
+          {
+            "text": "Amendments empower Commissioner of Railway Safety to certify high-speed trains and tracks beyond current limits.",
+            "source": "Times of India",
+            "item_id": "e94b528fc8d71b762e0524b0",
+            "composed": false
+          },
+          {
+            "text": "Mumbai-Ahmedabad services are expected to begin in late 2027 after high-speed safety certification is completed.",
+            "source": "Times of India",
+            "item_id": "e94b528fc8d71b762e0524b0",
+            "composed": false
+          }
+        ],
+        "source": "Times of India",
+        "corroborating": [],
+        "url": "https://timesofindia.indiatimes.com/india/cabinet-clears-railways-act-changes-to-pave-way-for-bullet-train-operations/articleshow/137024381.cms"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
+      "enrichment": "rss"
+    },
+    {
       "event_id": "ebd75ac84dcc8f39bb45c42c",
       "story_id": "ebd75ac84dcc8f39bb45c42c",
       "headline": "SEBI proposes wider automated trading curbs to prevent insider trading",
@@ -919,7 +1021,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'insider trading' in title weight 40",
         "scale: national scope",
-        "recency: fresh (3.3h ago) +4",
+        "recency: fresh (3.5h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 27.6, score 40 -> HIGH"
@@ -1034,7 +1136,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'tariff' in title weight 40",
         "scale: national scope",
-        "recency: fresh (3.9h ago) +4",
+        "recency: fresh (4.1h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 27.6, score 40 -> HIGH"
