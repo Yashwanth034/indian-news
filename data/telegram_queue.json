@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T04:42:57.066998+00:00",
-  "count": 10,
+  "generated_at": "2026-12-27T04:52:00.326152+00:00",
+  "count": 11,
   "stories": [
     {
       "event_id": "1cf4cdca1bcf67859b88b1b3",
@@ -47,7 +47,7 @@
         "event term: 'earthquake' in title weight 82",
         "event term: 'earthquake' in summary weight 49.2",
         "scale: state scope (assam)",
-        "recency: breaking (1.0h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -83,6 +83,100 @@
       },
       "group_size": 1,
       "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
+      "event_id": "b0f04399588e54984fff6a27",
+      "story_id": "b0f04399588e54984fff6a27",
+      "headline": "Trapped in flash flood since yesterday, 4 Army personnel rescued safely in Poonch this morning",
+      "title": "Trapped in flash flood since yesterday, 4 Army personnel rescued safely in Poonch this morning",
+      "summary": "Poonch, Dec 27: Four Army personnel, who were trapped in a flash flood in Betaar Nalla near Malti Bridge in Poonch district on Saturday, were rescued safely on Sunday morning. Officials said that the rescue operation was resumed at about 0800 hours today, following which the trapped personnel were evacuated safely. They said the operation was successfully accomplished as the water level in the nalla had receded significantly.(GNS)",
+      "url": "https://www.greaterkashmir.com/jammu-kashmir/trapped-in-lash-flood-since-yesterday-4-army-personnel-rescued-safely-in-poonch-this-morning-12952708",
+      "source": "Greater Kashmir",
+      "primary_source": false,
+      "tier": 2,
+      "category": "weather-disasters",
+      "secondary_categories": [
+        "defence-security",
+        "transport-infrastructure"
+      ],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 64.0,
+      "priority_level": "URGENT",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-27T04:43:50+00:00",
+      "published_at": "2026-12-27T04:43:50+00:00",
+      "effective_at": "2026-12-27T04:43:50+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "greater-kashmir": {
+          "kind": "independent",
+          "source_ids": [
+            "greater-kashmir"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'flood'",
+        "major: significance event 'flood'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (greater-kashmir) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'flood' in title weight 64",
+        "event term: 'flood' in summary weight 38.4",
+        "scale: national scope",
+        "recency: breaking (0.1h ago) +8",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national",
+        "dominant event 64, stack 45, score 64 -> URGENT"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "Poonch, Dec 27: Four Army personnel, who were trapped in a flash flood in Betaar Nalla near Malti Bridge in Poonch district on Saturday, were rescued safely on Sunday morning.",
+          "Officials said that the rescue operation was resumed at about 0800 hours today, following which the trapped personnel were evacuated safely."
+        ],
+        "body": [
+          "They said the operation was successfully accomplished as the water level in the nalla had receded significantly.(GNS)."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Betaar Nalla"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Poonch, Dec 27: Four Army personnel, who were trapped in a flash flood in Betaar Nalla near Malti Bridge in Poonch district on Saturday, were rescued safely on Sunday morning.",
+            "source": "Greater Kashmir",
+            "item_id": "b0f04399588e54984fff6a27",
+            "composed": false
+          },
+          {
+            "text": "Officials said that the rescue operation was resumed at about 0800 hours today, following which the trapped personnel were evacuated safely.",
+            "source": "Greater Kashmir",
+            "item_id": "b0f04399588e54984fff6a27",
+            "composed": false
+          }
+        ],
+        "source": "Greater Kashmir",
+        "corroborating": [],
+        "url": "https://www.greaterkashmir.com/jammu-kashmir/trapped-in-lash-flood-since-yesterday-4-army-personnel-rescued-safely-in-poonch-this-morning-12952708"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
       "enrichment": "rss"
     },
     {
@@ -131,10 +225,10 @@
         "event term: 'flood' in title weight 64",
         "event term: 'flood' in summary weight 38.4",
         "scale: state scope (assam)",
-        "recency: breaking (3.0h ago) +8",
+        "recency: fresh (3.1h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
-        "dominant event 64, stack 45, score 64 -> URGENT"
+        "dominant event 64, stack 43, score 64 -> URGENT"
       ],
       "geo_scope": "state",
       "state": "assam",
@@ -220,7 +314,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'election' in title weight 58",
         "scale: national scope",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.7h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 58, stack 30.4, score 58 -> HIGH"
@@ -318,7 +412,7 @@
         "event term: 'national security' in summary weight 42",
         "event term: 'ceasefire' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 49.2, stack 45, score 49.2 -> HIGH"
@@ -449,7 +543,7 @@
         "event term: 'blackout' in summary weight 24",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: breaking (2.5h ago) +8",
+        "recency: breaking (2.6h ago) +8",
         "category: education (importance 0.9) +0",
         "geo: national",
         "dominant event 49.2, stack 45, score 49.2 -> HIGH"
@@ -661,7 +755,7 @@
         "event term: 'flood' in summary weight 38.4",
         "event term: 'floods' in summary weight 38.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (2.1h ago) +8",
+        "recency: breaking (2.2h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national significance (local/state event)",
         "dominant event 38.4, stack 45, score 45 -> HIGH"
@@ -770,7 +864,7 @@
         "event term: 'final' in summary weight 6",
         "event term: 'chief justice' in summary weight 25.2",
         "scale: state scope (ladakh)",
-        "recency: breaking (1.5h ago) +8",
+        "recency: breaking (1.6h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 26.4, stack 44.4, score 44.4 -> HIGH"
@@ -873,7 +967,7 @@
         "event term: 'final' in summary weight 6",
         "scale: national scope",
         "scale: multi-state (6 states)",
-        "recency: breaking (2.4h ago) +8",
+        "recency: breaking (2.6h ago) +8",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 25.2, stack 44.4, score 44.4 -> HIGH"
@@ -1003,7 +1097,7 @@
         "event term: 'judgment' in summary weight 10.8",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (1.9h ago) +8",
+        "recency: breaking (2.1h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 26.4, stack 43.2, score 43.2 -> HIGH"
@@ -1115,7 +1209,7 @@
         "event term: 'final' in summary weight 6",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (2.4h ago) +8",
+        "recency: breaking (2.6h ago) +8",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 25.2, stack 40.8, score 40.8 -> HIGH"
