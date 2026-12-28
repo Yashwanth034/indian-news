@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T09:52:14.302753+00:00",
-  "count": 8,
+  "generated_at": "2026-12-28T10:02:29.217162+00:00",
+  "count": 9,
   "stories": [
     {
       "event_id": "93e270450847001bdfbbf67f",
@@ -45,7 +45,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'earthquake' in title weight 82",
         "scale: national scope",
-        "recency: breaking (0.7h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 82, stack 30, score 82 -> IMMEDIATE"
@@ -161,7 +161,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'cyber attack' in title weight 66",
         "scale: national scope",
-        "recency: breaking (2.7h ago) +8",
+        "recency: breaking (2.9h ago) +8",
         "category: technology-digital (importance 1) +1.2",
         "geo: national",
         "dominant event 66, stack 29.2, score 66 -> URGENT"
@@ -241,7 +241,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'election' in title weight 58",
         "scale: state scope (assam)",
-        "recency: breaking (2.1h ago) +8",
+        "recency: breaking (2.3h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 58, stack 19.4, score 58 -> HIGH"
@@ -321,6 +321,127 @@
       "enrichment": "article"
     },
     {
+      "event_id": "bdf83c83ab7292271195c9d9",
+      "story_id": "bdf83c83ab7292271195c9d9",
+      "headline": "Bodies of three soldiers recovered after avalanche hits Machil in north Kashmir's Kupwara",
+      "title": "Bodies of three soldiers recovered after avalanche hits Machil in north Kashmir's Kupwara",
+      "summary": "Srinagar, Dec 28: Bodies of three soldiers who were swept away by an avalanche in the Machil sector along the Line of Control in Jammu and Kashmir's Kupwara district were recovered on Monday, officials here said. Four soldiers were reported missing after an avalanche struck in the forward areas of Machil on Sunday. A rescue and search operation is underway to find the other soldier, officials said. The Sonamarg, Gurez and Machil areas of Kashmir were struck by a series of avalanches following heavy snowfall in the Valley over the last three days. While 13 people, including three soldiers and five tourists, died in the avalanches and from other snow-related causes, at least six persons are reported missing in the snow-bound areas of the Valley.",
+      "url": "https://www.greaterkashmir.com/kashmir/bodies-of-three-soldiers-recovered-after-avalanche-hits-machil-in-north-kashmirs-kupwara-12956784",
+      "source": "Greater Kashmir",
+      "primary_source": false,
+      "tier": 2,
+      "category": "weather-disasters",
+      "secondary_categories": [],
+      "confidence": "high",
+      "score": 74.4,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-27T20:01:37+00:00",
+      "published_at": "2026-12-28T09:51:57+00:00",
+      "effective_at": "2026-12-28T09:51:57+00:00",
+      "independent_source_groups": 2,
+      "source_groups": {
+        "rising-kashmir": {
+          "kind": "independent",
+          "source_ids": [
+            "rising-kashmir"
+          ],
+          "count": 1
+        },
+        "pti": {
+          "kind": "wire",
+          "source_ids": [
+            "greater-kashmir"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: corroborated by 2 independent sources",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'avalanche'",
+        "major: significance event 'avalanche'",
+        "major: significance event 'avalanche'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (greater-kashmir) +2",
+        "source: event has 2 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
+        "event term: 'avalanche' in title weight 44",
+        "event term: 'avalanche' in summary weight 26.4",
+        "scale: state scope (jammu and kashmir)",
+        "recency: fresh (14.0h ago) +4",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national significance (local/state event)",
+        "dominant event 44, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "state",
+      "state": "jammu and kashmir",
+      "national_significance": true,
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "Srinagar, Dec 28: Bodies of three soldiers who were swept away by an avalanche in the Machil sector along the Line of Control in Jammu and Kashmir's Kupwara district were recovered on Monday, officials here said.",
+          "Four soldiers were reported missing after an avalanche struck in the forward areas of Machil on Sunday."
+        ],
+        "body": [
+          "The Sonamarg, Gurez and Machil areas of Kashmir were struck by a series of avalanches following heavy snowfall in the Valley over the last three days.",
+          "While 13 people, including three soldiers and five tourists, died in the avalanches and from other snow-related causes, at least six persons are reported missing in the snow-bound areas of the Valley.",
+          "Avalanche Hits Sonamarg Tunnel.",
+          "In Kashmir, West Portal Blocked By Heavy Snow; No Casualties Reported."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Jammu"
+          },
+          {
+            "icon": "⚠️",
+            "label": "Status",
+            "text": "underway"
+          },
+          {
+            "icon": "👥",
+            "label": "Impact",
+            "text": "13 people"
+          },
+          {
+            "icon": "➡️",
+            "label": "Next",
+            "text": "A rescue and search operation is underway to find the other soldier, officials said."
+          }
+        ],
+        "sentences": [
+          {
+            "text": "While 13 people, including three soldiers and five tourists, died in the avalanches and from other snow-related causes, at least six persons are reported missing in the snow-bound areas of the Valley.",
+            "source": "Greater Kashmir",
+            "item_id": "bdf83c83ab7292271195c9d9",
+            "composed": false
+          },
+          {
+            "text": "Four soldiers were reported missing after an avalanche struck in the forward areas of Machil on Sunday.",
+            "source": "Greater Kashmir",
+            "item_id": "bdf83c83ab7292271195c9d9",
+            "composed": false
+          }
+        ],
+        "source": "Greater Kashmir",
+        "corroborating": [
+          "Business Today"
+        ],
+        "url": "https://www.greaterkashmir.com/kashmir/bodies-of-three-soldiers-recovered-after-avalanche-hits-machil-in-north-kashmirs-kupwara-12956784"
+      },
+      "group_size": 2,
+      "label": "⚡ JUST IN",
+      "enrichment": "rss"
+    },
+    {
       "event_id": "85f1c6a3957b63b3f2461d39",
       "story_id": "85f1c6a3957b63b3f2461d39",
       "headline": "Centre moves a bill to strengthen land acquisition process for roads",
@@ -362,7 +483,7 @@
         "event term: 'acquisition' in title weight 42",
         "event term: 'acquisition' in summary weight 25.2",
         "scale: national scope",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -470,7 +591,7 @@
         "event term: 'drought' in title weight 36",
         "event term: 'drought' in summary weight 21.6",
         "scale: state scope (karnataka)",
-        "recency: breaking (1.7h ago) +8",
+        "recency: breaking (1.9h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 36, stack 45, score 45 -> HIGH"
@@ -588,7 +709,7 @@
         "event term: 'market regulator' in summary weight 24",
         "event term: 'acquisition' in summary weight 25.2",
         "scale: state scope (maharashtra)",
-        "recency: breaking (2.7h ago) +8",
+        "recency: breaking (2.8h ago) +8",
         "category: business-industry (importance 1) +1.2",
         "geo: national significance (local/state event)",
         "dominant event 25.2, stack 45, score 45 -> HIGH"
@@ -705,7 +826,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (2.5h ago) +8",
+        "recency: breaking (2.6h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -818,7 +939,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (3.8h ago) +4",
+        "recency: fresh (4.0h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
