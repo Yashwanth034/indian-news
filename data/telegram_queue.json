@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:32:21.720898+00:00",
+  "generated_at": "2026-12-30T17:42:12.240153+00:00",
   "count": 6,
   "stories": [
     {
@@ -18,7 +18,7 @@
         "health",
         "transport-infrastructure"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "score": 100.0,
       "priority_score": 45.0,
       "priority_level": "HIGH",
@@ -26,12 +26,19 @@
       "event_time": "2026-12-30T17:09:42+00:00",
       "published_at": "2026-12-30T17:09:42+00:00",
       "effective_at": "2026-12-30T17:09:42+00:00",
-      "independent_source_groups": 1,
+      "independent_source_groups": 2,
       "source_groups": {
         "pti": {
           "kind": "wire",
           "source_ids": [
             "greater-kashmir"
+          ],
+          "count": 1
+        },
+        "indiatoday": {
+          "kind": "independent",
+          "source_ids": [
+            "india-today"
           ],
           "count": 1
         }
@@ -40,6 +47,7 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
+        "major: corroborated by 2 independent sources",
         "major: category importance 1.4 >= 1.2",
         "major: urgent category",
         "major: significance event 'avalanche'",
@@ -52,12 +60,13 @@
         "category: weather-disasters (importance 1.4, urgent=True)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
         "source: tier 2 (greater-kashmir) +2",
-        "corroboration: single independent source -> medium confidence",
+        "source: event has 2 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (0.4h ago) +8",
+        "recency: breaking (0.5h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -87,8 +96,7 @@
           "The rescue operations are being conducted in close coordination with the IAF and the civil administration.",
           "To intensify the efforts, specialised avalanche rescue teams of the Army have been deployed in the area, the statement said.",
           "“Equipped with specialised equipment, the teams are conducting a systematic search of the snow-covered terrain to locate and rescue any remaining stranded or missing persons,” the defence ministry said.",
-          "The Army also undertook snow clearance operations at helipads to facilitate helicopter sorties and ensure the smooth movement of relief material and evacuees, it said.",
-          "IAF Launches Rescue, Relief Operations in Avalanche-Hit Kashmir and Ladakh."
+          "The Army also undertook snow clearance operations at helipads to facilitate helicopter sorties and ensure the smooth movement of relief material and evacuees, it said."
         ],
         "bullets": [
           {
@@ -128,12 +136,10 @@
           }
         ],
         "source": "Greater Kashmir",
-        "corroborating": [
-          "Business Today"
-        ],
+        "corroborating": [],
         "url": "https://www.greaterkashmir.com/kashmir/iaf-choppers-rescue-195-civilians-in-avalanche-hit-kashmir-ladakh-12965776"
       },
-      "group_size": 2,
+      "group_size": 1,
       "label": "📰 NEWS",
       "enrichment": "rss"
     },
@@ -185,7 +191,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: breaking (0.5h ago) +8",
+        "recency: breaking (0.6h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 26.4, stack 45, score 45 -> HIGH"
@@ -302,7 +308,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (1.0h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -426,7 +432,7 @@
         "event term: 'chief justice' in summary weight 25.2",
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: state scope (tamil nadu)",
-        "recency: breaking (1.5h ago) +8",
+        "recency: breaking (1.6h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 27.6, stack 44.4, score 44.4 -> HIGH"
@@ -550,7 +556,7 @@
         "event term: 'judgment' in summary weight 10.8",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.7h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 26.4, stack 43.2, score 43.2 -> HIGH"
@@ -662,7 +668,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'sanctions' in title weight 40",
         "scale: national scope",
-        "recency: breaking (2.3h ago) +8",
+        "recency: breaking (2.4h ago) +8",
         "category: international-affairs (importance 1.1) +2.4",
         "geo: national",
         "dominant event 40, stack 26.4, score 40 -> HIGH"
