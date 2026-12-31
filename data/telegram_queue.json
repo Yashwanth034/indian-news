@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:52:11.964039+00:00",
+  "generated_at": "2026-12-31T18:02:19.380630+00:00",
   "count": 10,
   "stories": [
     {
@@ -47,7 +47,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'national security' in title weight 70",
         "scale: national scope",
-        "recency: breaking (1.0h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 70, stack 28.8, score 70 -> URGENT"
@@ -163,7 +163,7 @@
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: fresh (5.0h ago) +4",
+        "recency: fresh (5.1h ago) +4",
         "category: crime-public-safety (importance 1.1) +2.4",
         "geo: national",
         "dominant event 50.4, stack 45, score 50.4 -> HIGH"
@@ -290,7 +290,7 @@
         "event term: 'tariff' in summary weight 24",
         "scale: national scope",
         "scale: multi-state (7 states)",
-        "recency: breaking (2.6h ago) +8",
+        "recency: breaking (2.8h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 49.2, stack 45, score 49.2 -> HIGH"
@@ -412,6 +412,104 @@
       "enrichment": "rss"
     },
     {
+      "event_id": "42504364717b2b9f2495fc85",
+      "story_id": "42504364717b2b9f2495fc85",
+      "headline": "Gurez Avalanche: Over 65 Feared Dead As Massive Snow Slide Buries Village In Jammu And Kashmir",
+      "title": "Gurez Avalanche: Over 65 Feared Dead As Massive Snow Slide Buries Village In Jammu And Kashmir",
+      "summary": "A massive avalanche has buried Gund Gul Sheikh village in Jammu and Kashmir's Gurez region. Over 65 deaths are feared as Army and rescue teams launch operations.",
+      "url": "https://www.thehansindia.com/news/national/gurez-avalanche-over-65-feared-dead-as-massive-snow-slide-buries-village-in-jammu-and-kashmir-1158011",
+      "source": "The Hans India",
+      "primary_source": false,
+      "tier": 2,
+      "category": "weather-disasters",
+      "secondary_categories": [
+        "defence-security"
+      ],
+      "confidence": "medium",
+      "score": 94.2,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-31T15:33:55+00:00",
+      "published_at": "2026-12-31T15:33:55+00:00",
+      "effective_at": "2026-12-31T15:33:55+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "hans-india": {
+          "kind": "independent",
+          "source_ids": [
+            "hans-india"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'Avalanche'",
+        "major: significance event 'avalanche'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (hans-india) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'avalanche' in title weight 44",
+        "event term: 'avalanche' in summary weight 26.4",
+        "scale: state scope (jammu and kashmir)",
+        "recency: breaking (2.5h ago) +8",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national significance (local/state event)",
+        "dominant event 44, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "state",
+      "state": "jammu and kashmir",
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "A massive avalanche has buried Gund Gul Sheikh village in Jammu and Kashmir's Gurez region.",
+          "Over 65 deaths are feared as Army and rescue teams launch operations."
+        ],
+        "body": [],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Jammu"
+          },
+          {
+            "icon": "➡️",
+            "label": "Next",
+            "text": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Over 65 deaths are feared as Army and rescue teams launch operations.",
+            "source": "The Hans India",
+            "item_id": "42504364717b2b9f2495fc85",
+            "composed": false
+          },
+          {
+            "text": "A massive avalanche has buried Gund Gul Sheikh village in Jammu and Kashmir's Gurez region.",
+            "source": "The Hans India",
+            "item_id": "42504364717b2b9f2495fc85",
+            "composed": false
+          }
+        ],
+        "source": "The Hans India",
+        "corroborating": [
+          "BBC News India"
+        ],
+        "url": "https://www.thehansindia.com/news/national/gurez-avalanche-over-65-feared-dead-as-massive-snow-slide-buries-village-in-jammu-and-kashmir-1158011"
+      },
+      "group_size": 2,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
       "event_id": "0a95afcc23531059ebc7f86f",
       "story_id": "0a95afcc23531059ebc7f86f",
       "headline": "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court",
@@ -454,7 +552,7 @@
         "event term: 'appointed' in title weight 36",
         "event term: 'chief justice' in title weight 42",
         "scale: national scope",
-        "recency: breaking (1.9h ago) +8",
+        "recency: breaking (2.1h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 42, stack 45, score 45 -> HIGH"
@@ -524,104 +622,6 @@
       "enrichment": "article"
     },
     {
-      "event_id": "42504364717b2b9f2495fc85",
-      "story_id": "42504364717b2b9f2495fc85",
-      "headline": "Gurez Avalanche: Over 65 Feared Dead As Massive Snow Slide Buries Village In Jammu And Kashmir",
-      "title": "Gurez Avalanche: Over 65 Feared Dead As Massive Snow Slide Buries Village In Jammu And Kashmir",
-      "summary": "A massive avalanche has buried Gund Gul Sheikh village in Jammu and Kashmir's Gurez region. Over 65 deaths are feared as Army and rescue teams launch operations.",
-      "url": "https://www.thehansindia.com/news/national/gurez-avalanche-over-65-feared-dead-as-massive-snow-slide-buries-village-in-jammu-and-kashmir-1158011",
-      "source": "The Hans India",
-      "primary_source": false,
-      "tier": 2,
-      "category": "weather-disasters",
-      "secondary_categories": [
-        "defence-security"
-      ],
-      "confidence": "medium",
-      "score": 94.2,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-31T15:33:55+00:00",
-      "published_at": "2026-12-31T15:33:55+00:00",
-      "effective_at": "2026-12-31T15:33:55+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "hans-india": {
-          "kind": "independent",
-          "source_ids": [
-            "hans-india"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.4 >= 1.2",
-        "major: urgent category",
-        "major: significance event 'Avalanche'",
-        "major: significance event 'avalanche'",
-        "category: weather-disasters (importance 1.4, urgent=True)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (hans-india) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'avalanche' in title weight 44",
-        "event term: 'avalanche' in summary weight 26.4",
-        "scale: state scope (jammu and kashmir)",
-        "recency: breaking (2.3h ago) +8",
-        "category: weather-disasters (importance 1.4) +6",
-        "geo: national significance (local/state event)",
-        "dominant event 44, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "state",
-      "state": "jammu and kashmir",
-      "national_significance": true,
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "A massive avalanche has buried Gund Gul Sheikh village in Jammu and Kashmir's Gurez region.",
-          "Over 65 deaths are feared as Army and rescue teams launch operations."
-        ],
-        "body": [],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Jammu"
-          },
-          {
-            "icon": "➡️",
-            "label": "Next",
-            "text": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Over 65 deaths are feared as Army and rescue teams launch operations.",
-            "source": "The Hans India",
-            "item_id": "42504364717b2b9f2495fc85",
-            "composed": false
-          },
-          {
-            "text": "A massive avalanche has buried Gund Gul Sheikh village in Jammu and Kashmir's Gurez region.",
-            "source": "The Hans India",
-            "item_id": "42504364717b2b9f2495fc85",
-            "composed": false
-          }
-        ],
-        "source": "The Hans India",
-        "corroborating": [
-          "BBC News India"
-        ],
-        "url": "https://www.thehansindia.com/news/national/gurez-avalanche-over-65-feared-dead-as-massive-snow-slide-buries-village-in-jammu-and-kashmir-1158011"
-      },
-      "group_size": 2,
-      "label": "📰 NEWS",
-      "enrichment": "rss"
-    },
-    {
       "event_id": "a1dbaebcc82a3bd0979781df",
       "story_id": "a1dbaebcc82a3bd0979781df",
       "headline": "Trump imposes additional tariffs on refined copper imports; India impact negligible",
@@ -666,7 +666,7 @@
         "event term: 'tariffs' in title weight 40",
         "event term: 'tariff' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (3.2h ago) +4",
+        "recency: fresh (3.3h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 40, stack 45, score 45 -> HIGH"
@@ -790,7 +790,7 @@
         "event term: 'gdp' in title weight 38",
         "event term: 'gdp' in summary weight 22.8",
         "scale: national scope",
-        "recency: fresh (5.5h ago) +4",
+        "recency: fresh (5.6h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 38, stack 45, score 45 -> HIGH"
@@ -915,7 +915,7 @@
         "event term: 'supreme court' in summary weight 26.4",
         "event term: 'final' in summary weight 6",
         "scale: state scope (gujarat)",
-        "recency: fresh (4.3h ago) +4",
+        "recency: fresh (4.5h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 42.4, score 44 -> HIGH"
@@ -1010,7 +1010,7 @@
         "event term: 'chief justice' in title weight 42",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (1.9h ago) +8",
+        "recency: breaking (2.0h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 42, stack 36.4, score 42 -> HIGH"
@@ -1129,7 +1129,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'world cup' in title weight 42",
         "scale: national scope",
-        "recency: fresh (3.9h ago) +4",
+        "recency: fresh (4.1h ago) +4",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 42, stack 20, score 42 -> HIGH"
