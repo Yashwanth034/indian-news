@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T09:51:52.452553+00:00",
-  "count": 12,
+  "generated_at": "2026-12-31T10:02:21.514112+00:00",
+  "count": 11,
   "stories": [
     {
       "event_id": "dfeb7860e30d7264c9c00343",
@@ -47,7 +47,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'flood' in title weight 64",
         "scale: state scope (haryana)",
-        "recency: breaking (1.7h ago) +8",
+        "recency: breaking (1.9h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 64, stack 24, score 64 -> URGENT"
@@ -143,7 +143,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'flood' in title weight 64",
         "scale: state scope (assam)",
-        "recency: fresh (3.9h ago) +4",
+        "recency: fresh (4.0h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 64, stack 19, score 64 -> URGENT"
@@ -252,7 +252,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'election' in title weight 58",
         "scale: state scope (assam)",
-        "recency: breaking (2.3h ago) +8",
+        "recency: breaking (2.5h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 58, stack 19.4, score 58 -> HIGH"
@@ -320,27 +320,37 @@
       "enrichment": "article"
     },
     {
-      "event_id": "92a630b9d7327a6ea36a99d5",
-      "story_id": "92a630b9d7327a6ea36a99d5",
-      "headline": "Avalanche hits Gund Gul Sheikh village in Bandipora, Kashmir; at least 60 feared death",
-      "title": "Avalanche hits Gund Gul Sheikh village in Bandipora, Kashmir; at least 60 feared death",
-      "summary": "J&K Chief Minister Omar Abdullah says around 60 people are feared dead in the avalanche in Gurez",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
-      "source": "The Hindu",
+      "event_id": "de9f8acfccc099e5f91332bc",
+      "story_id": "de9f8acfccc099e5f91332bc",
+      "headline": "28 dead, 35 trapped as avalanche buries village in J-K's Gurez area",
+      "title": "28 dead, 35 trapped as avalanche buries village in J-K's Gurez area",
+      "summary": "Srinagar, Dec 31: A massive avalanche buried a far-flung village in Jammu and Kashmir's Gurez area on Thursday, killing at least 28 people and trapping 35, officials said. The wall of snow came hurtling down the slopes surrounding the high altitude village of Gund Gul Sheikh, about 200 km from Srinagar, swamping homes as the snow fell relentlessly. The village, located along the Line of Control, has been hit by minor avalanches over the last week. The area, which has a huge Army presence given its strategic location, was cut off with no electricity or phone connectivity. The village has a population of only 63. Army jawans worked closely with the district administration to pull out those trapped under the snow, officials said. It was an uphill task with weather conditions deteriorating as the minutes ticked by. Army and Air Force helicopters were kept on standby, ready to be pressed into service as soon as the weather cleared even a bit. Gurez legislator Nazir Ahmed Khan, also known as Nazir Gurezi, said rescue workers were struggling to reach the village. \"Deeply pained by the tragic loss of lives in the avalanche in Jammu and Kashmir's Gurez,\" Defence Minister Rajnath Singh said. Chief Minister Omar Abdullah said he was monitoring the situation. \"Terrible news coming in from Gurez. The death toll caused by the avalanche in GD Sheikh village is yet to be ascertained but all indications are that it will be around 60. The local MLA @NazirGurezi is on the ground in Dawar & is helping to coordinate efforts. \"He informed me of this tragedy earlier this morning. NDRF teams are being mobilised and are making all efforts to reach the affected area,\" he posted on X. PDP president Mehbooba Mufti appealed to the Union Home Minister Amit Shah and the Army to help with rescue and search operations. \"...In village Gund Gulshaik, Tulail, Gurez, around 60 people are reportedly dead and bodies are being recovered. No administrative support has reached yet; locals alone are carrying out rescue,\" Mehbooba said in a post on X. She said two other villages are also severely affected \"Another tragedy is unfolding in Checkwali and Nero villages, with no communication with the population. Request immediate intervention by the J&K Government and Army,\" she added.",
+      "url": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-28-bodies-recovered-around-60-feared-dead-40-still-missing-12969278",
+      "source": "Greater Kashmir",
       "primary_source": false,
       "tier": 2,
       "category": "weather-disasters",
-      "secondary_categories": [],
+      "secondary_categories": [
+        "defence-security",
+        "energy-environment"
+      ],
       "confidence": "high",
-      "score": 57.0,
+      "score": 100.0,
       "priority_score": 45.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-31T08:59:48+00:00",
-      "published_at": "2026-12-31T09:17:03+00:00",
-      "effective_at": "2026-12-31T09:17:03+00:00",
-      "independent_source_groups": 2,
+      "event_time": "2026-12-31T08:20:37+00:00",
+      "published_at": "2026-12-31T08:20:37+00:00",
+      "effective_at": "2026-12-31T08:20:37+00:00",
+      "independent_source_groups": 3,
       "source_groups": {
+        "greater-kashmir": {
+          "kind": "independent",
+          "source_ids": [
+            "greater-kashmir"
+          ],
+          "count": 1
+        },
         "rising-kashmir": {
           "kind": "independent",
           "source_ids": [
@@ -353,138 +363,131 @@
           "source_ids": [
             "the-hindu"
           ],
-          "count": 2
+          "count": 1
         }
       },
       "is_wire_echo": false,
       "status": "queued",
       "reasons": [
+        "rumour: 'reportedly' in summary (penalty 3, overridden)",
         "major: geo national significance",
-        "major: corroborated by 2 independent sources",
+        "major: corroborated by 3 independent sources",
         "major: category importance 1.4 >= 1.2",
         "major: urgent category",
-        "major: significance event 'Avalanche'",
+        "major: significance event 'avalanche'",
+        "major: significance event 'avalanche'",
+        "major: significance event 'avalanche'",
         "major: significance event 'avalanche'",
         "category: weather-disasters (importance 1.4, urgent=True)",
+        "major override dropped penalties: rumour",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (the-hindu) +2",
+        "source: tier 2 (greater-kashmir) +2",
         "source: event has 4 copies, primary source counted once",
-        "corroboration: 2 independent source groups -> high confidence",
+        "corroboration: 3 independent source groups -> high confidence",
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
-        "scale: national scope",
-        "recency: breaking (0.9h ago) +8",
+        "scale: state scope (jammu and kashmir)",
+        "recency: breaking (1.7h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
-        "geo: national",
+        "geo: national significance (local/state event)",
         "dominant event 44, stack 45, score 45 -> HIGH"
       ],
-      "geo_scope": "national",
-      "state": null,
+      "geo_scope": "state",
+      "state": "jammu and kashmir",
       "national_significance": true,
-      "article_sentences": [
-        "At least 60 people were feared dead and around 40 missing as snow buried a village in upper reaches after major avalanches struck the cut-off region in north Kashmir’s Bandipora district on Thursday.",
-        "“Terrible news coming in from Gurez.",
-        "The death toll caused by the avalanche in GG Sheikh village is yet to be ascertained but all indications are that it will be around 60,” said J&K Chief Minister Omar Abdullah.",
-        "Initial reports suggested that avalanches struck Gund Gul Sheikh in Tulail tehsil in Bandipora.",
-        "The village has a cluster of houses, mostly wooden, with a total population of 479 people.",
-        "The village located in the upper reaches is at an altitude of 9,350 feet in the Tulail valley in Bandipora.",
-        "The exact details of casualties and damage to property could not be ascertained because the mobile phones as well as the road link to the area is cut off due to the recent snowfall, with around 10 feet of snow accumulation.",
-        "Unofficial sources suggested more than 20 bodies were recovered by locals.",
-        "National Conference MLA Nazir Gurezi, who is in Dawar, the main town of Gurez, was “helping to coordinate efforts”.",
-        "Meanwhile, the National Disaster Response Force (NDRF) teams were being mobilised to reach the affected area, said Mr. Abdullah.",
-        "Officials said helicopters were put on alert but could not reach the affected area till noon.",
-        "According to the J&K. Police spokesman, joint efforts of the Civil Administration, J&K. Police, Border Road Organisation and local residents were underway “to evacuate the injured to Usangam helipad for their onward airlifting to Bandipora for immediate medical treatment”."
-      ],
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "At least 60 people were feared dead and around 40 missing as snow buried a village in upper reaches after major avalanches struck the cut-off region in north Kashmir’s Bandipora district on Thursday.",
-          "“Terrible news coming in from Gurez."
+          "Srinagar, Dec 31: A massive avalanche buried a far-flung village in Jammu and Kashmir's Gurez area on Thursday, killing at least 28 people and trapping 35, officials said.",
+          "The wall of snow came hurtling down the slopes surrounding the high altitude village of Gund Gul Sheikh, about 200 km from Srinagar, swamping homes as the snow fell relentlessly."
         ],
         "body": [
-          "The death toll caused by the avalanche in GG Sheikh village is yet to be ascertained but all indications are that it will be around 60,” said J&K Chief Minister Omar Abdullah.",
-          "Initial reports suggested that avalanches struck Gund Gul Sheikh in Tulail tehsil in Bandipora.",
-          "The village has a cluster of houses, mostly wooden, with a total population of 479 people.",
-          "The village located in the upper reaches is at an altitude of 9,350 feet in the Tulail valley in Bandipora.",
-          "The exact details of casualties and damage to property could not be ascertained because the mobile phones as well as the road link to the area is cut off due to the recent snowfall, with around 10 feet of snow accumulation.",
-          "Unofficial sources suggested more than 20 bodies were recovered by locals.",
-          "National Conference MLA Nazir Gurezi, who is in Dawar, the main town of Gurez, was “helping to coordinate efforts”.",
-          "Meanwhile, the National Disaster Response Force (NDRF) teams were being mobilised to reach the affected area, said Mr. Abdullah."
+          "The village, located along the Line of Control, has been hit by minor avalanches over the last week.",
+          "The area, which has a huge Army presence given its strategic location, was cut off with no electricity or phone connectivity.",
+          "The village has a population of only 63.",
+          "Army jawans worked closely with the district administration to pull out those trapped under the snow, officials said.",
+          "It was an uphill task with weather conditions deteriorating as the minutes ticked by.",
+          "Army and Air Force helicopters were kept on standby, ready to be pressed into service as soon as the weather cleared even a bit.",
+          "Gurez legislator Nazir Ahmed Khan, also known as Nazir Gurezi, said rescue workers were struggling to reach the village.",
+          "\"Deeply pained by the tragic loss of lives in the avalanche in Jammu and Kashmir's Gurez,\" Defence Minister Rajnath Singh said.",
+          "Chief Minister Omar Abdullah said he was monitoring the situation.",
+          "\"Terrible news coming in from Gurez.",
+          "The death toll caused by the avalanche in GD Sheikh village is yet to be ascertained but all indications are that it will be around 60.",
+          "The local MLA @NazirGurezi is on the ground in Dawar & is helping to coordinate efforts.",
+          "\"He informed me of this tragedy earlier this morning.",
+          "NDRF teams are being mobilised and are making all efforts to reach the affected area,\" he posted on X. PDP president Mehbooba Mufti appealed to the Union Home Minister Amit Shah and the Army to help with rescue and search operations.",
+          "\"...",
+          "No administrative support has reached yet; locals alone are carrying out rescue,\" Mehbooba said in a post on X. She said two other villages are also severely affected \"Another tragedy is unfolding in Checkwali and Nero villages, with no communication with the population.",
+          "Request immediate intervention by the J&K Government and Army,\" she added."
         ],
         "bullets": [
           {
             "icon": "📍",
             "label": "Location",
-            "text": "GG Sheikh village"
+            "text": "Jammu"
           },
           {
             "icon": "👥",
             "label": "Impact",
-            "text": "At least 60 people"
+            "text": "at least 28 people"
           }
         ],
         "sentences": [
           {
-            "text": "At least 60 people were feared dead and around 40 missing as snow buried a village in upper reaches after major avalanches struck the cut-off region in north Kashmir’s Bandipora district on Thursday.",
-            "source": "The Hindu",
-            "item_id": "92a630b9d7327a6ea36a99d5:article",
+            "text": "No administrative support has reached yet; locals alone are carrying out rescue,\" Mehbooba said in a post on X. She said two other villages are also severely affected \"Another tragedy is unfolding in Checkwali and Nero villages, with no communication with the population.",
+            "source": "Greater Kashmir",
+            "item_id": "de9f8acfccc099e5f91332bc",
             "composed": false
           },
           {
-            "text": "Initial reports suggested that avalanches struck Gund Gul Sheikh in Tulail tehsil in Bandipora.",
-            "source": "The Hindu",
-            "item_id": "92a630b9d7327a6ea36a99d5:article",
+            "text": "The wall of snow came hurtling down the slopes surrounding the high altitude village of Gund Gul Sheikh, about 200 km from Srinagar, swamping homes as the snow fell relentlessly.",
+            "source": "Greater Kashmir",
+            "item_id": "de9f8acfccc099e5f91332bc",
             "composed": false
           },
           {
-            "text": "The village has a cluster of houses, mostly wooden, with a total population of 479 people.",
-            "source": "The Hindu",
-            "item_id": "92a630b9d7327a6ea36a99d5:article",
-            "composed": false
-          },
-          {
-            "text": "The death toll caused by the avalanche in GG Sheikh village is yet to be ascertained but all indications are that it will be around 60,” said J&K Chief Minister Omar Abdullah.",
-            "source": "The Hindu",
-            "item_id": "92a630b9d7327a6ea36a99d5:article",
+            "text": "The death toll caused by the avalanche in GD Sheikh village is yet to be ascertained but all indications are that it will be around 60.",
+            "source": "Greater Kashmir",
+            "item_id": "de9f8acfccc099e5f91332bc",
             "composed": false
           }
         ],
-        "source": "The Hindu",
+        "source": "Greater Kashmir",
         "corroborating": [],
-        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece"
+        "url": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-28-bodies-recovered-around-60-feared-dead-40-still-missing-12969278"
       },
-      "group_size": 1,
+      "group_size": 2,
       "label": "📰 NEWS",
-      "enrichment": "article"
+      "enrichment": "rss"
     },
     {
-      "event_id": "2d602010f7d89f6a02db802d",
-      "story_id": "2d602010f7d89f6a02db802d",
-      "headline": "“Deeply Pained by Loss of Lives”: PM Modi Expresses Grief Over Gurez Avalanche, Announces ₹2 Lakh Ex-Gratia",
-      "title": "“Deeply Pained by Loss of Lives”: PM Modi Expresses Grief Over Gurez Avalanche, Announces ₹2 Lakh Ex-Gratia",
-      "summary": "Srinagar, Dec 31 : Prime Minister Narendra Modi on Thursday expressed deep grief over the loss of lives in the Gurez avalanche tragedy in Jammu and Kashmir's Bandipora district and announced an ex-gratia of ₹2 lakh for the next of kin of each deceased and ₹50,000 for those injured. In a post on X, PMO India wrote, \"Deeply pained by the loss of lives in the Bandipora district of Jammu and Kashmir due to an avalanche.\" \"My condolences to the bereaved families in this hour of grief. May the injured recover at the earliest,\" the post reads. \"The authorities are providing all possible assistance. An ex-gratia of Rs. 2 lakh from PMNRF would be given to the next of kin of each of those who lost their lives. The injured would be given Rs. 50,000,\" he added.",
-      "url": "https://risingkashmir.com/jammu-and-kashmir/deeplypainedpmmodigurezavalanche-12969942",
-      "source": "Rising Kashmir",
+      "event_id": "da58c302b63c75b6573edaf1",
+      "story_id": "da58c302b63c75b6573edaf1",
+      "headline": "Gurez avalanche: Rajnath says Armed Forces actively assisting rescue operations",
+      "title": "Gurez avalanche: Rajnath says Armed Forces actively assisting rescue operations",
+      "summary": "Srinagar, Dec 31: Defence Minister Rajnath Singh on Thursday expressed deep grief over the loss of lives in the massive avalanche in Gurez area of north Kashmir’s Bandipora district, saying the Armed Forces were actively assisting the administration in rescue operations. In a post on X, Singh said, “Deeply pained by the tragic loss of lives in the avalanche in Gurez, Bandipora district of Jammu & Kashmir. My heartfelt condolences to the families who have lost their loved ones.” “I pray for the safety of those still missing and the speedy recovery of the injured. Our Armed Forces are actively assisting the administration in rescue operations and every possible effort is being made to help those affected by this tragedy,” he added. —(KNO)",
+      "url": "https://www.greaterkashmir.com/jammu-kashmir/gurez-avalanche-rajnath-says-armed-forces-actively-assisting-rescue-operations-12969793",
+      "source": "Greater Kashmir",
       "primary_source": false,
-      "tier": 3,
+      "tier": 2,
       "category": "weather-disasters",
       "secondary_categories": [
-        "national-politics"
+        "defence-security"
       ],
       "confidence": "medium",
       "score": 100.0,
       "priority_score": 45.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-31T09:48:11+00:00",
-      "published_at": "2026-12-31T09:48:11+00:00",
-      "effective_at": "2026-12-31T09:48:11+00:00",
+      "event_time": "2026-12-31T09:31:36+00:00",
+      "published_at": "2026-12-31T09:31:36+00:00",
+      "effective_at": "2026-12-31T09:31:36+00:00",
       "independent_source_groups": 1,
       "source_groups": {
-        "rising-kashmir": {
+        "greater-kashmir": {
           "kind": "independent",
           "source_ids": [
-            "rising-kashmir"
+            "greater-kashmir"
           ],
           "count": 1
         }
@@ -495,17 +498,17 @@
         "major: geo national significance",
         "major: category importance 1.4 >= 1.2",
         "major: urgent category",
-        "major: significance event 'Avalanche'",
+        "major: significance event 'avalanche'",
         "major: significance event 'avalanche'",
         "major: significance event 'avalanche'",
         "category: weather-disasters (importance 1.4, urgent=True)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (rising-kashmir) +1",
+        "source: tier 2 (greater-kashmir) +2",
         "corroboration: single independent source -> medium confidence",
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (0.1h ago) +8",
+        "recency: breaking (0.5h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -513,53 +516,43 @@
       "geo_scope": "state",
       "state": "jammu and kashmir",
       "national_significance": true,
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "Srinagar, Dec 31: Prime Minister Narendra Modi on Thursday expressed deep grief over the loss of lives in the Gurez avalanche tragedy in Jammu and Kashmir's Bandipora district and announced an ex-gratia of ₹2 lakh for the next of kin of each deceased and ₹50,000 for those injured.",
-          "In a post on X, PMO India wrote, \"Deeply pained by the loss of lives in the Bandipora district of Jammu and Kashmir due to an avalanche.\" \"My condolences to the bereaved families in this hour of grief."
+          "Srinagar, Dec 31: Defence Minister Rajnath Singh on Thursday expressed deep grief over the loss of lives in the massive avalanche in Gurez area of north Kashmir’s Bandipora district, saying the Armed Forces were actively assisting the administration in rescue operations.",
+          "In a post on X, Singh said, “Deeply pained by the tragic loss of lives in the avalanche in Gurez, Bandipora district of Jammu & Kashmir."
         ],
         "body": [
-          "May the injured recover at the earliest,\" the post reads.",
-          "\"The authorities are providing all possible assistance.",
-          "An ex-gratia of Rs.",
-          "2 lakh from PMNRF would be given to the next of kin of each of those who lost their lives.",
-          "The injured would be given Rs.",
-          "50,000,\" he added."
+          "My heartfelt condolences to the families who have lost their loved ones.” “I pray for the safety of those still missing and the speedy recovery of the injured.",
+          "Our Armed Forces are actively assisting the administration in rescue operations and every possible effort is being made to help those affected by this tragedy,” he added."
         ],
         "bullets": [
           {
             "icon": "📍",
             "label": "Location",
-            "text": "Jammu"
+            "text": "Gurez area"
           }
         ],
         "sentences": [
           {
-            "text": "Srinagar, Dec 31: Prime Minister Narendra Modi on Thursday expressed deep grief over the loss of lives in the Gurez avalanche tragedy in Jammu and Kashmir's Bandipora district and announced an ex-gratia of ₹2 lakh for the next of kin of each deceased and ₹50,000 for those injured.",
-            "source": "Rising Kashmir",
-            "item_id": "2d602010f7d89f6a02db802d",
+            "text": "Srinagar, Dec 31: Defence Minister Rajnath Singh on Thursday expressed deep grief over the loss of lives in the massive avalanche in Gurez area of north Kashmir’s Bandipora district, saying the Armed Forces were actively assisting the administration in rescue operations.",
+            "source": "Greater Kashmir",
+            "item_id": "da58c302b63c75b6573edaf1",
             "composed": false
           },
           {
-            "text": "2 lakh from PMNRF would be given to the next of kin of each of those who lost their lives.",
-            "source": "Rising Kashmir",
-            "item_id": "2d602010f7d89f6a02db802d",
-            "composed": false
-          },
-          {
-            "text": "May the injured recover at the earliest,\" the post reads.",
-            "source": "Rising Kashmir",
-            "item_id": "2d602010f7d89f6a02db802d",
+            "text": "In a post on X, Singh said, “Deeply pained by the tragic loss of lives in the avalanche in Gurez, Bandipora district of Jammu & Kashmir.",
+            "source": "Greater Kashmir",
+            "item_id": "da58c302b63c75b6573edaf1",
             "composed": false
           }
         ],
-        "source": "Rising Kashmir",
+        "source": "Greater Kashmir",
         "corroborating": [],
-        "url": "https://risingkashmir.com/jammu-and-kashmir/deeplypainedpmmodigurezavalanche-12969942"
+        "url": "https://www.greaterkashmir.com/jammu-kashmir/gurez-avalanche-rajnath-says-armed-forces-actively-assisting-rescue-operations-12969793"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
       "enrichment": "rss"
     },
     {
@@ -607,7 +600,7 @@
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (1.5h ago) +8",
+        "recency: breaking (1.7h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -692,137 +685,6 @@
       "enrichment": "article"
     },
     {
-      "event_id": "a0f5baf29fe16afdd83b311c",
-      "story_id": "a0f5baf29fe16afdd83b311c",
-      "headline": "28 dead, over 60 missing in Gurez avalanche as J&K hit by worst disaster in years",
-      "title": "28 dead, over 60 missing in Gurez avalanche as J&K hit by worst disaster in years",
-      "summary": "28 dead, over 60 missing in Gurez avalanche as J&K hit by worst disaster in years",
-      "url": "https://www.indiatoday.in/india/story/jammu-and-kashmir-gurez-avalanche-buries-tulail-valley-village-army-base-several-feared-missing-signal-cut-one-of-the-biggest-3072479-2026-12-31",
-      "source": "India Today",
-      "primary_source": false,
-      "tier": 2,
-      "category": "weather-disasters",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 60.0,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-31T07:34:46+00:00",
-      "published_at": "2026-12-31T07:34:46+00:00",
-      "effective_at": "2026-12-31T07:34:46+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "indiatoday": {
-          "kind": "independent",
-          "source_ids": [
-            "india-today"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.4 >= 1.2",
-        "major: urgent category",
-        "major: significance event 'avalanche'",
-        "major: significance event 'disaster'",
-        "major: significance event 'avalanche'",
-        "major: significance event 'disaster'",
-        "category: weather-disasters (importance 1.4, urgent=True)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (india-today) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'avalanche' in title weight 44",
-        "event term: 'avalanche' in summary weight 26.4",
-        "scale: national scope",
-        "recency: breaking (2.3h ago) +8",
-        "category: weather-disasters (importance 1.4) +6",
-        "geo: national",
-        "dominant event 44, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "article_sentences": [
-        "Chief Minister Omar Abdullah said over 60 people are feared dead after a massive avalanche struck Tulail Valley of Jammu and Kashmir's Gurez region, describing it as one of the worst disasters in the region's recent history.",
-        "The snowslide buried several houses and an Army unit base, while snapped mobile signals and blocked roads are hampering rescue operations.",
-        "A massive avalanche hit GG Sheikh village in the Tulail Valley of Jammu and Kashmir's Gurez region, burying the village and an Army unit base.",
-        "Chief Minister Omar Abdullah said over 60 people are feared dead, describing it as one of the worst disasters in the region's recent history.",
-        "Abdullah said in a tweet that there were strong indications that the death toll from the avalanche in GG Sheikh (Gund Gul Sheikh) village in the Tulail area of Gurez Valley could cross 60.",
-        "\"The local MLA @NazirGurezi is on the ground in Dawar and is helping to coordinate efforts.",
-        "He informed me of the tragedy earlier this morning.",
-        "NDRF teams are being mobilised and are making all efforts to reach the affected area.",
-        "The administration has also reached out to local Army formations to mobilise Army units in the area to attempt to reach the village,\" he tweeted.",
-        "Gurez MLA Nazir Ahmad Gurezi, who is on the ground, broke down while speaking to India Today.",
-        "When asked about the latest information he could share, he repeatedly said, \"I can't tell you anything right now.\"",
-        "All roads leading to the affected area have been blocked, making it difficult for rescue teams to reach the location."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "Chief Minister Omar Abdullah said over 60 people are feared dead after a massive avalanche struck Tulail Valley of Jammu and Kashmir's Gurez region, describing it as one of the worst disasters in the region's recent history.",
-          "The snowslide buried several houses and an Army unit base, while snapped mobile signals and blocked roads are hampering rescue operations."
-        ],
-        "body": [
-          "A massive avalanche hit GG Sheikh village in the Tulail Valley of Jammu and Kashmir's Gurez region, burying the village and an Army unit base.",
-          "Chief Minister Omar Abdullah said over 60 people are feared dead, describing it as one of the worst disasters in the region's recent history.",
-          "Abdullah said in a tweet that there were strong indications that the death toll from the avalanche in GG Sheikh (Gund Gul Sheikh) village in the Tulail area of Gurez Valley could cross 60.",
-          "\"The local MLA @NazirGurezi is on the ground in Dawar and is helping to coordinate efforts.",
-          "He informed me of the tragedy earlier this morning.",
-          "NDRF teams are being mobilised and are making all efforts to reach the affected area.",
-          "The administration has also reached out to local Army formations to mobilise Army units in the area to attempt to reach the village,\" he tweeted.",
-          "Gurez MLA Nazir Ahmad Gurezi, who is on the ground, broke down while speaking to India Today."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "GG Sheikh"
-          },
-          {
-            "icon": "👥",
-            "label": "Impact",
-            "text": "over 60 people"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Chief Minister Omar Abdullah said over 60 people are feared dead after a massive avalanche struck Tulail Valley of Jammu and Kashmir's Gurez region, describing it as one of the worst disasters in the region's recent history.",
-            "source": "India Today",
-            "item_id": "a0f5baf29fe16afdd83b311c:article",
-            "composed": false
-          },
-          {
-            "text": "Abdullah said in a tweet that there were strong indications that the death toll from the avalanche in GG Sheikh (Gund Gul Sheikh) village in the Tulail area of Gurez Valley could cross 60.",
-            "source": "India Today",
-            "item_id": "a0f5baf29fe16afdd83b311c:article",
-            "composed": false
-          },
-          {
-            "text": "\"The local MLA @NazirGurezi is on the ground in Dawar and is helping to coordinate efforts.",
-            "source": "India Today",
-            "item_id": "a0f5baf29fe16afdd83b311c:article",
-            "composed": false
-          },
-          {
-            "text": "Gurez MLA Nazir Ahmad Gurezi, who is on the ground, broke down while speaking to India Today.",
-            "source": "India Today",
-            "item_id": "a0f5baf29fe16afdd83b311c:article",
-            "composed": false
-          }
-        ],
-        "source": "India Today",
-        "corroborating": [],
-        "url": "https://www.indiatoday.in/india/story/jammu-and-kashmir-gurez-avalanche-buries-tulail-valley-village-army-base-several-feared-missing-signal-cut-one-of-the-biggest-3072479-2026-12-31"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
       "event_id": "98c6ca2602609c0ef10bb9fe",
       "story_id": "98c6ca2602609c0ef10bb9fe",
       "headline": "China concerns, corruption allegations test Arunachal through 2026",
@@ -879,7 +741,7 @@
         "event term: 'supreme court' in summary weight 26.4",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (2.9h ago) +8",
+        "recency: fresh (3.0h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 38.4, stack 45, score 45 -> HIGH"
@@ -977,121 +839,6 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "456214a275b321c3bb048ca9",
-      "story_id": "456214a275b321c3bb048ca9",
-      "headline": "Centre Appoints Former Supreme Court Judge Satish Chandra Sharma To Head Delimitation Commission",
-      "title": "Centre Appoints Former Supreme Court Judge Satish Chandra Sharma To Head Delimitation Commission",
-      "summary": "The Centre appoints retired Supreme Court judge Justice Satish Chandra Sharma as chairperson of the Delimitation Commission under the Delimitation Act, 2026.",
-      "url": "https://www.thehansindia.com/news/national/centre-appoints-former-supreme-court-judge-satish-chandra-sharma-to-head-delimitation-commission-1157889",
-      "source": "The Hans India",
-      "primary_source": false,
-      "tier": 2,
-      "category": "courts-law",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 100.0,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-31T06:41:09+00:00",
-      "published_at": "2026-12-31T06:41:09+00:00",
-      "effective_at": "2026-12-31T06:41:09+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "hans-india": {
-          "kind": "independent",
-          "source_ids": [
-            "hans-india"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.1 >= 1.1",
-        "category: courts-law (importance 1.1, urgent=False)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (hans-india) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'supreme court' in title weight 44",
-        "event term: 'supreme court' in summary weight 26.4",
-        "scale: national scope",
-        "recency: fresh (3.2h ago) +4",
-        "category: courts-law (importance 1.1) +2.4",
-        "geo: national",
-        "dominant event 44, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "article_sentences": [
-        "The Centre appoints retired Supreme Court judge Justice Satish Chandra Sharma as chairperson of the Delimitation Commission under the Delimitation Act, 2026.",
-        "The Centre has appointed former Supreme Court judge Justice Satish Chandra Sharma as the chairperson of the Delimitation Commission constituted under the Delimitation Act, 2026.",
-        "The appointment was notified by the Ministry of Law and Justice on December 30.",
-        "The Commission has been set up under Section 3 of the Delimitation Act, 2026, which provides the legal framework for carrying out the delimitation exercise.",
-        "According to the notification, Chief Election Commissioner Gyanesh Kumar will serve as an ex-officio member of the Commission.",
-        "State Election Commissioners of the respective states concerned will also be included as ex-officio members.",
-        "The government notification states that the Commission will function for a period of two years from the date the notification is published.",
-        "Justice Sharma will lead the body responsible for undertaking the delimitation process under the provisions of the newly enacted law.",
-        "The Commission's composition includes the chairperson and the designated election officials as ex-officio members.",
-        "On 29th November 2026, Justice Satish Chandra Sharma retired from the Supreme Court.",
-        "The appointment of the chairperson comes just after he retired from his judicial career.",
-        "He had raised the hackles of the public after the reports of his son serving as standing counsellor of the Election Commission of India."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "The Centre appoints retired Supreme Court judge Justice Satish Chandra Sharma as chairperson of the Delimitation Commission under the Delimitation Act, 2026.",
-          "The Centre has appointed former Supreme Court judge Justice Satish Chandra Sharma as the chairperson of the Delimitation Commission constituted under the Delimitation Act, 2026."
-        ],
-        "body": [
-          "The appointment was notified by the Ministry of Law and Justice on December 30.",
-          "The Commission has been set up under Section 3 of the Delimitation Act, 2026, which provides the legal framework for carrying out the delimitation exercise.",
-          "According to the notification, Chief Election Commissioner Gyanesh Kumar will serve as an ex-officio member of the Commission.",
-          "State Election Commissioners of the respective states concerned will also be included as ex-officio members.",
-          "The government notification states that the Commission will function for a period of two years from the date the notification is published.",
-          "Justice Sharma will lead the body responsible for undertaking the delimitation process under the provisions of the newly enacted law.",
-          "The Commission's composition includes the chairperson and the designated election officials as ex-officio members.",
-          "On 29th November 2026, Justice Satish Chandra Sharma retired from the Supreme Court."
-        ],
-        "bullets": [],
-        "sentences": [
-          {
-            "text": "On 29th November 2026, Justice Satish Chandra Sharma retired from the Supreme Court.",
-            "source": "The Hans India",
-            "item_id": "456214a275b321c3bb048ca9:article",
-            "composed": false
-          },
-          {
-            "text": "The appointment was notified by the Ministry of Law and Justice on December 30.",
-            "source": "The Hans India",
-            "item_id": "456214a275b321c3bb048ca9:article",
-            "composed": false
-          },
-          {
-            "text": "The Commission has been set up under Section 3 of the Delimitation Act, 2026, which provides the legal framework for carrying out the delimitation exercise.",
-            "source": "The Hans India",
-            "item_id": "456214a275b321c3bb048ca9:article",
-            "composed": false
-          },
-          {
-            "text": "The Centre appoints retired Supreme Court judge Justice Satish Chandra Sharma as chairperson of the Delimitation Commission under the Delimitation Act, 2026.",
-            "source": "The Hans India",
-            "item_id": "456214a275b321c3bb048ca9:article",
-            "composed": false
-          }
-        ],
-        "source": "The Hans India",
-        "corroborating": [],
-        "url": "https://www.thehansindia.com/news/national/centre-appoints-former-supreme-court-judge-satish-chandra-sharma-to-head-delimitation-commission-1157889"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
       "event_id": "46f2b2afbe31e0ccc9a1be21",
       "story_id": "46f2b2afbe31e0ccc9a1be21",
       "headline": "Tamil Nadu Moves Supreme Court Against Madras High Court Quashing Backward Class Quota For Christian Communities",
@@ -1133,7 +880,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: fresh (4.3h ago) +4",
+        "recency: fresh (4.5h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 26.4, score 44 -> HIGH"
@@ -1242,7 +989,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'floods' in summary weight 38.4",
         "scale: national scope",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 38.4, stack 30, score 38.4 -> HIGH"
@@ -1278,6 +1025,105 @@
         "source": "Times of India",
         "corroborating": [],
         "url": "https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-down-what-the-ddos-attack-detected-error-means-and-what-to-do-now/articleshow/137194386.cms"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
+      "event_id": "19731a5bca3903fd96f2938e",
+      "story_id": "19731a5bca3903fd96f2938e",
+      "headline": "Cold wave eases in Kashmir, Srinagar at minus 4°C, Gulmarg minus 9.9°C, Sonamarg coldest at minus 13°C",
+      "title": "Cold wave eases in Kashmir, Srinagar at minus 4°C, Gulmarg minus 9.9°C, Sonamarg coldest at minus 13°C",
+      "summary": "Srinagar, Dec 31: After recording the coldest night of the season, Kashmir witnessed a significant rise in minimum temperatures on Thursday, bringing some relief from the intense cold wave. As per data compiled by Kashmir Weather, Srinagar recorded minus 4.0°C, a rise of 4.3 degrees from Wednesday's season lowest of minus 8.3°C. Pahalgam recorded minus 6.0°C, warming by 7.0 degrees from minus 13.0°C recorded on Wednesday, while Gulmarg settled at minus 9.9°C, up by 3.1 degrees from minus 13.0°C a day earlier. Sonamarg was the coldest place in Kashmir at minus 13.0°C, followed by Gulmarg at minus 9.9°C and Sutharan at minus 8.2°C. Among other places in Kashmir, Qazigund recorded minus 4.0°C, Kupwara minus 4.4°C, Kokernag minus 5.0°C, Ganderbal minus 3.7°C, Baramulla minus 5.3°C, Budgam minus 4.3°C, Pulwama minus 6.8°C, Khudwani minus 3.0°C, Kulgam minus 7.8°C, Shopian minus 6.7°C, Larnoo minus 6.2°C, Zethan Rafiabad minus 5.3°C, Beerwah minus 6.3°C and Khag minus 5.6°C. In Jammu region, Jammu recorded 5.5°C, Banihal 2.4°C, Batote 2.6°C, Katra 7.5°C, Bhaderwah minus 2.5°C, Kishtwar 1.3°C, Kathua 7.8°C, Samba 3.6°C, Poonch 5.4°C and Rajouri 4.2°C. In Ladakh, Leh recorded minus 15.9°C.(GNS)",
+      "url": "https://www.greaterkashmir.com/kashmir/cold-wave-eases-in-kashmir-srinagar-at-minus-4c-gulmarg-minus-99c-sonamarg-coldest-at-minus-13c-12967211",
+      "source": "Greater Kashmir",
+      "primary_source": false,
+      "tier": 2,
+      "category": "weather-disasters",
+      "secondary_categories": [],
+      "confidence": "high",
+      "score": 86.4,
+      "priority_score": 38.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2026-12-31T03:29:50+00:00",
+      "published_at": "2026-12-31T04:04:52+00:00",
+      "effective_at": "2026-12-31T04:04:52+00:00",
+      "independent_source_groups": 2,
+      "source_groups": {
+        "rising-kashmir": {
+          "kind": "independent",
+          "source_ids": [
+            "rising-kashmir"
+          ],
+          "count": 2
+        },
+        "greater-kashmir": {
+          "kind": "independent",
+          "source_ids": [
+            "greater-kashmir"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: corroborated by 2 independent sources",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'Cold wave'",
+        "major: significance event 'cold wave'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (greater-kashmir) +2",
+        "source: event has 3 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
+        "scale: national scope",
+        "scale: multi-state (2 states)",
+        "recency: fresh (6.5h ago) +4",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national",
+        "dominant event 0, stack 38, score 38 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": "jammu and kashmir",
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "Srinagar, Dec 31: After recording the coldest night of the season, Kashmir witnessed a significant rise in minimum temperatures on Thursday, bringing some relief from the intense cold wave.",
+          "As per data compiled by Kashmir Weather, Srinagar recorded minus 4.0°C, a rise of 4.3 degrees from Wednesday's season lowest of minus 8.3°C. Pahalgam recorded minus 6.0°C, warming by 7.0 degrees from minus 13.0°C recorded on Wednesday, while Gulmarg settled at minus 9.9°C, up by 3.1 degrees from minus 13.0°C a day earlier."
+        ],
+        "body": [
+          "Sonamarg was the coldest place in Kashmir at minus 13.0°C, followed by Gulmarg at minus 9.9°C and Sutharan at minus 8.2°C. Among other places in Kashmir, Qazigund recorded minus 4.0°C, Kupwara minus 4.4°C, Kokernag minus 5.0°C, Ganderbal minus 3.7°C, Baramulla minus 5.3°C, Budgam minus 4.3°C, Pulwama minus 6.8°C, Khudwani minus 3.0°C, Kulgam minus 7.8°C, Shopian minus 6.7°C, Larnoo minus 6.2°C, Zethan Rafiabad minus 5.3°C, Beerwah minus 6.3°C and Khag minus 5.6°C. In Jammu region, Jammu recorded 5.5°C, Banihal 2.4°C, Batote 2.6°C, Katra 7.5°C, Bhaderwah minus 2.5°C, Kishtwar 1.3°C, Kathua 7.8°C, Samba 3.6°C, Poonch 5.4°C and Rajouri 4.2°C. In Ladakh, Leh recorded minus 15.9°C.(GNS)."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Kashmir"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "As per data compiled by Kashmir Weather, Srinagar recorded minus 4.0°C, a rise of 4.3 degrees from Wednesday's season lowest of minus 8.3°C. Pahalgam recorded minus 6.0°C, warming by 7.0 degrees from minus 13.0°C recorded on Wednesday, while Gulmarg settled at minus 9.9°C, up by 3.1 degrees from minus 13.0°C a day earlier.",
+            "source": "Greater Kashmir",
+            "item_id": "19731a5bca3903fd96f2938e",
+            "composed": false
+          },
+          {
+            "text": "Srinagar, Dec 31: After recording the coldest night of the season, Kashmir witnessed a significant rise in minimum temperatures on Thursday, bringing some relief from the intense cold wave.",
+            "source": "Greater Kashmir",
+            "item_id": "19731a5bca3903fd96f2938e",
+            "composed": false
+          }
+        ],
+        "source": "Greater Kashmir",
+        "corroborating": [],
+        "url": "https://www.greaterkashmir.com/kashmir/cold-wave-eases-in-kashmir-srinagar-at-minus-4c-gulmarg-minus-99c-sonamarg-coldest-at-minus-13c-12967211"
       },
       "group_size": 1,
       "label": "📰 NEWS",
@@ -1324,7 +1170,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'gdp' in title weight 38",
         "scale: national scope",
-        "recency: breaking (2.0h ago) +8",
+        "recency: breaking (2.2h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 38, stack 27.6, score 38 -> HIGH"
