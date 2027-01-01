@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T00:22:19.587357+00:00",
-  "count": 3,
+  "generated_at": "2027-01-01T00:32:06.070852+00:00",
+  "count": 4,
   "stories": [
     {
       "event_id": "d87e3a239073cd535afdf1eb",
@@ -48,7 +48,7 @@
         "event term: 'pandemic' in summary weight 49.2",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: fresh (5.3h ago) +4",
+        "recency: fresh (5.4h ago) +4",
         "category: business-industry (importance 1) +1.2",
         "geo: national",
         "dominant event 49.2, stack 31.2, score 49.2 -> HIGH"
@@ -233,7 +233,7 @@
         "event term: 'avalanche' in summary weight 26.4",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (1.1h ago) +8",
+        "recency: breaking (1.2h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -337,7 +337,7 @@
         "event term: 'cabinet clears' in title weight 44",
         "event term: 'cabinet approves' in summary weight 26.4",
         "scale: state scope (uttar pradesh)",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.8h ago) +8",
         "category: transport-infrastructure (importance 1) +1.2",
         "geo: state",
         "dominant event 44, stack 41.2, score 44 -> HIGH"
@@ -408,6 +408,133 @@
       },
       "group_size": 1,
       "label": "📰 NEWS",
+      "enrichment": "article"
+    },
+    {
+      "event_id": "9fbc2be991f59177fdc4b45b",
+      "story_id": "9fbc2be991f59177fdc4b45b",
+      "headline": "Delhi New Year weather: Severe cold wave alert, temperature may stay low as rain likely from Jan 2",
+      "title": "Delhi New Year weather: Severe cold wave alert, temperature may stay low as rain likely from Jan 2",
+      "summary": "The system is expected to bring rainfall and snowfall across Jammu and Kashmir and other Himalayan regions.",
+      "url": "https://www.businesstoday.in/india/story/delhi-new-year-weather-severe-cold-wave-alert-temperature-may-stay-low-as-rain-likely-from-jan-2-576703-2027-01-01",
+      "source": "Business Today",
+      "primary_source": false,
+      "tier": 3,
+      "category": "weather-disasters",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 89.2,
+      "priority_score": 40.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2027-01-01T00:20:09+00:00",
+      "published_at": "2027-01-01T00:20:09+00:00",
+      "effective_at": "2027-01-01T00:20:09+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "indiatoday": {
+          "kind": "independent",
+          "source_ids": [
+            "business-today"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'cold wave'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (business-today) +1",
+        "source: specialist (business-today) +5",
+        "corroboration: single independent source -> medium confidence",
+        "scale: national scope",
+        "scale: multi-state (2 states)",
+        "recency: breaking (0.2h ago) +8",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national",
+        "dominant event 0, stack 40, score 40 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": "delhi",
+      "national_significance": true,
+      "article_sentences": [
+        "IMD Scientist Dr Naresh Kumar said dry northwesterly winds from the Himalayas, following an active western disturbance, have led to the sharp fall in temperatures.",
+        "\"Dry northwesterly winds from the Himalayas following an active western disturbance have caused a sharp drop in temperatures over the past two days, with Palam recording 2.8°C and Punjab 0.3°C,\" Kumar said.",
+        "He added that a severe cold wave warning has been issued for the morning of January 1, followed by a cold wave alert the next day.",
+        "The weather conditions are expected to change again from January 2, when a fresh western disturbance is likely to affect northwest India.",
+        "\"A fresh western disturbance will affect northwest India from January 2; light to moderate rainfall or snowfall is expected in the Himalayan region,\" Kumar said.",
+        "The system is expected to bring rainfall and snowfall across Jammu and Kashmir and other Himalayan regions.",
+        "Delhi woke up to a chilly and misty morning on Thursday, with the temperature recorded at 8.8 degrees Celsius at 5:30 am.",
+        "At the Safdarjung observatory, relative humidity stood at 87 per cent, while southwesterly winds blew at a speed of 5.6 kmph.",
+        "The maximum temperature in Delhi is expected to reach around 18 degrees Celsius, while humidity levels are likely to remain between 70 and 95 per cent.",
+        "Must Read: EV, petrol or diesel cars: Who will win a winter road trip to the hills?",
+        "The cold weather is not the only concern for Delhi residents.",
+        "Air quality remained in the very poor category on the final morning of the year."
+      ],
+      "public_label": "⚡ JUST IN",
+      "briefing": {
+        "opening": [
+          "IMD Scientist Dr Naresh Kumar said dry northwesterly winds from the Himalayas, following an active western disturbance, have led to the sharp fall in temperatures.",
+          "\"Dry northwesterly winds from the Himalayas following an active western disturbance have caused a sharp drop in temperatures over the past two days, with Palam recording 2.8°C and Punjab 0.3°C,\" Kumar said."
+        ],
+        "body": [
+          "He added that a severe cold wave warning has been issued for the morning of January 1, followed by a cold wave alert the next day.",
+          "\"A fresh western disturbance will affect northwest India from January 2; light to moderate rainfall or snowfall is expected in the Himalayan region,\" Kumar said.",
+          "The system is expected to bring rainfall and snowfall across Jammu and Kashmir and other Himalayan regions.",
+          "Delhi woke up to a chilly and misty morning on Thursday, with the temperature recorded at 8.8 degrees Celsius at 5:30 am.",
+          "At the Safdarjung observatory, relative humidity stood at 87 per cent, while southwesterly winds blew at a speed of 5.6 kmph.",
+          "The maximum temperature in Delhi is expected to reach around 18 degrees Celsius, while humidity levels are likely to remain between 70 and 95 per cent.",
+          "Must Read: EV, petrol or diesel cars: Who will win a winter road trip to the hills?"
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Jammu"
+          },
+          {
+            "icon": "➡️",
+            "label": "Next",
+            "text": "The weather conditions are expected to change again from January 2, when a fresh western disturbance is likely to affect northwest India."
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Delhi woke up to a chilly and misty morning on Thursday, with the temperature recorded at 8.8 degrees Celsius at 5:30 am.",
+            "source": "Business Today",
+            "item_id": "9fbc2be991f59177fdc4b45b:article",
+            "composed": false
+          },
+          {
+            "text": "The weather conditions are expected to change again from January 2, when a fresh western disturbance is likely to affect northwest India.",
+            "source": "Business Today",
+            "item_id": "9fbc2be991f59177fdc4b45b:article",
+            "composed": false
+          },
+          {
+            "text": "The maximum temperature in Delhi is expected to reach around 18 degrees Celsius, while humidity levels are likely to remain between 70 and 95 per cent.",
+            "source": "Business Today",
+            "item_id": "9fbc2be991f59177fdc4b45b:article",
+            "composed": false
+          },
+          {
+            "text": "He added that a severe cold wave warning has been issued for the morning of January 1, followed by a cold wave alert the next day.",
+            "source": "Business Today",
+            "item_id": "9fbc2be991f59177fdc4b45b:article",
+            "composed": false
+          }
+        ],
+        "source": "Business Today",
+        "corroborating": [],
+        "url": "https://www.businesstoday.in/india/story/delhi-new-year-weather-severe-cold-wave-alert-temperature-may-stay-low-as-rain-likely-from-jan-2-576703-2027-01-01"
+      },
+      "group_size": 1,
+      "label": "⚡ JUST IN",
       "enrichment": "article"
     }
   ]
