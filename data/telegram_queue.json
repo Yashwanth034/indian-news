@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T03:02:37.568425+00:00",
-  "count": 15,
+  "generated_at": "2027-01-01T03:12:31.158951+00:00",
+  "count": 12,
   "stories": [
     {
       "event_id": "1b707cd16fb347b9e7049410",
@@ -48,7 +48,7 @@
         "event term: 'epidemic' in title weight 70",
         "event term: 'epidemic' in summary weight 42",
         "scale: national scope",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: education (importance 0.9) +0",
         "geo: national",
         "dominant event 70, stack 45, score 70 -> URGENT"
@@ -189,7 +189,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (0.5h ago) +8",
+        "recency: breaking (0.7h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national",
         "dominant event 49.2, stack 45, score 49.2 -> HIGH"
@@ -330,7 +330,7 @@
         "event term: 'blackout' in summary weight 24",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: fresh (7.6h ago) +4",
+        "recency: fresh (7.8h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -468,38 +468,40 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "f32ad67ab66f7c7b08711096",
-      "story_id": "f32ad67ab66f7c7b08711096",
-      "headline": "Kashmir Chamber of Horticulture expresses grief over Gurez avalanche tragedy",
-      "title": "Kashmir Chamber of Horticulture expresses grief over Gurez avalanche tragedy",
-      "summary": "Srinagar, Dec 31: The Kashmir Chamber of Horticulture expressed profound grief over the tragic loss of precious lives caused by the avalanche in Gurez. President Hakim Khalid, as per a statement, during an emergency meeting of the chamber has expressed solidarity with the bereaved families during these testing moments. Hakim said that we are extremely saddened upon hearing this news. Kashmir Chamber of Horticulture while acknowledging the services rendered by the common citizens and the Government has urged the administration to further expedite the process of rescue relief and rehabilitation of the affected.",
-      "url": "https://www.greaterkashmir.com/kashmir/kashmir-chamber-of-horticulture-expresses-grief-over-gurez-avalanche-tragedy-12974176",
-      "source": "Greater Kashmir",
+      "event_id": "2d602010f7d89f6a02db802d",
+      "story_id": "2d602010f7d89f6a02db802d",
+      "headline": "Maldives President Muizzu Offers Condolences to PM Modi Over Gurez Avalanche Tragedy",
+      "title": "Maldives President Muizzu Offers Condolences to PM Modi Over Gurez Avalanche Tragedy",
+      "summary": "PM Modi also expressed deep grief over the loss of life in the avalanche in Jammu and Kashmir's Bandipora district and announced an ex-gratia of Rs 2 lakh from the Prime Minister's National Relief Fund (PMNRF) for the next of kin of each deceased. The injured will receive Rs 50,000 each.",
+      "url": "https://www.deccanchronicle.com/world/maldives-president-muizzu-offers-condolences-to-pm-modi-over-gurez-avalanche-tragedy-2019064",
+      "source": "Deccan Chronicle",
       "primary_source": false,
       "tier": 2,
       "category": "weather-disasters",
-      "secondary_categories": [],
+      "secondary_categories": [
+        "national-politics"
+      ],
       "confidence": "high",
       "score": 100.0,
       "priority_score": 45.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2026-12-31T15:59:00+00:00",
-      "published_at": "2027-01-01T02:31:01+00:00",
-      "effective_at": "2027-01-01T02:31:01+00:00",
+      "event_time": "2026-12-31T09:48:11+00:00",
+      "published_at": "2027-01-01T02:23:02+00:00",
+      "effective_at": "2027-01-01T02:23:02+00:00",
       "independent_source_groups": 2,
       "source_groups": {
-        "kashmir-observer": {
+        "rising-kashmir": {
           "kind": "independent",
           "source_ids": [
-            "kashmir-observer"
+            "rising-kashmir"
           ],
-          "count": 1
+          "count": 3
         },
-        "greater-kashmir": {
-          "kind": "independent",
+        "ani": {
+          "kind": "wire",
           "source_ids": [
-            "greater-kashmir"
+            "deccan-chronicle"
           ],
           "count": 1
         }
@@ -511,17 +513,17 @@
         "major: corroborated by 2 independent sources",
         "major: category importance 1.4 >= 1.2",
         "major: urgent category",
-        "major: significance event 'avalanche'",
+        "major: significance event 'Avalanche'",
         "major: significance event 'avalanche'",
         "category: weather-disasters (importance 1.4, urgent=True)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (greater-kashmir) +2",
-        "source: event has 2 copies, primary source counted once",
+        "source: tier 2 (deccan-chronicle) +2",
+        "source: event has 4 copies, primary source counted once",
         "corroboration: 2 independent source groups -> high confidence",
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: fresh (11.1h ago) +4",
+        "recency: fresh (17.4h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -532,37 +534,34 @@
       "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
-          "Srinagar, Dec 31: The Kashmir Chamber of Horticulture expressed profound grief over the tragic loss of precious lives caused by the avalanche in Gurez.",
-          "President Hakim Khalid, as per a statement, during an emergency meeting of the chamber has expressed solidarity with the bereaved families during these testing moments."
+          "PM Modi also expressed deep grief over the loss of life in the avalanche in Jammu and Kashmir's Bandipora district and announced an ex-gratia of Rs 2 lakh from the Prime Minister's National Relief Fund (PMNRF) for the next of kin of each deceased.",
+          "The injured will receive Rs 50,000 each."
         ],
-        "body": [
-          "Hakim said that we are extremely saddened upon hearing this news.",
-          "Kashmir Chamber of Horticulture while acknowledging the services rendered by the common citizens and the Government has urged the administration to further expedite the process of rescue relief and rehabilitation of the affected."
-        ],
+        "body": [],
         "bullets": [
           {
             "icon": "📍",
             "label": "Location",
-            "text": "Gurez"
+            "text": "Jammu"
           }
         ],
         "sentences": [
           {
-            "text": "Srinagar, Dec 31: The Kashmir Chamber of Horticulture expressed profound grief over the tragic loss of precious lives caused by the avalanche in Gurez.",
-            "source": "Greater Kashmir",
-            "item_id": "f32ad67ab66f7c7b08711096",
+            "text": "PM Modi also expressed deep grief over the loss of life in the avalanche in Jammu and Kashmir's Bandipora district and announced an ex-gratia of Rs 2 lakh from the Prime Minister's National Relief Fund (PMNRF) for the next of kin of each deceased.",
+            "source": "Deccan Chronicle",
+            "item_id": "2d602010f7d89f6a02db802d",
             "composed": false
           },
           {
-            "text": "Kashmir Chamber of Horticulture while acknowledging the services rendered by the common citizens and the Government has urged the administration to further expedite the process of rescue relief and rehabilitation of the affected.",
-            "source": "Greater Kashmir",
-            "item_id": "f32ad67ab66f7c7b08711096",
+            "text": "The injured will receive Rs 50,000 each.",
+            "source": "Deccan Chronicle",
+            "item_id": "2d602010f7d89f6a02db802d",
             "composed": false
           }
         ],
-        "source": "Greater Kashmir",
+        "source": "Deccan Chronicle",
         "corroborating": [],
-        "url": "https://www.greaterkashmir.com/kashmir/kashmir-chamber-of-horticulture-expresses-grief-over-gurez-avalanche-tragedy-12974176"
+        "url": "https://www.deccanchronicle.com/world/maldives-president-muizzu-offers-condolences-to-pm-modi-over-gurez-avalanche-tragedy-2019064"
       },
       "group_size": 1,
       "label": "📰 NEWS",
@@ -634,7 +633,7 @@
         "event term: 'chief justice of india' in summary weight 27.6",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: breaking (0.7h ago) +8",
+        "recency: breaking (0.9h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -723,143 +722,6 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "7e00fb30c613f439ba52dad8",
-      "story_id": "7e00fb30c613f439ba52dad8",
-      "headline": "The call that broke the silence: How Gul Gund Sheikh's avalanche tragedy came to light",
-      "title": "The call that broke the silence: How Gul Gund Sheikh's avalanche tragedy came to light",
-      "summary": "Srinagar, Dec 31: For days, Gul Gund Sheikh village in south Gurez remained cut off from the outside world, buried under heavy snowfall and without mobile connectivity. No distress message came, calls could not get through, and the full extent of the devastation caused by a massive avalanche remained unknown. It took the efforts of Army personnel to temporarily restore a mobile tower, a brief telephone call on Wednesday night and the determination of a resident who trekked to the village the following morning to break the silence surrounding one of the region's worst snow tragedies. The first crucial link emerged on Wednesday evening when troops of 51 Rashtriya Rifles, stationed near the village, reached an Airtel mobile tower in the area and charged its battery, restoring limited connectivity after days of disruption. At around 9 pm, a call was made from the area, conveying that an avalanche had struck Gul Gund Sheikh and that mobile phones in the village were switched off. However, the caller could not establish the extent of the destruction, leaving authorities with an alarming but incomplete picture of the disaster. The breakthrough came on Thursday morning when a resident of Neroo village set out towards Gul Gund Sheikh. What he encountered was devastating. The entire hamlet appeared buried under a massive blanket of snow, with accumulation estimated at more than 15 feet. Realising the magnitude of the tragedy, he immediately contacted other villagers and raised the alarm, prompting locals to mobilise and launch rescue and recovery efforts. Villagers rushed towards the buried settlement and began searching through the snow for survivors and bodies. They managed to retrieve 16 bodies before heavy snowfall resumed, further complicating the already difficult operation. The discovery by the resident brought the scale of the disaster into focus, turning an uncertain avalanche alert into confirmation of a major tragedy. Gul Gund Sheikh is situated between Neroo and Sarodab villages, approximately four to five kilometres from either settlement, in the forested foothills of south Gurez in Bandipora district. Its isolated geographical location and difficult terrain made communication and access particularly challenging. Mobile connectivity in the area had collapsed on December 25 after heavy snowfall disrupted two distant mobile towers operated by Airtel and Jio. With roads buried under snow and communication networks down, the hamlet remained virtually disconnected from the rest of the region. Even an aerial survey conducted on Wednesday by General Officer Commanding 28 Infantry Division Major General Rakesh Nair and Gurez MLA Nazir Gurezi had provided only an initial assessment of the snowbound terrain. The precise extent of the destruction in Gul Gund Sheikh became known only after limited communication was restored and the local resident reached the village. The settlement is surrounded by difficult mountainous terrain and three major nallahs, while successive spells of heavy snowfall have left enormous quantities of snow on the slopes, increasing the threat of further avalanches. Rescue and recovery operations have since gathered momentum, with Army personnel, police, disaster response teams and the civil administration coordinating efforts. However, deep snow, difficult approaches and renewed snowfall continue to hamper operations. Officials have reported the recovery of at least 31 bodies, while several others are feared missing. Chief Minister Omar Abdullah has indicated that the death toll could reach around 60. The tragedy has once again exposed the vulnerability of remote border settlements during extreme winter conditions, particularly when communication networks collapse and roads become inaccessible. In Gul Gund Sheikh, the news of the catastrophe did not emerge through an official alert or a functioning communication network. It travelled through a chain of human intervention: Army personnel's efforts to revive a mobile tower, a brief telephone call that raised the first alarm and a villager's journey through deep snow that finally revealed the devastation.",
-      "url": "https://www.greaterkashmir.com/kashmir/the-call-that-broke-the-silence-how-gul-gund-sheikhs-avalanche-tragedy-came-to-light-12974056",
-      "source": "Greater Kashmir",
-      "primary_source": false,
-      "tier": 2,
-      "category": "weather-disasters",
-      "secondary_categories": [
-        "defence-security",
-        "energy-environment",
-        "crime-public-safety"
-      ],
-      "confidence": "medium",
-      "score": 94.2,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2027-01-01T01:53:08+00:00",
-      "published_at": "2027-01-01T01:53:08+00:00",
-      "effective_at": "2027-01-01T01:53:08+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "greater-kashmir": {
-          "kind": "independent",
-          "source_ids": [
-            "greater-kashmir"
-          ],
-          "count": 2
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.4 >= 1.2",
-        "major: urgent category",
-        "major: significance event 'avalanche'",
-        "major: significance event 'avalanche'",
-        "major: significance event 'avalanche'",
-        "major: significance event 'disaster'",
-        "major: significance event 'disaster'",
-        "major: significance event 'avalanche'",
-        "major: significance event 'disaster'",
-        "category: weather-disasters (importance 1.4, urgent=True)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (greater-kashmir) +2",
-        "source: event has 2 copies, primary source counted once",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'avalanche' in title weight 44",
-        "event term: 'avalanche' in summary weight 26.4",
-        "scale: state scope (jammu and kashmir)",
-        "recency: breaking (1.2h ago) +8",
-        "category: weather-disasters (importance 1.4) +6",
-        "geo: national significance (local/state event)",
-        "dominant event 44, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "state",
-      "state": "jammu and kashmir",
-      "national_significance": true,
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "Srinagar, Dec 31: For days, Gul Gund Sheikh village in south Gurez remained cut off from the outside world, buried under heavy snowfall and without mobile connectivity.",
-          "No distress message came, calls could not get through, and the full extent of the devastation caused by a massive avalanche remained unknown."
-        ],
-        "body": [
-          "It took the efforts of Army personnel to temporarily restore a mobile tower, a brief telephone call on Wednesday night and the determination of a resident who trekked to the village the following morning to break the silence surrounding one of the region's worst snow tragedies.",
-          "The first crucial link emerged on Wednesday evening when troops of 51 Rashtriya Rifles, stationed near the village, reached an Airtel mobile tower in the area and charged its battery, restoring limited connectivity after days of disruption.",
-          "At around 9 pm, a call was made from the area, conveying that an avalanche had struck Gul Gund Sheikh and that mobile phones in the village were switched off.",
-          "However, the caller could not establish the extent of the destruction, leaving authorities with an alarming but incomplete picture of the disaster.",
-          "The breakthrough came on Thursday morning when a resident of Neroo village set out towards Gul Gund Sheikh.",
-          "What he encountered was devastating.",
-          "The entire hamlet appeared buried under a massive blanket of snow, with accumulation estimated at more than 15 feet.",
-          "Realising the magnitude of the tragedy, he immediately contacted other villagers and raised the alarm, prompting locals to mobilise and launch rescue and recovery efforts.",
-          "Villagers rushed towards the buried settlement and began searching through the snow for survivors and bodies.",
-          "They managed to retrieve 16 bodies before heavy snowfall resumed, further complicating the already difficult operation.",
-          "The discovery by the resident brought the scale of the disaster into focus, turning an uncertain avalanche alert into confirmation of a major tragedy.",
-          "Gul Gund Sheikh is situated between Neroo and Sarodab villages, approximately four to five kilometres from either settlement, in the forested foothills of south Gurez in Bandipora district.",
-          "Its isolated geographical location and difficult terrain made communication and access particularly challenging.",
-          "Mobile connectivity in the area had collapsed on December 25 after heavy snowfall disrupted two distant mobile towers operated by Airtel and Jio.",
-          "With roads buried under snow and communication networks down, the hamlet remained virtually disconnected from the rest of the region.",
-          "Even an aerial survey conducted on Wednesday by General Officer Commanding 28 Infantry Division Major General Rakesh Nair and Gurez MLA Nazir Gurezi had provided only an initial assessment of the snowbound terrain.",
-          "The precise extent of the destruction in Gul Gund Sheikh became known only after limited communication was restored and the local resident reached the village.",
-          "The settlement is surrounded by difficult mountainous terrain and three major nallahs, while successive spells of heavy snowfall have left enormous quantities of snow on the slopes, increasing the threat of further avalanches.",
-          "Rescue and recovery operations have since gathered momentum, with Army personnel, police, disaster response teams and the civil administration coordinating efforts.",
-          "However, deep snow, difficult approaches and renewed snowfall continue to hamper operations.",
-          "Officials have reported the recovery of at least 31 bodies, while several others are feared missing.",
-          "Chief Minister Omar Abdullah has indicated that the death toll could reach around 60.",
-          "The tragedy has once again exposed the vulnerability of remote border settlements during extreme winter conditions, particularly when communication networks collapse and roads become inaccessible.",
-          "In Gul Gund Sheikh, the news of the catastrophe did not emerge through an official alert or a functioning communication network.",
-          "It travelled through a chain of human intervention: Army personnel's efforts to revive a mobile tower, a brief telephone call that raised the first alarm and a villager's journey through deep snow that finally revealed the devastation."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Bandipora district"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Mobile connectivity in the area had collapsed on December 25 after heavy snowfall disrupted two distant mobile towers operated by Airtel and Jio.",
-            "source": "Greater Kashmir",
-            "item_id": "7e00fb30c613f439ba52dad8",
-            "composed": false
-          },
-          {
-            "text": "The breakthrough came on Thursday morning when a resident of Neroo village set out towards Gul Gund Sheikh.",
-            "source": "Greater Kashmir",
-            "item_id": "7e00fb30c613f439ba52dad8",
-            "composed": false
-          },
-          {
-            "text": "Officials have reported the recovery of at least 31 bodies, while several others are feared missing.",
-            "source": "Greater Kashmir",
-            "item_id": "7e00fb30c613f439ba52dad8",
-            "composed": false
-          },
-          {
-            "text": "It took the efforts of Army personnel to temporarily restore a mobile tower, a brief telephone call on Wednesday night and the determination of a resident who trekked to the village the following morning to break the silence surrounding one of the region's worst snow tragedies.",
-            "source": "Greater Kashmir",
-            "item_id": "7e00fb30c613f439ba52dad8",
-            "composed": false
-          }
-        ],
-        "source": "Greater Kashmir",
-        "corroborating": [],
-        "url": "https://www.greaterkashmir.com/kashmir/the-call-that-broke-the-silence-how-gul-gund-sheikhs-avalanche-tragedy-came-to-light-12974056"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "rss"
-    },
-    {
       "event_id": "0af1c54894c3b5576f4e862e",
       "story_id": "0af1c54894c3b5576f4e862e",
       "headline": "Rescue teams trek through snow to reach Gurez avalanche site",
@@ -912,7 +774,7 @@
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (1.2h ago) +8",
+        "recency: breaking (1.3h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -994,238 +856,6 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "36faedff4f7deba147bf6321",
-      "story_id": "36faedff4f7deba147bf6321",
-      "headline": "Kashmir avalanche: ‘People have been buried under snow for days, government has failed us’",
-      "title": "Kashmir avalanche: ‘People have been buried under snow for days, government has failed us’",
-      "summary": "",
-      "url": "https://indianexpress.com/article/india/jammu-kashmir-gurez-avalanche-bandipore-rescue-11028834",
-      "source": "The Indian Express",
-      "primary_source": false,
-      "tier": 2,
-      "category": "weather-disasters",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 80.0,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2027-01-01T01:40:56+00:00",
-      "published_at": "2027-01-01T01:40:56+00:00",
-      "effective_at": "2027-01-01T01:40:56+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "indian-express": {
-          "kind": "independent",
-          "source_ids": [
-            "indian-express"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.4 >= 1.2",
-        "major: urgent category",
-        "major: significance event 'avalanche'",
-        "category: weather-disasters (importance 1.4, urgent=True)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (indian-express) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'avalanche' in title weight 44",
-        "scale: national scope",
-        "recency: breaking (1.4h ago) +8",
-        "category: weather-disasters (importance 1.4) +6",
-        "geo: national",
-        "dominant event 44, stack 30, score 44 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "article_sentences": [
-        "Gund Gul Sheikh village in Bandipore, which was hit by an avalanche that killed dozens, is among the remotest villages in Gurez sector of North Kashmir, at least 170 km from Srinagar.",
-        "According to locals, the avalanche likely occurred on the night of December 27, but information was slow to trickle out given how remote the area is.",
-        "“These people have been buried under the snow for days.",
-        "No one was able to reach them.",
-        "The government has failed us,” Zaffar Wani, a local, told.",
-        "The Indian Express over the phone from Gurez.",
-        "Describing the struggle to find the dead, Wani said, “Everyone has relatives in the nearby villages.",
-        "So when we could not establish contact with our relatives, some young people who could brave the snow decided to go there on foot.",
-        "It took them six hours to reach, and then what they saw was just a field of white.”",
-        "Wading through 12 to 13 feet of snow, the group of young men were the first to reach the village, he said.",
-        "It took them a while to decide where and how to begin digging.",
-        "“Someone caught hold of a broken tree branch or a broken part of a roof and began looking,” he said."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "Gund Gul Sheikh village in Bandipore, which was hit by an avalanche that killed dozens, is among the remotest villages in Gurez sector of North Kashmir, at least 170 km from Srinagar.",
-          "According to locals, the avalanche likely occurred on the night of December 27, but information was slow to trickle out given how remote the area is."
-        ],
-        "body": [
-          "“These people have been buried under the snow for days.",
-          "No one was able to reach them.",
-          "The government has failed us,” Zaffar Wani, a local, told.",
-          "The Indian Express over the phone from Gurez.",
-          "Describing the struggle to find the dead, Wani said, “Everyone has relatives in the nearby villages.",
-          "So when we could not establish contact with our relatives, some young people who could brave the snow decided to go there on foot.",
-          "It took them six hours to reach, and then what they saw was just a field of white.” Wading through 12 to 13 feet of snow, the group of young men were the first to reach the village, he said.",
-          "It took them a while to decide where and how to begin digging."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Bandipore"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Gund Gul Sheikh village in Bandipore, which was hit by an avalanche that killed dozens, is among the remotest villages in Gurez sector of North Kashmir, at least 170 km from Srinagar.",
-            "source": "The Indian Express",
-            "item_id": "36faedff4f7deba147bf6321:article",
-            "composed": false
-          },
-          {
-            "text": "According to locals, the avalanche likely occurred on the night of December 27, but information was slow to trickle out given how remote the area is.",
-            "source": "The Indian Express",
-            "item_id": "36faedff4f7deba147bf6321:article",
-            "composed": false
-          }
-        ],
-        "source": "The Indian Express",
-        "corroborating": [],
-        "url": "https://indianexpress.com/article/india/jammu-kashmir-gurez-avalanche-bandipore-rescue-11028834"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
-      "event_id": "77fb36196b12e3484b76ba2e",
-      "story_id": "77fb36196b12e3484b76ba2e",
-      "headline": "Kashmir avalanche: Record snowfall in December 25-28, IMD says highest since 1990",
-      "title": "Kashmir avalanche: Record snowfall in December 25-28, IMD says highest since 1990",
-      "summary": "",
-      "url": "https://indianexpress.com/article/explained/explained-climate/kashmir-gurez-avalanche-record-snowfall-western-disturbances-risk-imd-11028845",
-      "source": "The Indian Express",
-      "primary_source": false,
-      "tier": 2,
-      "category": "weather-disasters",
-      "secondary_categories": [],
-      "confidence": "medium",
-      "score": 100.0,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2026-12-31T23:50:10+00:00",
-      "published_at": "2026-12-31T23:50:10+00:00",
-      "effective_at": "2026-12-31T23:50:10+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "indian-express": {
-          "kind": "independent",
-          "source_ids": [
-            "indian-express"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.4 >= 1.2",
-        "major: urgent category",
-        "major: significance event 'avalanche'",
-        "category: weather-disasters (importance 1.4, urgent=True)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (indian-express) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'avalanche' in title weight 44",
-        "scale: national scope",
-        "recency: fresh (3.2h ago) +4",
-        "category: weather-disasters (importance 1.4) +6",
-        "geo: national",
-        "dominant event 44, stack 26, score 44 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "article_sentences": [
-        "Behind the avalanche in Gurez sector is the unusually high snowfall in the region this month, especially between December 25 and 28.",
-        "Mukhtar Ahmed, director of the India Meteorological Department’s (IMD) Srinagar centre, said the region has not seen such heavy snowfall since 1990.",
-        "He said that because of the high accumulation of snow, the possibility of more avalanches could not be ruled out.",
-        "“We already had about four to five feet of snow during this month at many places.",
-        "But in the period extending from December 25 up to 29, several places received as much as 9-10 feet of snow.",
-        "So, these places saw an accumulation of 12-13 feet of snow.",
-        "So much snow within a short period of time results in a very high risk of avalanches, particularly in areas with steep slopes,” Ahmed told.",
-        "The Indian Express.",
-        "According to IMD data, Gurez-Bandipora area received 302 cm (10 feet) of snow between December 25 and 28, while Sonamarg got 274 cm (9 feet).",
-        "“This kind of snowfall has not been seen in recent years.",
-        "We remember major snowfall events of 1986 and then 1990, two years that saw extraordinary precipitation.",
-        "This year is like that, probably more, and it has come after several years of relative dryness."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "Behind the avalanche in Gurez sector is the unusually high snowfall in the region this month, especially between December 25 and 28.",
-          "Mukhtar Ahmed, director of the India Meteorological Department’s (IMD) Srinagar centre, said the region has not seen such heavy snowfall since 1990."
-        ],
-        "body": [
-          "He said that because of the high accumulation of snow, the possibility of more avalanches could not be ruled out.",
-          "“We already had about four to five feet of snow during this month at many places.",
-          "But in the period extending from December 25 up to 29, several places received as much as 9-10 feet of snow.",
-          "So, these places saw an accumulation of 12-13 feet of snow.",
-          "So much snow within a short period of time results in a very high risk of avalanches, particularly in areas with steep slopes,” Ahmed told.",
-          "The Indian Express.",
-          "According to IMD data, Gurez-Bandipora area received 302 cm (10 feet) of snow between December 25 and 28, while Sonamarg got 274 cm (9 feet).",
-          "“This kind of snowfall has not been seen in recent years."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Gurez"
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Behind the avalanche in Gurez sector is the unusually high snowfall in the region this month, especially between December 25 and 28.",
-            "source": "The Indian Express",
-            "item_id": "77fb36196b12e3484b76ba2e:article",
-            "composed": false
-          },
-          {
-            "text": "But in the period extending from December 25 up to 29, several places received as much as 9-10 feet of snow.",
-            "source": "The Indian Express",
-            "item_id": "77fb36196b12e3484b76ba2e:article",
-            "composed": false
-          },
-          {
-            "text": "According to IMD data, Gurez-Bandipora area received 302 cm (10 feet) of snow between December 25 and 28, while Sonamarg got 274 cm (9 feet).",
-            "source": "The Indian Express",
-            "item_id": "77fb36196b12e3484b76ba2e:article",
-            "composed": false
-          },
-          {
-            "text": "Mukhtar Ahmed, director of the India Meteorological Department’s (IMD) Srinagar centre, said the region has not seen such heavy snowfall since 1990.",
-            "source": "The Indian Express",
-            "item_id": "77fb36196b12e3484b76ba2e:article",
-            "composed": false
-          }
-        ],
-        "source": "The Indian Express",
-        "corroborating": [],
-        "url": "https://indianexpress.com/article/explained/explained-climate/kashmir-gurez-avalanche-record-snowfall-western-disturbances-risk-imd-11028845"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
       "event_id": "35f1e92c71508bec6555a918",
       "story_id": "35f1e92c71508bec6555a918",
       "headline": "UP Cabinet clears Ganga Expressway extension to Haridwar, semiconductor policy",
@@ -1268,7 +898,7 @@
         "event term: 'cabinet clears' in title weight 44",
         "event term: 'cabinet approves' in summary weight 26.4",
         "scale: state scope (uttar pradesh)",
-        "recency: fresh (3.3h ago) +4",
+        "recency: fresh (3.5h ago) +4",
         "category: transport-infrastructure (importance 1) +1.2",
         "geo: state",
         "dominant event 44, stack 37.2, score 44 -> HIGH"
@@ -1383,7 +1013,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'world cup' in title weight 42",
         "scale: national scope",
-        "recency: breaking (0.3h ago) +8",
+        "recency: breaking (0.5h ago) +8",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 42, stack 24, score 42 -> HIGH"
@@ -1516,7 +1146,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'national security' in summary weight 42",
         "scale: state scope (delhi)",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.8h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national significance (local/state event)",
         "dominant event 42, stack 22.8, score 42 -> HIGH"
@@ -1632,7 +1262,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'national security' in summary weight 42",
         "scale: national scope",
-        "recency: fresh (5.7h ago) +4",
+        "recency: fresh (5.8h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 42, stack 24.8, score 42 -> HIGH"
@@ -1737,7 +1367,7 @@
         "corroboration: single independent source -> medium confidence",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (2.7h ago) +8",
+        "recency: breaking (2.9h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 0, stack 40, score 40 -> HIGH"
@@ -1866,7 +1496,7 @@
         "event term: 'floods' in summary weight 38.4",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.8h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 38.4, stack 36, score 38.4 -> HIGH"
