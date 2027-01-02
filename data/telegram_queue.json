@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T10:11:57.935569+00:00",
-  "count": 14,
+  "generated_at": "2027-01-02T10:22:05.122442+00:00",
+  "count": 13,
   "stories": [
     {
       "event_id": "65556dc768367bd7a5c40e52",
@@ -42,7 +42,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in title weight 82",
         "scale: national scope",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.8h ago) +8",
         "geo: national",
         "dominant event 82, stack 28, score 82 -> IMMEDIATE",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -123,7 +123,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in title weight 82",
         "scale: national scope",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "category: international-affairs (importance 1.1) +2.4",
         "geo: national",
         "dominant event 82, stack 26.4, score 82 -> IMMEDIATE"
@@ -218,7 +218,7 @@
         "event term: 'war' in title weight 82",
         "event term: 'war' in summary weight 49.2",
         "scale: national scope",
-        "recency: breaking (0.9h ago) +8",
+        "recency: breaking (1.1h ago) +8",
         "category: transport-infrastructure (importance 1) +1.2",
         "geo: national",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -324,7 +324,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in title weight 82",
         "scale: national scope",
-        "recency: fresh (3.3h ago) +4",
+        "recency: fresh (3.5h ago) +4",
         "geo: national",
         "dominant event 82, stack 20, score 82 -> IMMEDIATE",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -430,7 +430,7 @@
         "event term: 'war' in title weight 82",
         "event term: 'war' in summary weight 49.2",
         "scale: national scope",
-        "recency: fresh (3.6h ago) +4",
+        "recency: fresh (3.8h ago) +4",
         "geo: national",
         "dominant event 82, stack 44, score 82 -> IMMEDIATE",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -498,31 +498,33 @@
       "enrichment": "article"
     },
     {
-      "event_id": "0952304acfb34493c6838c81",
-      "story_id": "0952304acfb34493c6838c81",
-      "headline": "Assam: Ward Member Defends Dual Flood Relief Payments Amid Allegations of Misconduct",
-      "title": "Assam: Ward Member Defends Dual Flood Relief Payments Amid Allegations of Misconduct",
-      "summary": "",
-      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-ward-member-defends-dual-flood-relief-payments-amid-allegations-of-misconduct",
-      "source": "The Sentinel (Assam)",
+      "event_id": "8801977b5f8624e217d08187",
+      "story_id": "8801977b5f8624e217d08187",
+      "headline": "Vikram Misri appointed as Additional National Security Advisor for two years",
+      "title": "Vikram Misri appointed as Additional National Security Advisor for two years",
+      "summary": "According to the official government order, Mr. Misri has been appointed in the rank and scale of Secretary to the Government of India on a re-employment contract basis",
+      "url": "https://www.thehindu.com/news/national/vikram-misri-appointed-additional-national-security-advisor-for-two-years/article71883151.ece",
+      "source": "The Hindu",
       "primary_source": false,
-      "tier": 3,
-      "category": "weather-disasters",
-      "secondary_categories": [],
+      "tier": 2,
+      "category": "defence-security",
+      "secondary_categories": [
+        "jobs-employment"
+      ],
       "confidence": "medium",
-      "score": 92.0,
-      "priority_score": 64.0,
+      "score": 72.0,
+      "priority_score": 70.0,
       "priority_level": "URGENT",
       "max_delay_minutes": null,
-      "event_time": "2027-01-02T05:56:00+00:00",
-      "published_at": "2027-01-02T05:56:00+00:00",
-      "effective_at": "2027-01-02T05:56:00+00:00",
+      "event_time": "2027-01-02T10:12:05+00:00",
+      "published_at": "2027-01-02T10:12:05+00:00",
+      "effective_at": "2027-01-02T10:12:05+00:00",
       "independent_source_groups": 1,
       "source_groups": {
-        "sentinel-assam": {
+        "thehindu": {
           "kind": "independent",
           "source_ids": [
-            "sentinel-assam"
+            "the-hindu"
           ],
           "count": 1
         }
@@ -531,80 +533,61 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
-        "major: category importance 1.4 >= 1.2",
+        "major: category importance 1.3 >= 1.2",
         "major: urgent category",
-        "major: significance event 'Flood'",
-        "category: weather-disasters (importance 1.4, urgent=True)",
+        "major: significance event 'National Security'",
+        "category: defence-security (importance 1.3, urgent=True)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (sentinel-assam) +1",
+        "source: tier 2 (the-hindu) +2",
         "corroboration: single independent source -> medium confidence",
-        "event term: 'flood' in title weight 64",
-        "scale: state scope (assam)",
-        "recency: fresh (4.3h ago) +4",
-        "category: weather-disasters (importance 1.4) +6",
-        "geo: national significance (local/state event)",
-        "dominant event 64, stack 19, score 64 -> URGENT"
+        "event term: 'national security' in title weight 70",
+        "event term: 'appointed as' in title weight 40",
+        "event term: 'appointed' in title weight 36",
+        "event term: 'appointed' in summary weight 21.6",
+        "scale: national scope",
+        "recency: breaking (0.2h ago) +8",
+        "category: defence-security (importance 1.3) +4.8",
+        "geo: national",
+        "dominant event 70, stack 45, score 70 -> URGENT"
       ],
-      "geo_scope": "state",
-      "state": "assam",
+      "geo_scope": "national",
+      "state": null,
       "national_significance": true,
       "article_sentences": [
-        "NAZIRA: Ward No. 8 member Silmi Bora Ali on Thursday clarified allegations that two members of her family received government flood relief, saying one payment came after a survey of her house and the other was given to ward members by the government.",
-        "Addressing a press conference in front of her residence, she said that the relief for her house was received as per rules after the flood damage survey.",
-        "The second amount, she claimed, was provided separately to ward members.",
-        "The clarification came after reports that her husband received relief in Ward No. 6 while she received it in Ward No. 8, triggering anger among residents who were left out of the beneficiary list.",
-        "It may be mentioned that protests have continued at various places since December 23, when the Chief Minister released flood relief funds for affected people in Sivasagar, Charaideo, Jorhat, and Golaghat districts.",
-        "Allegations have been raised that many genuinely flood-affected families were excluded, while names of people not affected by floods were included through alleged arbitrariness and corruption by survey teachers, ward members, and village heads.",
-        "Those involved in the survey claim that the government had instructed that names of teachers, ward members, and village heads engaged in the survey be included separately in the list.",
-        "However, as neither the public nor the media was aware of any such instruction, unpleasant situations have arisen in many places."
+        "The Appointments Committee of the Cabinet has approved the appointment of retired Indian Foreign Service (IFS) officer Vikram Misri to the post of Additional National Security Advisor in the National Security Council Secretariat.",
+        "According to the official government order, Mr. Misri has been appointed in the rank and scale of Secretary to the Government of India on a re-employment contract basis.",
+        "His tenure will be for a period of two years from the date of assumption of charge of post, or until further orders, whichever is earlier, subject to the usual terms and conditions."
       ],
-      "public_label": "📰 NEWS",
+      "public_label": "⚡ JUST IN",
       "briefing": {
         "opening": [
-          "NAZIRA: Ward No. 8 member Silmi Bora Ali on Thursday clarified allegations that two members of her family received government flood relief, saying one payment came after a survey of her house and the other was given to ward members by the government.",
-          "Addressing a press conference in front of her residence, she said that the relief for her house was received as per rules after the flood damage survey."
+          "The Appointments Committee of the Cabinet has approved the appointment of retired Indian Foreign Service (IFS) officer Vikram Misri to the post of Additional National Security Advisor in the National Security Council Secretariat.",
+          "According to the official government order, Mr. Misri has been appointed in the rank and scale of Secretary to the Government of India on a re-employment contract basis."
         ],
         "body": [
-          "The second amount, she claimed, was provided separately to ward members.",
-          "The clarification came after reports that her husband received relief in Ward No. 6 while she received it in Ward No. 8, triggering anger among residents who were left out of the beneficiary list.",
-          "It may be mentioned that protests have continued at various places since December 23, when the Chief Minister released flood relief funds for affected people in Sivasagar, Charaideo, Jorhat, and Golaghat districts.",
-          "Allegations have been raised that many genuinely flood-affected families were excluded, while names of people not affected by floods were included through alleged arbitrariness and corruption by survey teachers, ward members, and village heads.",
-          "Those involved in the survey claim that the government had instructed that names of teachers, ward members, and village heads engaged in the survey be included separately in the list.",
-          "However, as neither the public nor the media was aware of any such instruction, unpleasant situations have arisen in many places."
+          "His tenure will be for a period of two years from the date of assumption of charge of post, or until further orders, whichever is earlier, subject to the usual terms and conditions."
         ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Ward No"
-          }
-        ],
+        "bullets": [],
         "sentences": [
           {
-            "text": "It may be mentioned that protests have continued at various places since December 23, when the Chief Minister released flood relief funds for affected people in Sivasagar, Charaideo, Jorhat, and Golaghat districts.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "0952304acfb34493c6838c81:article",
+            "text": "The Appointments Committee of the Cabinet has approved the appointment of retired Indian Foreign Service (IFS) officer Vikram Misri to the post of Additional National Security Advisor in the National Security Council Secretariat.",
+            "source": "The Hindu",
+            "item_id": "8801977b5f8624e217d08187:article",
             "composed": false
           },
           {
-            "text": "The clarification came after reports that her husband received relief in Ward No. 6 while she received it in Ward No. 8, triggering anger among residents who were left out of the beneficiary list.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "0952304acfb34493c6838c81:article",
-            "composed": false
-          },
-          {
-            "text": "NAZIRA: Ward No. 8 member Silmi Bora Ali on Thursday clarified allegations that two members of her family received government flood relief, saying one payment came after a survey of her house and the other was given to ward members by the government.",
-            "source": "The Sentinel (Assam)",
-            "item_id": "0952304acfb34493c6838c81:article",
+            "text": "According to the official government order, Mr. Misri has been appointed in the rank and scale of Secretary to the Government of India on a re-employment contract basis.",
+            "source": "The Hindu",
+            "item_id": "8801977b5f8624e217d08187:article",
             "composed": false
           }
         ],
-        "source": "The Sentinel (Assam)",
+        "source": "The Hindu",
         "corroborating": [],
-        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-ward-member-defends-dual-flood-relief-payments-amid-allegations-of-misconduct"
+        "url": "https://www.thehindu.com/news/national/vikram-misri-appointed-additional-national-security-advisor-for-two-years/article71883151.ece"
       },
       "group_size": 1,
-      "label": "📰 NEWS",
+      "label": "⚡ JUST IN",
       "enrichment": "article"
     },
     {
@@ -649,7 +632,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'election' in title weight 58",
         "scale: state scope (meghalaya)",
-        "recency: breaking (0.9h ago) +8",
+        "recency: breaking (1.1h ago) +8",
         "category: national-politics (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 58, stack 19.4, score 58 -> HIGH"
@@ -723,6 +706,150 @@
       "enrichment": "article"
     },
     {
+      "event_id": "00f23e9d1fedee593cd6ba36",
+      "story_id": "00f23e9d1fedee593cd6ba36",
+      "headline": "Gurez avalanche tragedy: Army deploys Chinook helicopters for evacuation, relief operations",
+      "title": "Gurez avalanche tragedy: Army deploys Chinook helicopters for evacuation, relief operations",
+      "summary": "Srinagar, Jan 2: The Indian Army has intensified its multi-pronged rescue, evacuation and relief operations in avalanche-hit Gurez Valley, mobilising personnel, heavy-lift helicopters and specialised equipment to assist affected civilians in coordination with the Indian Air Force, NDRF, BRO and civil administration. ONGOING RESCUE AND RELIEF OPERATIONS Indian Air Force Chinook helicopter is being employed to induct an NDRF team from Sonarwain to Village GG Sheikh to reinforce search and rescue efforts, while simultaneously facilitating the de-induction of available personnel from the location. Another Chinook helicopter is planned to undertake evacuation sorties from Purana Tutail and Baraub on priority, followed by Niru. Additionally, an Indian Air Force ALH helicopter is planned to induct a BRO team into Baraub for restoration-related tasks. In a significant humanitarian effort, Indian Army medical teams have facilitated the evacuation and transportation of affected civilians to 92 Base Hospital, Srinagar, where they are being provided medical attention and necessary treatment. Army medical personnel are working alongside hospital staff to ensure timely medical care and assistance to the affected individuals. To facilitate the onward movement of evacuated civilians, the Indian Army has positioned one mini bus and two Tata Sumo vehicles at Sonarwain Camp for their transportation to respective destinations. ACTIONS PLANNED The Indian Army is further gearing up search and rescue operations at three affected locations: Village GG Sheikh (08 missing), Abdullun (01 missing) and Kuthrinthal (01 missing), with the induction of the NDRF team into GG Sheikh being a key priority. Arrangements are also being progressed for the burial of 47 deceased persons at GG Sheikh. A Size-4 dozer is planned to be inducted to facilitate the creation of a suitable burial ground. Simultaneously, provision of essential medical supplies to Abdullun and Chakwali is planned to address the immediate healthcare requirements of the affected population. A large-scale evacuation of 2,164 people from Gurez to Bandipora is also being planned to ensure their safe relocation. The Indian Army continues to lead the humanitarian response, committing all available resources and working in close coordination with other agencies to reach affected communities, save lives and provide timely assistance amid challenging weather and terrain conditions. Standing shoulder to shoulder with the people of Gurez, the Indian Army remains steadfast in its commitment to their safety, well-being and relief.",
+      "url": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-tragedy-army-deploys-chinook-helicopters-for-evacuation-relief-operations-12978462",
+      "source": "Greater Kashmir",
+      "primary_source": false,
+      "tier": 2,
+      "category": "weather-disasters",
+      "secondary_categories": [
+        "defence-security",
+        "health"
+      ],
+      "confidence": "high",
+      "score": 100.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2027-01-01T21:31:58+00:00",
+      "published_at": "2027-01-02T05:23:55+00:00",
+      "effective_at": "2027-01-02T05:23:55+00:00",
+      "independent_source_groups": 2,
+      "source_groups": {
+        "rising-kashmir": {
+          "kind": "independent",
+          "source_ids": [
+            "rising-kashmir"
+          ],
+          "count": 2
+        },
+        "greater-kashmir": {
+          "kind": "independent",
+          "source_ids": [
+            "greater-kashmir"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: corroborated by 2 independent sources",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'avalanche'",
+        "major: significance event 'avalanche'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (greater-kashmir) +2",
+        "source: event has 3 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
+        "event term: 'avalanche' in title weight 44",
+        "event term: 'avalanche' in summary weight 26.4",
+        "scale: state scope (jammu and kashmir)",
+        "recency: fresh (12.8h ago) +4",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national significance (local/state event)",
+        "dominant event 44, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "state",
+      "state": "jammu and kashmir",
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "Srinagar, Jan 2: The Indian Army has intensified its multi-pronged rescue, evacuation and relief operations in avalanche-hit Gurez Valley, mobilising personnel, heavy-lift helicopters and specialised equipment to assist affected civilians in coordination with the Indian Air Force, NDRF, BRO and civil administration.",
+          "ONGOING RESCUE AND RELIEF OPERATIONS Indian Air Force Chinook helicopter is being employed to induct an NDRF team from Sonarwain to Village GG Sheikh to reinforce search and rescue efforts, while simultaneously facilitating the de-induction of available personnel from the location."
+        ],
+        "body": [
+          "Another Chinook helicopter is planned to undertake evacuation sorties from Purana Tutail and Baraub on priority, followed by Niru.",
+          "Additionally, an Indian Air Force ALH helicopter is planned to induct a BRO team into Baraub for restoration-related tasks.",
+          "In a significant humanitarian effort, Indian Army medical teams have facilitated the evacuation and transportation of affected civilians to 92 Base Hospital, Srinagar, where they are being provided medical attention and necessary treatment.",
+          "To facilitate the onward movement of evacuated civilians, the Indian Army has positioned one mini bus and two Tata Sumo vehicles at Sonarwain Camp for their transportation to respective destinations.",
+          "ACTIONS PLANNED.",
+          "The Indian Army is further gearing up search and rescue operations at three affected locations: Village GG Sheikh (08 missing), Abdullun (01 missing) and Kuthrinthal (01 missing), with the induction of the NDRF team into GG Sheikh being a key priority.",
+          "Arrangements are also being progressed for the burial of 47 deceased persons at GG Sheikh.",
+          "A Size-4 dozer is planned to be inducted to facilitate the creation of a suitable burial ground.",
+          "Simultaneously, provision of essential medical supplies to Abdullun and Chakwali is planned to address the immediate healthcare requirements of the affected population.",
+          "A large-scale evacuation of 2,164 people from Gurez to Bandipora is also being planned to ensure their safe relocation.",
+          "The Indian Army continues to lead the humanitarian response, committing all available resources and working in close coordination with other agencies to reach affected communities, save lives and provide timely assistance amid challenging weather and terrain conditions.",
+          "Standing shoulder to shoulder with the people of Gurez, the Indian Army remains steadfast in its commitment to their safety, well-being and relief.",
+          "Chinook helicopters, NDRF teams and specialised equipment deployed as Army plans to evacuate 2,164 people from valley."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Sonarwain Camp"
+          },
+          {
+            "icon": "⚠️",
+            "label": "Status",
+            "text": "continues to"
+          },
+          {
+            "icon": "👥",
+            "label": "Impact",
+            "text": "2,164 people"
+          },
+          {
+            "icon": "➡️",
+            "label": "Next",
+            "text": "Army medical personnel are working alongside hospital staff to ensure timely medical care and assistance to the affected individuals."
+          }
+        ],
+        "sentences": [
+          {
+            "text": "The Indian Army is further gearing up search and rescue operations at three affected locations: Village GG Sheikh (08 missing), Abdullun (01 missing) and Kuthrinthal (01 missing), with the induction of the NDRF team into GG Sheikh being a key priority.",
+            "source": "Greater Kashmir",
+            "item_id": "00f23e9d1fedee593cd6ba36",
+            "composed": false
+          },
+          {
+            "text": "A large-scale evacuation of 2,164 people from Gurez to Bandipora is also being planned to ensure their safe relocation.",
+            "source": "Greater Kashmir",
+            "item_id": "00f23e9d1fedee593cd6ba36",
+            "composed": false
+          },
+          {
+            "text": "ONGOING RESCUE AND RELIEF OPERATIONS Indian Air Force Chinook helicopter is being employed to induct an NDRF team from Sonarwain to Village GG Sheikh to reinforce search and rescue efforts, while simultaneously facilitating the de-induction of available personnel from the location.",
+            "source": "Greater Kashmir",
+            "item_id": "00f23e9d1fedee593cd6ba36",
+            "composed": false
+          },
+          {
+            "text": "Another Chinook helicopter is planned to undertake evacuation sorties from Purana Tutail and Baraub on priority, followed by Niru.",
+            "source": "Greater Kashmir",
+            "item_id": "00f23e9d1fedee593cd6ba36",
+            "composed": false
+          }
+        ],
+        "source": "Greater Kashmir",
+        "corroborating": [
+          "National Herald"
+        ],
+        "url": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-tragedy-army-deploys-chinook-helicopters-for-evacuation-relief-operations-12978462"
+      },
+      "group_size": 2,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
       "event_id": "20541e8f64ee45d23121407a",
       "story_id": "20541e8f64ee45d23121407a",
       "headline": "Army steps up rescue operations in avalanche-hit Gurez, 10 people remain missing",
@@ -769,7 +896,7 @@
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (1.3h ago) +8",
+        "recency: breaking (1.5h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -854,139 +981,6 @@
       "enrichment": "article"
     },
     {
-      "event_id": "8aa7598c839bc8b213b0714d",
-      "story_id": "8aa7598c839bc8b213b0714d",
-      "headline": "BFI President says suspension won't erase its achievements",
-      "title": "BFI President says suspension won't erase its achievements",
-      "summary": "New Delhi, Jan 2 : The Boxing Federation of India (BFI) has expressed deep disappointment over its suspension by the Sports Ministry but maintained that the action would not diminish the achievements made by Indian boxing, with the federation's president Ajay Singh describing the year as arguably the best in the country's history. \"The Boxing Federation of India is deeply disappointed by the suspension. However, we remain immensely proud of what has been an extraordinary year for Indian boxing - arguably the best in the country's history. \"In a remarkable journey, Indian boxing has risen from Rank 44 in the world to Rank 1 this year. India finished Rank 1 in boxing at the Asian Games, Rank 1 at the Commonwealth Games and Rank 1 at the Youth Olympics. Additionally, 16 Indian boxers now feature among the top 10 in their respective World Rankings,\" Singh said in a statement. \"These achievements reflect years of hard work, dedication and sacrifice. They have brought unprecedented recognition to Indian boxing and, more importantly, given thousands of young athletes hope, confidence and inspiration. \"We will not allow this setback to diminish the achievements of our boxers or the progress made by Indian boxing. We will examine the matter and take all appropriate action to protect the interests of the sport and our athletes. \"Our commitment to Indian boxing remains absolute. We have built something extraordinary, and we will continue to fight for its future,\" he added. The BFI had earlier said it was yet to examine the Sports Ministry's suspension order and would respond after going through its contents, federation sources told IANS on Friday. “Today (January 1) is a holiday, and the BFI received the order late on the night of December 31. The federation is yet to examine it in detail and will respond after going through the contents properly. Maybe tomorrow,” sources had told IANS. The ministry's action comes amid the continuing dispute between BFI president Ajay Singh and secretary general Pramod Kumar, with court cases pending and an adverse court order imposing a fine. The ministry also cited concerns raised by the international governing body and complaints of financial impropriety, including alleged misappropriation. The BFI is currently not recognised by the Indian Olympic Association (IOA). The Delhi High Court is examining the validity of the federation's amended constitution, adopted on August 27, 2026, and the executive committee elected on August 21, 2025. The suspension has also affected the men's National Championships, which serve as a qualifier for the World Championships in Astana in April and form part of the qualification pathway for the 2028 Olympic Games. The national event was called off after Bihar withdrew its support. The newly formed ad hoc committee is expected to announce fresh dates and a venue for the championships. The ad hoc committee will oversee the BFI's day-to-day functioning, prepare a new constitution in compliance with the National Sports Governance Act, 2025, and conduct fresh elections within six months. Meanwhile, the ministry has also suspended the Indian Golf Union (IGU) over complaints regarding its election process and an amended constitution adopted in September, which it said failed to meet key governance requirements. The ministry said the steps were necessary to restore confidence and ensure transparent administration in the respective sports federations. IANS",
-      "url": "https://assamtribune.com/sports/bfi-president-says-suspension-wont-erase-its-achievements-1624583",
-      "source": "The Assam Tribune",
-      "primary_source": false,
-      "tier": 2,
-      "category": "sports",
-      "secondary_categories": [
-        "courts-law",
-        "national-politics"
-      ],
-      "confidence": "medium",
-      "score": 72.6,
-      "priority_score": 45.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2027-01-02T08:38:28+00:00",
-      "published_at": "2027-01-02T08:38:28+00:00",
-      "effective_at": "2027-01-02T08:38:28+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "ians": {
-          "kind": "wire",
-          "source_ids": [
-            "assam-tribune"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "clickbait: 'top 10' in summary (penalty 12.5, overridden)",
-        "major: geo national significance",
-        "major: significance event 'election'",
-        "category: sports (importance 0.6, urgent=False)",
-        "major override dropped penalties: clickbait",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (assam-tribune) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'election' in summary weight 34.8",
-        "event term: 'olympics' in summary weight 24",
-        "scale: national scope",
-        "scale: multi-state (2 states)",
-        "recency: breaking (1.6h ago) +8",
-        "category: sports (importance 0.6) +0",
-        "geo: national",
-        "dominant event 34.8, stack 45, score 45 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "New Delhi, Jan 2: The Boxing Federation of India (BFI) has expressed deep disappointment over its suspension by the Sports Ministry but maintained that the action would not diminish the achievements made by Indian boxing, with the federation's president Ajay Singh describing the year as arguably the best in the country's history.",
-          "\"The Boxing Federation of India is deeply disappointed by the suspension."
-        ],
-        "body": [
-          "However, we remain immensely proud of what has been an extraordinary year for Indian boxing - arguably the best in the country's history.",
-          "\"In a remarkable journey, Indian boxing has risen from Rank 44 in the world to Rank 1 this year.",
-          "India finished Rank 1 in boxing at the Asian Games, Rank 1 at the Commonwealth Games and Rank 1 at the Youth Olympics.",
-          "Additionally, 16 Indian boxers now feature among the top 10 in their respective World Rankings,\" Singh said in a statement.",
-          "\"These achievements reflect years of hard work, dedication and sacrifice.",
-          "They have brought unprecedented recognition to Indian boxing and, more importantly, given thousands of young athletes hope, confidence and inspiration.",
-          "\"We will not allow this setback to diminish the achievements of our boxers or the progress made by Indian boxing.",
-          "We will examine the matter and take all appropriate action to protect the interests of the sport and our athletes.",
-          "\"Our commitment to Indian boxing remains absolute.",
-          "We have built something extraordinary, and we will continue to fight for its future,\" he added.",
-          "The BFI had earlier said it was yet to examine the Sports Ministry's suspension order and would respond after going through its contents, federation sources told IANS on Friday.",
-          "“Today (January 1) is a holiday, and the BFI received the order late on the night of December 31.",
-          "The federation is yet to examine it in detail and will respond after going through the contents properly.",
-          "Maybe tomorrow,” sources had told IANS.",
-          "The ministry's action comes amid the continuing dispute between BFI president Ajay Singh and secretary general Pramod Kumar, with court cases pending and an adverse court order imposing a fine.",
-          "The ministry also cited concerns raised by the international governing body and complaints of financial impropriety, including alleged misappropriation.",
-          "The BFI is currently not recognised by the Indian Olympic Association (IOA).",
-          "The Delhi High Court is examining the validity of the federation's amended constitution, adopted on August 27, 2026, and the executive committee elected on August 21, 2025.",
-          "The suspension has also affected the men's National Championships, which serve as a qualifier for the World Championships in Astana in April and form part of the qualification pathway for the 2028 Olympic Games.",
-          "The national event was called off after Bihar withdrew its support.",
-          "The ad hoc committee will oversee the BFI's day-to-day functioning, prepare a new constitution in compliance with the National Sports Governance Act, 2025, and conduct fresh elections within six months.",
-          "Meanwhile, the ministry has also suspended the Indian Golf Union (IGU) over complaints regarding its election process and an amended constitution adopted in September, which it said failed to meet key governance requirements.",
-          "The ministry said the steps were necessary to restore confidence and ensure transparent administration in the respective sports federations."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Astana"
-          },
-          {
-            "icon": "➡️",
-            "label": "Next",
-            "text": "The newly formed ad hoc committee is expected to announce fresh dates and a venue for the championships."
-          }
-        ],
-        "sentences": [
-          {
-            "text": "The suspension has also affected the men's National Championships, which serve as a qualifier for the World Championships in Astana in April and form part of the qualification pathway for the 2028 Olympic Games.",
-            "source": "The Assam Tribune",
-            "item_id": "8aa7598c839bc8b213b0714d",
-            "composed": false
-          },
-          {
-            "text": "“Today (January 1) is a holiday, and the BFI received the order late on the night of December 31.",
-            "source": "The Assam Tribune",
-            "item_id": "8aa7598c839bc8b213b0714d",
-            "composed": false
-          },
-          {
-            "text": "The BFI had earlier said it was yet to examine the Sports Ministry's suspension order and would respond after going through its contents, federation sources told IANS on Friday.",
-            "source": "The Assam Tribune",
-            "item_id": "8aa7598c839bc8b213b0714d",
-            "composed": false
-          },
-          {
-            "text": "Maybe tomorrow,” sources had told IANS.",
-            "source": "The Assam Tribune",
-            "item_id": "8aa7598c839bc8b213b0714d",
-            "composed": false
-          }
-        ],
-        "source": "The Assam Tribune",
-        "corroborating": [],
-        "url": "https://assamtribune.com/sports/bfi-president-says-suspension-wont-erase-its-achievements-1624583"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "rss"
-    },
-    {
       "event_id": "1ffd870992d27cc7f7a97c8c",
       "story_id": "1ffd870992d27cc7f7a97c8c",
       "headline": "Will escalating US-Iran tensions knock Nifty bulls off balance? Here's what analysts say",
@@ -1035,7 +1029,7 @@
         "event term: 'monetary policy' in summary weight 24",
         "event term: 'inflation' in summary weight 21.6",
         "scale: national scope",
-        "recency: breaking (2.5h ago) +8",
+        "recency: breaking (2.7h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -1124,133 +1118,6 @@
       "enrichment": "rss"
     },
     {
-      "event_id": "20ea68b281e575a45462ae3d",
-      "story_id": "20ea68b281e575a45462ae3d",
-      "headline": "Gurez avalanche: Army steps up rescue operations; 1,160 evacuated",
-      "title": "Gurez avalanche: Army steps up rescue operations; 1,160 evacuated",
-      "summary": "Chinook helicopters, NDRF teams and specialised equipment deployed as Army plans to evacuate 2,164 people from valley",
-      "url": "https://www.nationalheraldindia.com/national/gurez-avalanche-army-iaf-rescue-operations-1160-evacuated",
-      "source": "National Herald",
-      "primary_source": false,
-      "tier": 2,
-      "category": "weather-disasters",
-      "secondary_categories": [
-        "defence-security"
-      ],
-      "confidence": "medium",
-      "score": 75.0,
-      "priority_score": 44.0,
-      "priority_level": "HIGH",
-      "max_delay_minutes": null,
-      "event_time": "2027-01-02T07:52:53+00:00",
-      "published_at": "2027-01-02T07:52:53+00:00",
-      "effective_at": "2027-01-02T07:52:53.407000+00:00",
-      "independent_source_groups": 1,
-      "source_groups": {
-        "national-herald": {
-          "kind": "independent",
-          "source_ids": [
-            "national-herald"
-          ],
-          "count": 1
-        }
-      },
-      "is_wire_echo": false,
-      "status": "queued",
-      "reasons": [
-        "major: geo national significance",
-        "major: category importance 1.4 >= 1.2",
-        "major: urgent category",
-        "major: significance event 'avalanche'",
-        "category: weather-disasters (importance 1.4, urgent=True)",
-        "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 2 (national-herald) +2",
-        "corroboration: single independent source -> medium confidence",
-        "event term: 'avalanche' in title weight 44",
-        "scale: national scope",
-        "recency: breaking (2.3h ago) +8",
-        "category: weather-disasters (importance 1.4) +6",
-        "geo: national",
-        "dominant event 44, stack 30, score 44 -> HIGH"
-      ],
-      "geo_scope": "national",
-      "state": null,
-      "national_significance": true,
-      "article_sentences": [
-        "- Army, IAF and disaster response teams intensify rescue and relief operations across avalanche-hit Gurez.",
-        "- Reported death toll reaches 73, with 10 people still missing across affected villages.",
-        "- IAF evacuates 1,160 people and delivers 11,100 kg of relief material; Army plans to relocate 2,164 more.",
-        "The Indian Army has intensified rescue, evacuation and relief operations in avalanche-hit Gurez Valley in Jammu and Kashmir, deploying personnel, heavy-lift helicopters and specialised equipment as multiple agencies work to reach stranded civilians amid severe weather conditions.",
-        "The Indian Air Force (IAF) said its humanitarian assistance and disaster relief (HADR) operations continued on Saturday, 2 January, with helicopter sorties launched from Srinagar and Kargil to evacuate people and deliver essential supplies to affected areas.",
-        "Chinook and advanced light helicopters were deployed from Srinagar via Sonarwein to the Badaub and Gund Gul Sheikh helipads in Gurez, a senior IAF official said.",
-        "From Kargil airfield, Mi-171V and Cheetah helicopters were pressed into service for drop and pick-up operations at Minimarg and Matayein.",
-        "Fixed-wing aircraft, including the An-32 and C-130, were also being used to accelerate the movement of affected people from Kargil to Srinagar, the official said.",
-        "The scale of the devastation in the region has become clearer as rescue teams reach villages cut off by heavy snowfall and blizzards.",
-        "Officials said on Friday that 47 people had died in Gund Gul Sheikh village, where eight people remained missing.",
-        "Another 13 people were killed in nearby Abdulahan village.",
-        "Four bodies were recovered from Angaikot, six from Badogam, two from Mazgund and one from Kutrintal, taking the reported death toll across the affected villages to 73."
-      ],
-      "public_label": "📰 NEWS",
-      "briefing": {
-        "opening": [
-          "- Army, IAF and disaster response teams intensify rescue and relief operations across avalanche-hit Gurez.",
-          "- Reported death toll reaches 73, with 10 people still missing across affected villages."
-        ],
-        "body": [
-          "- IAF evacuates 1,160 people and delivers 11,100 kg of relief material; Army plans to relocate 2,164 more.",
-          "The Indian Army has intensified rescue, evacuation and relief operations in avalanche-hit Gurez Valley in Jammu and Kashmir, deploying personnel, heavy-lift helicopters and specialised equipment as multiple agencies work to reach stranded civilians amid severe weather conditions.",
-          "The Indian Air Force (IAF) said its humanitarian assistance and disaster relief (HADR) operations continued on Saturday, 2 January, with helicopter sorties launched from Srinagar and Kargil to evacuate people and deliver essential supplies to affected areas.",
-          "Chinook and advanced light helicopters were deployed from Srinagar via Sonarwein to the Badaub and Gund Gul Sheikh helipads in Gurez, a senior IAF official said.",
-          "From Kargil airfield, Mi-171V and Cheetah helicopters were pressed into service for drop and pick-up operations at Minimarg and Matayein.",
-          "Fixed-wing aircraft, including the An-32 and C-130, were also being used to accelerate the movement of affected people from Kargil to Srinagar, the official said.",
-          "The scale of the devastation in the region has become clearer as rescue teams reach villages cut off by heavy snowfall and blizzards."
-        ],
-        "bullets": [
-          {
-            "icon": "📍",
-            "label": "Location",
-            "text": "Jammu"
-          },
-          {
-            "icon": "👥",
-            "label": "Impact",
-            "text": "10 people"
-          },
-          {
-            "icon": "➡️",
-            "label": "Next",
-            "text": "Officials said on Friday that 47 people had died in Gund Gul Sheikh village, where eight people remained missing."
-          }
-        ],
-        "sentences": [
-          {
-            "text": "Officials said on Friday that 47 people had died in Gund Gul Sheikh village, where eight people remained missing.",
-            "source": "National Herald",
-            "item_id": "20ea68b281e575a45462ae3d:article",
-            "composed": false
-          },
-          {
-            "text": "- Reported death toll reaches 73, with 10 people still missing across affected villages.",
-            "source": "National Herald",
-            "item_id": "20ea68b281e575a45462ae3d:article",
-            "composed": false
-          },
-          {
-            "text": "The Indian Air Force (IAF) said its humanitarian assistance and disaster relief (HADR) operations continued on Saturday, 2 January, with helicopter sorties launched from Srinagar and Kargil to evacuate people and deliver essential supplies to affected areas.",
-            "source": "National Herald",
-            "item_id": "20ea68b281e575a45462ae3d:article",
-            "composed": false
-          }
-        ],
-        "source": "National Herald",
-        "corroborating": [],
-        "url": "https://www.nationalheraldindia.com/national/gurez-avalanche-army-iaf-rescue-operations-1160-evacuated"
-      },
-      "group_size": 1,
-      "label": "📰 NEWS",
-      "enrichment": "article"
-    },
-    {
       "event_id": "9f1d1a52e2017fcf45d715ee",
       "story_id": "9f1d1a52e2017fcf45d715ee",
       "headline": "Supreme Court's Rebukes To High Courts, Trial Courts & Tribunals In 2026",
@@ -1292,7 +1159,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (2.4h ago) +8",
+        "recency: breaking (2.6h ago) +8",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
         "dominant event 44, stack 30.4, score 44 -> HIGH"
@@ -1395,10 +1262,10 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'supreme court' in title weight 44",
         "scale: national scope",
-        "recency: breaking (2.9h ago) +8",
+        "recency: fresh (3.1h ago) +4",
         "category: courts-law (importance 1.1) +2.4",
         "geo: national",
-        "dominant event 44, stack 30.4, score 44 -> HIGH"
+        "dominant event 44, stack 26.4, score 44 -> HIGH"
       ],
       "geo_scope": "national",
       "state": null,
@@ -1463,15 +1330,15 @@
       "enrichment": "article"
     },
     {
-      "event_id": "5a3a62206036428f0684f842",
-      "story_id": "5a3a62206036428f0684f842",
-      "headline": "Army works to restore mobile tower in avalanche-hit GG Sheikh",
-      "title": "Army works to restore mobile tower in avalanche-hit GG Sheikh",
-      "summary": "Srinagar, Jan 02 : The Indian Army’s Signal team is working to restore the mobile tower in avalanche-hit GG Sheikh village of Tulail Valley in north Kashmir’s Bandipora district to re-establish telecommunication services in the affected area. The restoration work, per the details collected by the news agency—Kashmir News Observer (KNO), is aimed at improving connectivity and facilitating communication among residents, rescue teams and the administration as search and relief operations continue in the remote village. GG Sheikh remained cut off from communication for several days after a massive avalanche struck the village on December 27, delaying information about the extent of the destruction and the condition of residents. The communication disruption also hampered timely assessment of the situation and coordination of rescue efforts in the affected area. The Army has intensified rescue and relief operations in coordination with the Indian Air Force, NDRF and civil administration, with search efforts continuing for missing persons in the avalanche-hit village. Restoration of the mobile tower is expected to improve communication and coordination during the ongoing rescue and relief operations—(KNO)",
-      "url": "https://risingkashmir.com/jammu-and-kashmir/armyworksrestoremobiletower-12978900",
-      "source": "Rising Kashmir",
+      "event_id": "576b37dcc5de947bc1f898d8",
+      "story_id": "576b37dcc5de947bc1f898d8",
+      "headline": "Army working to restore mobile tower in avalanche-hit GG Sheikh",
+      "title": "Army working to restore mobile tower in avalanche-hit GG Sheikh",
+      "summary": "Srinagar, Jan 02: The Indian Army’s Signal team is working to restore the mobile tower in avalanche-hit GG Sheikh village of Tulail Valley in north Kashmir’s Bandipora district to re-establish telecommunication services in the affected area. The restoration work is aimed at improving connectivity and facilitating communication among residents, rescue teams and the administration as search and relief operations continue in the remote village. GG Sheikh remained cut off from communication for several days after a massive avalanche struck the village on December 27, delaying information about the extent of the destruction and the condition of residents. The communication disruption also hampered timely assessment of the situation and coordination of rescue efforts in the affected area. The Army has intensified rescue and relief operations in coordination with the Indian Air Force, NDRF and civil administration, with search efforts continuing for missing persons in the avalanche-hit village. Restoration of the mobile tower is expected to improve communication and coordination during the ongoing rescue and relief operations—(KNO)",
+      "url": "https://www.greaterkashmir.com/kashmir/army-working-to-restore-mobile-tower-in-avalanche-hit-gg-sheikh-12978790",
+      "source": "Greater Kashmir",
       "primary_source": false,
-      "tier": 3,
+      "tier": 2,
       "category": "defence-security",
       "secondary_categories": [
         "weather-disasters"
@@ -1481,11 +1348,18 @@
       "priority_score": 44.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
-      "event_time": "2027-01-02T07:03:14+00:00",
-      "published_at": "2027-01-02T07:03:14+00:00",
-      "effective_at": "2027-01-02T07:03:14+00:00",
+      "event_time": "2027-01-02T06:52:43+00:00",
+      "published_at": "2027-01-02T06:52:43+00:00",
+      "effective_at": "2027-01-02T06:52:43+00:00",
       "independent_source_groups": 1,
       "source_groups": {
+        "greater-kashmir": {
+          "kind": "independent",
+          "source_ids": [
+            "greater-kashmir"
+          ],
+          "count": 1
+        },
         "rising-kashmir": {
           "kind": "independent",
           "source_ids": [
@@ -1506,15 +1380,16 @@
         "major: significance event 'avalanche'",
         "category: defence-security (importance 1.3, urgent=True)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
-        "source: tier 3 (rising-kashmir) +1",
+        "source: tier 2 (greater-kashmir) +2",
+        "source: event has 2 copies, primary source counted once",
         "corroboration: single independent source -> medium confidence",
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: fresh (3.1h ago) +4",
+        "recency: fresh (3.5h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national significance (local/state event)",
-        "dominant event 44, stack 41.8, score 44 -> HIGH"
+        "dominant event 44, stack 42.8, score 44 -> HIGH"
       ],
       "geo_scope": "state",
       "state": "jammu and kashmir",
@@ -1523,7 +1398,7 @@
       "briefing": {
         "opening": [
           "Srinagar, Jan 02: The Indian Army’s Signal team is working to restore the mobile tower in avalanche-hit GG Sheikh village of Tulail Valley in north Kashmir’s Bandipora district to re-establish telecommunication services in the affected area.",
-          "The restoration work, per the details collected by the news agency—Kashmir News Observer (KNO), is aimed at improving connectivity and facilitating communication among residents, rescue teams and the administration as search and relief operations continue in the remote village."
+          "The restoration work is aimed at improving connectivity and facilitating communication among residents, rescue teams and the administration as search and relief operations continue in the remote village."
         ],
         "body": [
           "GG Sheikh remained cut off from communication for several days after a massive avalanche struck the village on December 27, delaying information about the extent of the destruction and the condition of residents.",
@@ -1540,20 +1415,20 @@
         "sentences": [
           {
             "text": "GG Sheikh remained cut off from communication for several days after a massive avalanche struck the village on December 27, delaying information about the extent of the destruction and the condition of residents.",
-            "source": "Rising Kashmir",
-            "item_id": "5a3a62206036428f0684f842",
+            "source": "Greater Kashmir",
+            "item_id": "576b37dcc5de947bc1f898d8",
             "composed": false
           },
           {
             "text": "Srinagar, Jan 02: The Indian Army’s Signal team is working to restore the mobile tower in avalanche-hit GG Sheikh village of Tulail Valley in north Kashmir’s Bandipora district to re-establish telecommunication services in the affected area.",
-            "source": "Rising Kashmir",
-            "item_id": "5a3a62206036428f0684f842",
+            "source": "Greater Kashmir",
+            "item_id": "576b37dcc5de947bc1f898d8",
             "composed": false
           }
         ],
-        "source": "Rising Kashmir",
+        "source": "Greater Kashmir",
         "corroborating": [],
-        "url": "https://risingkashmir.com/jammu-and-kashmir/armyworksrestoremobiletower-12978900"
+        "url": "https://www.greaterkashmir.com/kashmir/army-working-to-restore-mobile-tower-in-avalanche-hit-gg-sheikh-12978790"
       },
       "group_size": 1,
       "label": "📰 NEWS",
