@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T07:42:05.218595+00:00",
-  "count": 12,
+  "generated_at": "2027-01-02T07:52:05.774523+00:00",
+  "count": 14,
   "stories": [
     {
       "event_id": "75f1cf10a043b2d80516ca5a",
@@ -41,7 +41,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in title weight 82",
         "scale: national scope",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "geo: national",
         "dominant event 82, stack 24, score 82 -> IMMEDIATE",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -156,7 +156,7 @@
         "event term: 'earthquake' in title weight 82",
         "event term: 'earthquake' in summary weight 49.2",
         "scale: state scope (assam)",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -262,7 +262,7 @@
         "event term: 'drone attack' in summary weight 26.4",
         "event term: 'blackout' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (4.5h ago) +4",
+        "recency: fresh (4.7h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -449,7 +449,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'flood' in title weight 64",
         "scale: state scope (assam)",
-        "recency: breaking (1.8h ago) +8",
+        "recency: breaking (1.9h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 64, stack 23, score 64 -> URGENT"
@@ -576,7 +576,7 @@
         "event term: 'inflation' in summary weight 21.6",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (2.8h ago) +8",
+        "recency: breaking (3.0h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -728,7 +728,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: fresh (5.1h ago) +4",
+        "recency: fresh (5.2h ago) +4",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -869,7 +869,7 @@
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: fresh (10.2h ago) +4",
+        "recency: fresh (10.3h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -954,6 +954,124 @@
       "enrichment": "rss"
     },
     {
+      "event_id": "a53348304a3dfbbfba5e22aa",
+      "story_id": "a53348304a3dfbbfba5e22aa",
+      "headline": "Indian Army intensifies avalanche rescue operations in Jammu and Kashmir’s Gurez",
+      "title": "Indian Army intensifies avalanche rescue operations in Jammu and Kashmir’s Gurez",
+      "summary": "The Indian Army has intensified rescue operations in avalanche-hit Gurez, Jammu and Kashmir. Teams have evacuated 120 civilians, recovered 11 bodies and rescued one person alive. Efforts are continuing to trace 10 missing people despite difficult weather.",
+      "url": "https://telanganatoday.com/indian-army-intensifies-avalanche-rescue-operations-in-jammu-and-kashmir-s-gurez",
+      "source": "Telangana Today",
+      "primary_source": false,
+      "tier": 2,
+      "category": "weather-disasters",
+      "secondary_categories": [
+        "defence-security"
+      ],
+      "confidence": "high",
+      "score": 100.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2027-01-01T16:13:07+00:00",
+      "published_at": "2027-01-02T02:15:21+00:00",
+      "effective_at": "2027-01-02T02:15:21+00:00",
+      "independent_source_groups": 4,
+      "source_groups": {
+        "rising-kashmir": {
+          "kind": "independent",
+          "source_ids": [
+            "rising-kashmir"
+          ],
+          "count": 2
+        },
+        "ians": {
+          "kind": "wire",
+          "source_ids": [
+            "telangana-today"
+          ],
+          "count": 1
+        },
+        "pti": {
+          "kind": "wire",
+          "source_ids": [
+            "greater-kashmir"
+          ],
+          "count": 1
+        },
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "the-hindu"
+          ],
+          "count": 2
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: corroborated by 4 independent sources",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'avalanche'",
+        "major: significance event 'avalanche'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (telangana-today) +2",
+        "source: event has 6 copies, primary source counted once",
+        "corroboration: 4 independent source groups -> high confidence",
+        "event term: 'avalanche' in title weight 44",
+        "event term: 'avalanche' in summary weight 26.4",
+        "scale: state scope (jammu and kashmir)",
+        "recency: fresh (15.6h ago) +4",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national significance (local/state event)",
+        "dominant event 44, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "state",
+      "state": "jammu and kashmir",
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "The Indian Army has intensified rescue operations in avalanche-hit Gurez, Jammu and Kashmir.",
+          "Teams have evacuated 120 civilians, recovered 11 bodies and rescued one person alive."
+        ],
+        "body": [
+          "Jammu & Kashmir Avalanche Updates."
+        ],
+        "bullets": [
+          {
+            "icon": "➡️",
+            "label": "Next",
+            "text": "Efforts are continuing to trace 10 missing people despite difficult weather."
+          }
+        ],
+        "sentences": [
+          {
+            "text": "Efforts are continuing to trace 10 missing people despite difficult weather.",
+            "source": "Telangana Today",
+            "item_id": "a53348304a3dfbbfba5e22aa",
+            "composed": false
+          },
+          {
+            "text": "Teams have evacuated 120 civilians, recovered 11 bodies and rescued one person alive.",
+            "source": "Telangana Today",
+            "item_id": "a53348304a3dfbbfba5e22aa",
+            "composed": false
+          }
+        ],
+        "source": "Telangana Today",
+        "corroborating": [
+          "NDTV"
+        ],
+        "url": "https://telanganatoday.com/indian-army-intensifies-avalanche-rescue-operations-in-jammu-and-kashmir-s-gurez"
+      },
+      "group_size": 2,
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
       "event_id": "576b37dcc5de947bc1f898d8",
       "story_id": "576b37dcc5de947bc1f898d8",
       "headline": "Army working to restore mobile tower in avalanche-hit GG Sheikh",
@@ -1010,7 +1128,7 @@
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (0.8h ago) +8",
+        "recency: breaking (1.0h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1108,7 +1226,7 @@
         "event term: 'monetary policy' in summary weight 24",
         "event term: 'sanctions' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (2.9h ago) +8",
+        "recency: fresh (3.1h ago) +4",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -1253,7 +1371,7 @@
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: national scope",
-        "recency: fresh (3.2h ago) +4",
+        "recency: fresh (3.4h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1338,6 +1456,115 @@
       "enrichment": "article"
     },
     {
+      "event_id": "cb2658517a89dd64a598356e",
+      "story_id": "cb2658517a89dd64a598356e",
+      "headline": "Supreme Court To See 3 New CJIs In 2027, Including India's First Woman CJI; 8 Judges To Retire",
+      "title": "Supreme Court To See 3 New CJIs In 2027, Including India's First Woman CJI; 8 Judges To Retire",
+      "summary": "",
+      "url": "https://www.livelaw.in/top-stories/supreme-court-to-see-3-new-cjis-in-2027-including-indias-first-woman-cji-8-judges-to-retire-564583",
+      "source": "LiveLaw",
+      "primary_source": false,
+      "tier": 3,
+      "category": "courts-law",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 44.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2027-01-02T07:15:09+00:00",
+      "published_at": "2027-01-02T07:15:09+00:00",
+      "effective_at": "2027-01-02T07:15:09+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "live-law": {
+          "kind": "independent",
+          "source_ids": [
+            "live-law"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.1 >= 1.1",
+        "category: courts-law (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (live-law) +1",
+        "source: specialist (live-law) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'supreme court' in title weight 44",
+        "scale: national scope",
+        "recency: breaking (0.6h ago) +8",
+        "category: courts-law (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 44, stack 30.4, score 44 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "article_sentences": [
+        "The Supreme Court will witness frequent leadership changes in 2027, with three new Chief Justices set to take charge following the retirement of incumbent CJI Surya Kant on February 9, 2027.",
+        "Justice Vikram Nath is in line to succeed CJI Surya Kant.",
+        "He will serve as the Chief Justice until his retirement on September 23, 2027.",
+        "Following Justice Nath's retirement, Justice BV Nagarathna will make history by becoming India's first woman Chief Justice.",
+        "However, her tenure will be brief, lasting just 36 days, as she is due to retire on October 29, 2027.",
+        "Justice PS Narasimha will succeed Justice Nagarathna as the Chief Justice on October 30, 2027, and will continue in office until May 2, 2028.",
+        "The Supreme Court, which is currently functioning at its full strength of 38 following the appointments of Justice Ashwini Kumar Mishra and Justice KM Nataraj during the winter break, will see nine retirements in 2027.",
+        "CJI Surya Kant will retire on February 9, 2027."
+      ],
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "The Supreme Court will witness frequent leadership changes in 2027, with three new Chief Justices set to take charge following the retirement of incumbent CJI Surya Kant on February 9, 2027.",
+          "Justice Vikram Nath is in line to succeed CJI Surya Kant."
+        ],
+        "body": [
+          "He will serve as the Chief Justice until his retirement on September 23, 2027.",
+          "Following Justice Nath's retirement, Justice BV Nagarathna will make history by becoming India's first woman Chief Justice.",
+          "However, her tenure will be brief, lasting just 36 days, as she is due to retire on October 29, 2027.",
+          "Justice PS Narasimha will succeed Justice Nagarathna as the Chief Justice on October 30, 2027, and will continue in office until May 2, 2028.",
+          "The Supreme Court, which is currently functioning at its full strength of 38 following the appointments of Justice Ashwini Kumar Mishra and Justice KM Nataraj during the winter break, will see nine retirements in 2027.",
+          "CJI Surya Kant will retire on February 9, 2027."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "The Supreme Court will witness frequent leadership changes in 2027, with three new Chief Justices set to take charge following the retirement of incumbent CJI Surya Kant on February 9, 2027.",
+            "source": "LiveLaw",
+            "item_id": "cb2658517a89dd64a598356e:article",
+            "composed": false
+          },
+          {
+            "text": "He will serve as the Chief Justice until his retirement on September 23, 2027.",
+            "source": "LiveLaw",
+            "item_id": "cb2658517a89dd64a598356e:article",
+            "composed": false
+          },
+          {
+            "text": "Justice PS Narasimha will succeed Justice Nagarathna as the Chief Justice on October 30, 2027, and will continue in office until May 2, 2028.",
+            "source": "LiveLaw",
+            "item_id": "cb2658517a89dd64a598356e:article",
+            "composed": false
+          },
+          {
+            "text": "However, her tenure will be brief, lasting just 36 days, as she is due to retire on October 29, 2027.",
+            "source": "LiveLaw",
+            "item_id": "cb2658517a89dd64a598356e:article",
+            "composed": false
+          }
+        ],
+        "source": "LiveLaw",
+        "corroborating": [],
+        "url": "https://www.livelaw.in/top-stories/supreme-court-to-see-3-new-cjis-in-2027-including-indias-first-woman-cji-8-judges-to-retire-564583"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "article"
+    },
+    {
       "event_id": "8dedd93758ff3c45b7603edf",
       "story_id": "8dedd93758ff3c45b7603edf",
       "headline": "Private hospitals in J&K offer medical assistance to Gurez avalanche victims",
@@ -1395,7 +1622,7 @@
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: fresh (10.0h ago) +4",
+        "recency: fresh (10.2h ago) +4",
         "category: health (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 40.4, score 44 -> HIGH"
@@ -1512,7 +1739,7 @@
         "event term: 'avalanche' in summary weight 26.4",
         "scale: national scope",
         "scale: multi-state (3 states)",
-        "recency: fresh (11.2h ago) +4",
+        "recency: fresh (11.3h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 26.4, stack 38, score 38 -> HIGH"
