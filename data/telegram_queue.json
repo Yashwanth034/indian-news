@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T07:02:08.578683+00:00",
-  "count": 12,
+  "generated_at": "2027-01-02T07:12:38.534174+00:00",
+  "count": 13,
   "stories": [
     {
       "event_id": "75f1cf10a043b2d80516ca5a",
@@ -41,7 +41,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'war' in title weight 82",
         "scale: national scope",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.3h ago) +8",
         "geo: national",
         "dominant event 82, stack 24, score 82 -> IMMEDIATE",
         "candidate gate: no category but HIGH+ priority -> allowed"
@@ -63,7 +63,7 @@
         "The renewed hostilities have heightened concerns over the security of vital shipping routes, particularly the Strait of Hormuz, a key passage for global oil and gas supplies.",
         "Any prolonged disruption could have wider implications for energy markets, international trade and countries dependent on energy imports, including India."
       ],
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "PM Modi urges restraint and diplomacy as renewed US-Iran hostilities threaten regional stability and global energy security.",
@@ -105,7 +105,7 @@
         "url": "https://english.mathrubhumi.com/news/india/pm-modi-on-iran-us-war-dialogue-and-diplomacy-the-only-way-eim0aa30"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
       "enrichment": "article"
     },
     {
@@ -156,7 +156,7 @@
         "event term: 'earthquake' in title weight 82",
         "event term: 'earthquake' in summary weight 49.2",
         "scale: state scope (assam)",
-        "recency: breaking (0.9h ago) +8",
+        "recency: breaking (1.1h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -262,7 +262,7 @@
         "event term: 'drone attack' in summary weight 26.4",
         "event term: 'blackout' in summary weight 24",
         "scale: national scope",
-        "recency: fresh (3.8h ago) +4",
+        "recency: fresh (4.0h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 82, stack 45, score 82 -> IMMEDIATE"
@@ -449,7 +449,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'flood' in title weight 64",
         "scale: state scope (assam)",
-        "recency: breaking (1.1h ago) +8",
+        "recency: breaking (1.3h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 64, stack 23, score 64 -> URGENT"
@@ -571,7 +571,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "scale: national scope",
         "scale: multi-state (4 states)",
-        "recency: fresh (4.4h ago) +4",
+        "recency: fresh (4.6h ago) +4",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -685,6 +685,13 @@
             "greater-kashmir"
           ],
           "count": 1
+        },
+        "rising-kashmir": {
+          "kind": "independent",
+          "source_ids": [
+            "rising-kashmir"
+          ],
+          "count": 1
         }
       },
       "is_wire_echo": false,
@@ -700,11 +707,12 @@
         "category: defence-security (importance 1.3, urgent=True)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
         "source: tier 2 (greater-kashmir) +2",
+        "source: event has 2 copies, primary source counted once",
         "corroboration: single independent source -> medium confidence",
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (0.2h ago) +8",
+        "recency: breaking (0.3h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -712,7 +720,7 @@
       "geo_scope": "state",
       "state": "jammu and kashmir",
       "national_significance": true,
-      "public_label": "⚡ JUST IN",
+      "public_label": "📰 NEWS",
       "briefing": {
         "opening": [
           "Srinagar, Jan 02: The Indian Army’s Signal team is working to restore the mobile tower in avalanche-hit GG Sheikh village of Tulail Valley in north Kashmir’s Bandipora district to re-establish telecommunication services in the affected area.",
@@ -749,7 +757,137 @@
         "url": "https://www.greaterkashmir.com/kashmir/army-working-to-restore-mobile-tower-in-avalanche-hit-gg-sheikh-12978790"
       },
       "group_size": 1,
-      "label": "⚡ JUST IN",
+      "label": "📰 NEWS",
+      "enrichment": "rss"
+    },
+    {
+      "event_id": "fd71d242f37df34a642dfe4f",
+      "story_id": "fd71d242f37df34a642dfe4f",
+      "headline": "Vaishnaw weighs in on Starlink's India case",
+      "title": "Vaishnaw weighs in on Starlink's India case",
+      "summary": "New Delhi: Union Minister for Electronics and Information Technology Ashwini Vaishnaw has underscored the necessity of factoring in national security concerns regarding Elon Musk's satellite internet venture, Starlink, amid ongoing discussions over the company securing regulatory clearances for commercial operations in India.Speaking in an interview with on Saturday, Vaishnaw clarified that while the telecommunications portfolio does not fall under his direct purview, security imperatives remain paramount.\"I'm not in charge of the telecom department, so I wouldn't know the full details. But the national security points have to be taken into consideration,\" Vaishnaw said.Also read | M2M SIMs account for 64% of India's mobile connection additions in first 10 months of 2026His remarks came in response to questions about whether Indian user data could be safely entrusted to Musk, particularly in light of his active geopolitical role in the Russia-Ukraine conflict, as well as queries regarding security approvals granted to domestic telecom players.Addressing concerns around data privacy, Vaishnaw pointed to the Digital Personal Data Protection (DPDP) Act, enacted in 2023, noting that the regulatory framework is being rolled out methodically. He drew a clear distinction between data protection rules and the government's newly released consultation paper on an online safety framework, which targets real-world social harms.\"India already had the Digital Personal Data Protection (DPDP) Act, which was enacted in 2023. The framework was being rolled out methodically and distinguished data protection from the social harms that the government's proposed online safety framework seeks to address.\"\"Here the question is of a social nature, where things which are affecting the society, things which are affecting the social fabric, child sexual abuse material, safety of women, digital arrests, which are growing exponentially, those are the things which we want to address in this consultation paper,\" the Minister explained. He reassured users that the core nature of the internet would remain unchanged under the proposed safety rules.On India's heavy reliance on foreign technology firms, especially for cloud infrastructure, Vaishnaw made a strong pitch for domestic self-reliance.\"Definitely, we must have our sovereign stacks, whether it is in the world of AI, whether it's in the world of basic IT infra, which includes cloud storage,\" he said, adding that several Indian companies have already made headway in building these solutions.The Minister also expressed optimism that a secure, indigenous alternative to global messaging giants like WhatsApp and Telegram could emerge in 2027. \"A lot of work has actually gone into it by some very smart people in the country, and they would like to make it much more secure and much more advanced compared to many of these platforms,\" he noted.Highlighting the scale of India's IT sector, which employs roughly 60 lakh people, Vaishnaw urged industry leaders to pivot from operating purely as service providers toward becoming global product innovators. He encouraged firms to reinvest a portion of their profits into R&D and product development, pledging full government backing through supportive regulatory frameworks, risk mitigation, partial coverage of development costs, and guaranteed base volumes of business.\"The industry, which he said employs around 60 lakh people, should invest a part of its profits in making India a product nation. The government was willing to support the industry through a suitable regulatory framework, assistance in mitigating risks, meeting a part of development costs and providing a base volume of business,\" he said.While Starlink has publicly asserted that it has met India's security conditions, the company has not yet received final approval for a commercial launch in India.The Department of Telecommunications (DoT) has granted a Unified License with Global Mobile Personal Communication by Satellite (GMPCS) authorisation to Starlink, alongside Reliance Jio (Jio Satcom) and Eutelsat-backed OneWeb.In December 2026, Starlink claimed it had complied with all security mandates, including building local ground infrastructure for lawful interception and had completed initial compliance audits. However, government officials have pushed back, maintaining that Starlink still needs to provide foolproof safeguards ensuring no foreign entity can access Indian user data before final security clearance is signed off.Even after security clearances are finalised, none of the three satellite operators can begin commercial broadband services until the Centre completes the administrative allocation and pricing of satellite spectrum (following recommendations from TRAI) and secures final Cabinet approval.So far, provisional airwaves have only been permitted for compliance demonstrations and limited non-commercial trials.",
+      "url": "https://economictimes.indiatimes.com/industry/telecom/telecom-news/starlink-case-can-indian-user-data-safely-entrusted-to-musk-ashwini-vaishnaw-weighs-in/articleshow/137241262.cms",
+      "source": "The Economic Times",
+      "primary_source": false,
+      "tier": 3,
+      "category": "technology-digital",
+      "secondary_categories": [
+        "defence-security",
+        "government-policy",
+        "business-industry",
+        "science-space",
+        "economy-finance",
+        "transport-infrastructure",
+        "crime-public-safety"
+      ],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2027-01-02T06:40:55+00:00",
+      "published_at": "2027-01-02T06:40:55+00:00",
+      "effective_at": "2027-01-02T06:40:55+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "indiatimes": {
+          "kind": "independent",
+          "source_ids": [
+            "economic-times"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: significance event 'national security'",
+        "major: significance event 'national security'",
+        "category: technology-digital (importance 1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 3 (economic-times) +1",
+        "source: specialist (economic-times) +5",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'national security' in summary weight 42",
+        "event term: 'final' in summary weight 6",
+        "event term: 'cabinet approval' in summary weight 25.2",
+        "scale: state scope (delhi)",
+        "scale: 2 people-affected figures",
+        "recency: breaking (0.5h ago) +8",
+        "category: technology-digital (importance 1) +1.2",
+        "geo: national significance (local/state event)",
+        "dominant event 42, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "state",
+      "state": "delhi",
+      "national_significance": true,
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "New Delhi: Union Minister for Electronics and Information Technology Ashwini Vaishnaw has underscored the necessity of factoring in national security concerns regarding Elon Musk's satellite internet venture, Starlink, amid ongoing discussions over the company securing regulatory clearances for commercial operations in India.",
+          "Speaking in an interview with on Saturday, Vaishnaw clarified that while the telecommunications portfolio does not fall under his direct purview, security imperatives remain paramount.\" I'm not in charge of the telecom department, so I wouldn't know the full details."
+        ],
+        "body": [
+          "But the national security points have to be taken into consideration,\" Vaishnaw said.",
+          "Also read | M2M SIMs account for 64% of India's mobile connection additions in first 10 months of 2026His remarks came in response to questions about whether Indian user data could be safely entrusted to Musk, particularly in light of his active geopolitical role in the Russia-Ukraine conflict, as well as queries regarding security approvals granted to domestic telecom players.",
+          "Addressing concerns around data privacy, Vaishnaw pointed to the Digital Personal Data Protection (DPDP) Act, enacted in 2023, noting that the regulatory framework is being rolled out methodically.",
+          "He drew a clear distinction between data protection rules and the government's newly released consultation paper on an online safety framework, which targets real-world social harms.\" India already had the Digital Personal Data Protection (DPDP) Act, which was enacted in 2023.",
+          "The framework was being rolled out methodically and distinguished data protection from the social harms that the government's proposed online safety framework seeks to address.\"\"Here the question is of a social nature, where things which are affecting the society, things which are affecting the social fabric, child sexual abuse material, safety of women, digital arrests, which are growing exponentially, those are the things which we want to address in this consultation paper,\" the Minister explained.",
+          "He reassured users that the core nature of the internet would remain unchanged under the proposed safety rules.",
+          "On India's heavy reliance on foreign technology firms, especially for cloud infrastructure, Vaishnaw made a strong pitch for domestic self-reliance.\" Definitely, we must have our sovereign stacks, whether it is in the world of AI, whether it's in the world of basic IT infra, which includes cloud storage,\" he said, adding that several Indian companies have already made headway in building these solutions.",
+          "The Minister also expressed optimism that a secure, indigenous alternative to global messaging giants like WhatsApp and Telegram could emerge in 2027.",
+          "\"A lot of work has actually gone into it by some very smart people in the country, and they would like to make it much more secure and much more advanced compared to many of these platforms,\" he noted.",
+          "Highlighting the scale of India's.",
+          "IT sector, which employs roughly 60 lakh people, Vaishnaw urged industry leaders to pivot from operating purely as service providers toward becoming global product innovators.",
+          "He encouraged firms to reinvest a portion of their profits into R&D and product development, pledging full government backing through supportive regulatory frameworks, risk mitigation, partial coverage of development costs, and guaranteed base volumes of business.\" The industry, which he said employs around 60 lakh people, should invest a part of its profits in making India a product nation.",
+          "The government was willing to support the industry through a suitable regulatory framework, assistance in mitigating risks, meeting a part of development costs and providing a base volume of business,\" he said.",
+          "While Starlink has publicly asserted that it has met India's security conditions, the company has not yet received final approval for a commercial launch in India.",
+          "The Department of Telecommunications (DoT) has granted a Unified License with Global Mobile Personal Communication by Satellite (GMPCS) authorisation to Starlink, alongside Reliance Jio (Jio Satcom) and Eutelsat-backed OneWeb.",
+          "In December 2026, Starlink claimed it had complied with all security mandates, including building local ground infrastructure for lawful interception and had completed initial compliance audits.",
+          "However, government officials have pushed back, maintaining that Starlink still needs to provide foolproof safeguards ensuring no foreign entity can access Indian user data before final security clearance is signed off.",
+          "Even after security clearances are finalised, none of the three satellite operators can begin commercial broadband services until the Centre completes the administrative allocation and pricing of satellite spectrum (following recommendations from TRAI) and secures final Cabinet approval.",
+          "So far, provisional airwaves have only been permitted for compliance demonstrations and limited non-commercial trials."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "India"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "In December 2026, Starlink claimed it had complied with all security mandates, including building local ground infrastructure for lawful interception and had completed initial compliance audits.",
+            "source": "The Economic Times",
+            "item_id": "fd71d242f37df34a642dfe4f",
+            "composed": false
+          },
+          {
+            "text": "Also read | M2M SIMs account for 64% of India's mobile connection additions in first 10 months of 2026His remarks came in response to questions about whether Indian user data could be safely entrusted to Musk, particularly in light of his active geopolitical role in the Russia-Ukraine conflict, as well as queries regarding security approvals granted to domestic telecom players.",
+            "source": "The Economic Times",
+            "item_id": "fd71d242f37df34a642dfe4f",
+            "composed": false
+          },
+          {
+            "text": "New Delhi: Union Minister for Electronics and Information Technology Ashwini Vaishnaw has underscored the necessity of factoring in national security concerns regarding Elon Musk's satellite internet venture, Starlink, amid ongoing discussions over the company securing regulatory clearances for commercial operations in India.",
+            "source": "The Economic Times",
+            "item_id": "fd71d242f37df34a642dfe4f",
+            "composed": false
+          },
+          {
+            "text": "Speaking in an interview with on Saturday, Vaishnaw clarified that while the telecommunications portfolio does not fall under his direct purview, security imperatives remain paramount.\"",
+            "source": "The Economic Times",
+            "item_id": "fd71d242f37df34a642dfe4f",
+            "composed": false
+          }
+        ],
+        "source": "The Economic Times",
+        "corroborating": [],
+        "url": "https://economictimes.indiatimes.com/industry/telecom/telecom-news/starlink-case-can-indian-user-data-safely-entrusted-to-musk-ashwini-vaishnaw-weighs-in/articleshow/137241262.cms"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
       "enrichment": "rss"
     },
     {
@@ -800,7 +938,7 @@
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (1.6h ago) +8",
+        "recency: breaking (1.8h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -935,7 +1073,7 @@
         "event term: 'inflation' in summary weight 21.6",
         "event term: 'tariffs' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (2.1h ago) +8",
+        "recency: breaking (2.3h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -1082,7 +1220,7 @@
         "event term: 'monetary policy' in summary weight 24",
         "event term: 'sanctions' in summary weight 24",
         "scale: national scope",
-        "recency: breaking (2.3h ago) +8",
+        "recency: breaking (2.4h ago) +8",
         "category: economy-finance (importance 1.2) +3.6",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -1227,7 +1365,7 @@
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: national scope",
-        "recency: breaking (2.5h ago) +8",
+        "recency: breaking (2.7h ago) +8",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -1369,7 +1507,7 @@
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: fresh (9.4h ago) +4",
+        "recency: fresh (9.5h ago) +4",
         "category: health (importance 1.1) +2.4",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 40.4, score 44 -> HIGH"
@@ -1486,7 +1624,7 @@
         "event term: 'avalanche' in summary weight 26.4",
         "scale: national scope",
         "scale: multi-state (3 states)",
-        "recency: fresh (10.5h ago) +4",
+        "recency: fresh (10.7h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 26.4, stack 38, score 38 -> HIGH"
