@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T16:22:02.321637+00:00",
-  "count": 7,
+  "generated_at": "2027-01-02T16:32:10.784233+00:00",
+  "count": 9,
   "stories": [
     {
       "event_id": "487c97dfb69d94ea3f6ed33a",
@@ -16,20 +16,27 @@
       "secondary_categories": [
         "national-politics"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "score": 100.0,
-      "priority_score": 42.8,
+      "priority_score": 45.0,
       "priority_level": "HIGH",
       "max_delay_minutes": null,
       "event_time": "2027-01-02T12:11:11+00:00",
       "published_at": "2027-01-02T12:11:11+00:00",
       "effective_at": "2027-01-02T12:11:11+00:00",
-      "independent_source_groups": 1,
+      "independent_source_groups": 2,
       "source_groups": {
         "pti": {
           "kind": "wire",
           "source_ids": [
             "greater-kashmir"
+          ],
+          "count": 1
+        },
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "businessline"
           ],
           "count": 1
         }
@@ -38,6 +45,7 @@
       "status": "queued",
       "reasons": [
         "major: geo national significance",
+        "major: corroborated by 2 independent sources",
         "major: category importance 1.3 >= 1.2",
         "major: urgent category",
         "major: significance event 'National Security'",
@@ -48,16 +56,17 @@
         "category: defence-security (importance 1.3, urgent=True)",
         "score 100.0 -> pass (pass >= 60, filler >= 35)",
         "source: tier 2 (greater-kashmir) +2",
-        "corroboration: single independent source -> medium confidence",
+        "source: event has 2 copies, primary source counted once",
+        "corroboration: 2 independent source groups -> high confidence",
         "event term: 'appointed' in title weight 36",
         "event term: 'national security' in summary weight 42",
         "event term: 'appointed as' in summary weight 24",
         "event term: 'appointed' in summary weight 21.6",
         "scale: state scope (delhi)",
-        "recency: fresh (4.2h ago) +4",
+        "recency: fresh (4.3h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national significance (local/state event)",
-        "dominant event 42, stack 42.8, score 42.8 -> HIGH"
+        "dominant event 42, stack 45, score 45 -> HIGH"
       ],
       "geo_scope": "state",
       "state": "delhi",
@@ -76,9 +85,7 @@
           "He has the rare distinction of serving as private secretary to three prime ministers --Inder Kumar Gujral, Manmohan Singh and Narendra Modi.",
           "Misri was also serving as the deputy national security advisor before being appointed as the foreign secretary.",
           "Before he was appointed as the deputy NSA, Misri served as India's ambassador to China from 2019 to 2021.",
-          "In his illustrious career, Misri also served as India's ambassador to Spain (2014-2016) and Myanmar (2016-2018), in addition to having stints in many Indian missions including Pakistan, the US, Germany, Belgium and Sri Lanka.",
-          "Guwahati: Former Foreign Secretary Vikram Misri has been appointed Additional National Security Advisor in the National Security Council Secretariat for a two-year term, according to an official order issued by the Department of Personnel and Training (DoPT) on January 1.",
-          "The Appointments Committee of the Cabinet (ACC) approved Misri’s appointment in the rank and scale […] The post Former foreign secretary Vikram Misri appointed additional national security advisor appeared first on NorthEast."
+          "In his illustrious career, Misri also served as India's ambassador to Spain (2014-2016) and Myanmar (2016-2018), in addition to having stints in many Indian missions including Pakistan, the US, Germany, Belgium and Sri Lanka."
         ],
         "bullets": [
           {
@@ -101,25 +108,23 @@
             "composed": false
           },
           {
-            "text": "Guwahati: Former Foreign Secretary Vikram Misri has been appointed Additional National Security Advisor in the National Security Council Secretariat for a two-year term, according to an official order issued by the Department of Personnel and Training (DoPT) on January 1.",
-            "source": "Northeast Now",
-            "item_id": "6b2ad1012e7b93b093d5e472",
+            "text": "Before he was appointed as the deputy NSA, Misri served as India's ambassador to China from 2019 to 2021.",
+            "source": "Greater Kashmir",
+            "item_id": "487c97dfb69d94ea3f6ed33a",
             "composed": false
           },
           {
-            "text": "Before he was appointed as the deputy NSA, Misri served as India's ambassador to China from 2019 to 2021.",
+            "text": "In his illustrious career, Misri also served as India's ambassador to Spain (2014-2016) and Myanmar (2016-2018), in addition to having stints in many Indian missions including Pakistan, the US, Germany, Belgium and Sri Lanka.",
             "source": "Greater Kashmir",
             "item_id": "487c97dfb69d94ea3f6ed33a",
             "composed": false
           }
         ],
         "source": "Greater Kashmir",
-        "corroborating": [
-          "Northeast Now"
-        ],
+        "corroborating": [],
         "url": "https://www.greaterkashmir.com/national/vikram-misri-appointed-additional-nsa-12980157"
       },
-      "group_size": 3,
+      "group_size": 2,
       "label": "📰 NEWS",
       "enrichment": "rss"
     },
@@ -181,7 +186,7 @@
         "event term: 'avalanche' in summary weight 26.4",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (2.9h ago) +8",
+        "recency: fresh (3.0h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national",
         "dominant event 49.2, stack 45, score 49.2 -> HIGH"
@@ -321,7 +326,7 @@
         "event term: 'match' in summary weight 4.8",
         "scale: national scope",
         "scale: multi-state (8 states)",
-        "recency: fresh (5.0h ago) +4",
+        "recency: fresh (5.2h ago) +4",
         "category: sports (importance 0.6) +0",
         "geo: national",
         "dominant event 25.2, stack 45, score 45 -> HIGH"
@@ -447,7 +452,7 @@
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: fresh (17.4h ago) +4",
+        "recency: fresh (17.6h ago) +4",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -514,6 +519,102 @@
       "enrichment": "rss"
     },
     {
+      "event_id": "da5891dc6dde5cf9d88ff684",
+      "story_id": "da5891dc6dde5cf9d88ff684",
+      "headline": "Avalanche warning issued for 13 districts in Jammu and Kashmir for next 24 hours",
+      "title": "Avalanche warning issued for 13 districts in Jammu and Kashmir for next 24 hours",
+      "summary": "A 'high-level' avalanche warning has been issued for four districts, while six districts have a 'moderate-level' warning, and three have a 'low-level' warning",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-warning-issued-for-13-districts-in-jammu-and-kashmir-for-next-24-hours/article71884413.ece",
+      "source": "The Hindu",
+      "primary_source": false,
+      "tier": 2,
+      "category": "weather-disasters",
+      "secondary_categories": [],
+      "confidence": "medium",
+      "score": 57.0,
+      "priority_score": 45.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2027-01-02T16:20:42+00:00",
+      "published_at": "2027-01-02T16:20:42+00:00",
+      "effective_at": "2027-01-02T16:20:42+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "the-hindu"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.4 >= 1.2",
+        "major: urgent category",
+        "major: significance event 'Avalanche'",
+        "major: significance event 'avalanche'",
+        "category: weather-disasters (importance 1.4, urgent=True)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (the-hindu) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'avalanche' in title weight 44",
+        "event term: 'avalanche' in summary weight 26.4",
+        "scale: state scope (jammu and kashmir)",
+        "recency: breaking (0.2h ago) +8",
+        "category: weather-disasters (importance 1.4) +6",
+        "geo: national significance (local/state event)",
+        "dominant event 44, stack 45, score 45 -> HIGH"
+      ],
+      "geo_scope": "state",
+      "state": "jammu and kashmir",
+      "national_significance": true,
+      "article_sentences": [
+        "“An avalanche warning has been issued for 13 districts of the Union Territory for the next 24 hours, advising people to stay away from vulnerable areas,” officials said on Saturday (January 2, 2027).",
+        "A 'high-level' avalanche warning has been issued for four districts, while six districts have a 'moderate-level' warning, and three have a 'low-level' warning.",
+        "In the Kashmir Valley, the districts under 'high-level' warnings are Baramulla, Kupwara, Bandipora, and Ganderbal.",
+        "Anantnag and Kulgam districts are under 'moderate-level' warnings.",
+        "In the Jammu region, the avalanche warnings are as follows: 'moderate-level' warnings for Poonch, Ramban, Doda, and Kishtwar, and 'low-level' warnings for Rajouri, Reasi, and Udhampur.",
+        "In view of the latest avalanche warning, citizens and travellers have been advised to stay away from avalanche-prone and high-altitude areas, avoid unnecessary travel, and strictly follow official advisories, officials noted."
+      ],
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "“An avalanche warning has been issued for 13 districts of the Union Territory for the next 24 hours, advising people to stay away from vulnerable areas,” officials said on Saturday (January 2, 2027).",
+          "A 'high-level' avalanche warning has been issued for four districts, while six districts have a 'moderate-level' warning, and three have a 'low-level' warning."
+        ],
+        "body": [
+          "In the Kashmir Valley, the districts under 'high-level' warnings are Baramulla, Kupwara, Bandipora, and Ganderbal.",
+          "Anantnag and Kulgam districts are under 'moderate-level' warnings.",
+          "In the Jammu region, the avalanche warnings are as follows: 'moderate-level' warnings for Poonch, Ramban, Doda, and Kishtwar, and 'low-level' warnings for Rajouri, Reasi, and Udhampur.",
+          "In view of the latest avalanche warning, citizens and travellers have been advised to stay away from avalanche-prone and high-altitude areas, avoid unnecessary travel, and strictly follow official advisories, officials noted."
+        ],
+        "bullets": [],
+        "sentences": [
+          {
+            "text": "“An avalanche warning has been issued for 13 districts of the Union Territory for the next 24 hours, advising people to stay away from vulnerable areas,” officials said on Saturday (January 2, 2027).",
+            "source": "The Hindu",
+            "item_id": "da5891dc6dde5cf9d88ff684:article",
+            "composed": false
+          },
+          {
+            "text": "In the Kashmir Valley, the districts under 'high-level' warnings are Baramulla, Kupwara, Bandipora, and Ganderbal.",
+            "source": "The Hindu",
+            "item_id": "da5891dc6dde5cf9d88ff684:article",
+            "composed": false
+          }
+        ],
+        "source": "The Hindu",
+        "corroborating": [],
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-warning-issued-for-13-districts-in-jammu-and-kashmir-for-next-24-hours/article71884413.ece"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "article"
+    },
+    {
       "event_id": "8f89a5bd516b36a323ec2b16",
       "story_id": "8f89a5bd516b36a323ec2b16",
       "headline": "Two AGMUT cadre IAS officers from Kashmir get key postings in Ladakh",
@@ -559,7 +660,7 @@
         "event term: 'appointed' in summary weight 21.6",
         "scale: national scope",
         "scale: multi-state (2 states)",
-        "recency: breaking (0.6h ago) +8",
+        "recency: breaking (0.8h ago) +8",
         "category: health (importance 1.1) +2.4",
         "geo: national",
         "dominant event 24, stack 45, score 45 -> HIGH"
@@ -668,7 +769,7 @@
         "event term: 'avalanche' in title weight 44",
         "event term: 'avalanche' in summary weight 26.4",
         "scale: state scope (jammu and kashmir)",
-        "recency: breaking (2.2h ago) +8",
+        "recency: breaking (2.4h ago) +8",
         "category: weather-disasters (importance 1.4) +6",
         "geo: national significance (local/state event)",
         "dominant event 44, stack 45, score 45 -> HIGH"
@@ -715,6 +816,116 @@
       "group_size": 1,
       "label": "📰 NEWS",
       "enrichment": "rss"
+    },
+    {
+      "event_id": "d8978b11822e06c2d06aecda",
+      "story_id": "d8978b11822e06c2d06aecda",
+      "headline": "Supreme Court bar body seeks evacuation, consular assistance for advocates stranded in UAE",
+      "title": "Supreme Court bar body seeks evacuation, consular assistance for advocates stranded in UAE",
+      "summary": "SCAORA writes to Foreign Secretary Pavan Kapoor, urging the MEA to coordinate with Indian missions in Abu Dhabi and Dubai and facilitate the safe return of advocates and their families amid regional tensions and flight disruptions",
+      "url": "https://www.thehindu.com/news/national/supreme-court-bar-body-seeks-evacuation-consular-assistance-for-advocates-stranded-in-uae/article71884045.ece",
+      "source": "The Hindu",
+      "primary_source": false,
+      "tier": 2,
+      "category": "courts-law",
+      "secondary_categories": [
+        "weather-disasters"
+      ],
+      "confidence": "medium",
+      "score": 100.0,
+      "priority_score": 44.0,
+      "priority_level": "HIGH",
+      "max_delay_minutes": null,
+      "event_time": "2027-01-02T15:51:17+00:00",
+      "published_at": "2027-01-02T15:51:17+00:00",
+      "effective_at": "2027-01-02T15:51:17+00:00",
+      "independent_source_groups": 1,
+      "source_groups": {
+        "thehindu": {
+          "kind": "independent",
+          "source_ids": [
+            "the-hindu"
+          ],
+          "count": 1
+        }
+      },
+      "is_wire_echo": false,
+      "status": "queued",
+      "reasons": [
+        "major: geo national significance",
+        "major: category importance 1.1 >= 1.1",
+        "category: courts-law (importance 1.1, urgent=False)",
+        "score 100.0 -> pass (pass >= 60, filler >= 35)",
+        "source: tier 2 (the-hindu) +2",
+        "corroboration: single independent source -> medium confidence",
+        "event term: 'supreme court' in title weight 44",
+        "scale: national scope",
+        "recency: breaking (0.7h ago) +8",
+        "category: courts-law (importance 1.1) +2.4",
+        "geo: national",
+        "dominant event 44, stack 26.4, score 44 -> HIGH"
+      ],
+      "geo_scope": "national",
+      "state": null,
+      "national_significance": true,
+      "article_sentences": [
+        "The Supreme Court Advocates-on-Record Association (SCAORA) on Saturday (January 2, 2027) wrote to Foreign Secretary Pavan Kapoor seeking immediate consular assistance, safety measures and safe repatriation for advocates practising before the Supreme Court and their family members stranded in the United Arab Emirates (UAE).",
+        "The association raised concerns over the escalating military conflict involving Iran and the United States and the resulting regional security situation and disruption of flight operations.",
+        "In its letter to the Foreign Secretary, SCAORA urged the Ministry of External Affairs (MEA) to take urgent steps to ensure the safety and well-being of the affected advocates and their families.",
+        "It said the disruption of air travel and uncertainty surrounding flight operations had compounded their difficulties and could prevent them from returning to India in time.",
+        "“The developments have caused serious concern regarding the safety and well-being of our members and their families.",
+        "The disruption of air travel and the uncertainty surrounding flight operations have further aggravated their difficulties and may impede their timely return to India,” the letter said.",
+        "The association requested the MEA to coordinate urgently with the Embassy of India in Abu Dhabi, the Consulate General of India in Dubai and the relevant local authorities to establish contact with the affected Indian nationals and ascertain their locations, safety and specific requirements.",
+        "SCAORA, through its secretary Yugandhara Pawar Jha, also sought arrangements for essential assistance, including safe accommodation, food, medical care and other support wherever required.",
+        "It urged the Ministry to facilitate the safe movement and return of the stranded advocates and their families through special flights, evacuation arrangements or alternative travel options, depending on the prevailing situation.",
+        "“Facilitate their safe movement and return to India through such special flights, evacuation arrangements or alternative travel arrangements as may be considered necessary in view of the prevailing situation,” the association said in its letter.",
+        "SCAORA said it understood that the MEA had established a dedicated 24-hour Special Control Room to handle emergencies involving Indian nationals in West Asia and the Gulf region.",
+        "It requested that the details of affected members, which the association would coordinate and provide, be taken up on priority."
+      ],
+      "public_label": "📰 NEWS",
+      "briefing": {
+        "opening": [
+          "The Supreme Court Advocates-on-Record Association (SCAORA) on Saturday (January 2, 2027) wrote to Foreign Secretary Pavan Kapoor seeking immediate consular assistance, safety measures and safe repatriation for advocates practising before the Supreme Court and their family members stranded in the United Arab Emirates (UAE).",
+          "The association raised concerns over the escalating military conflict involving Iran and the United States and the resulting regional security situation and disruption of flight operations."
+        ],
+        "body": [
+          "In its letter to the Foreign Secretary, SCAORA urged the Ministry of External Affairs (MEA) to take urgent steps to ensure the safety and well-being of the affected advocates and their families.",
+          "It said the disruption of air travel and uncertainty surrounding flight operations had compounded their difficulties and could prevent them from returning to India in time.",
+          "“The developments have caused serious concern regarding the safety and well-being of our members and their families.",
+          "The disruption of air travel and the uncertainty surrounding flight operations have further aggravated their difficulties and may impede their timely return to India,” the letter said.",
+          "The association requested the MEA to coordinate urgently with the Embassy of India in Abu Dhabi, the Consulate General of India in Dubai and the relevant local authorities to establish contact with the affected Indian nationals and ascertain their locations, safety and specific requirements.",
+          "SCAORA, through its secretary Yugandhara Pawar Jha, also sought arrangements for essential assistance, including safe accommodation, food, medical care and other support wherever required.",
+          "It urged the Ministry to facilitate the safe movement and return of the stranded advocates and their families through special flights, evacuation arrangements or alternative travel options, depending on the prevailing situation.",
+          "“Facilitate their safe movement and return to India through such special flights, evacuation arrangements or alternative travel arrangements as may be considered necessary in view of the prevailing situation,” the association said in its letter."
+        ],
+        "bullets": [
+          {
+            "icon": "📍",
+            "label": "Location",
+            "text": "Abu Dhabi"
+          }
+        ],
+        "sentences": [
+          {
+            "text": "The Supreme Court Advocates-on-Record Association (SCAORA) on Saturday (January 2, 2027) wrote to Foreign Secretary Pavan Kapoor seeking immediate consular assistance, safety measures and safe repatriation for advocates practising before the Supreme Court and their family members stranded in the United Arab Emirates (UAE).",
+            "source": "The Hindu",
+            "item_id": "d8978b11822e06c2d06aecda:article",
+            "composed": false
+          },
+          {
+            "text": "“Facilitate their safe movement and return to India through such special flights, evacuation arrangements or alternative travel arrangements as may be considered necessary in view of the prevailing situation,” the association said in its letter.",
+            "source": "The Hindu",
+            "item_id": "d8978b11822e06c2d06aecda:article",
+            "composed": false
+          }
+        ],
+        "source": "The Hindu",
+        "corroborating": [],
+        "url": "https://www.thehindu.com/news/national/supreme-court-bar-body-seeks-evacuation-consular-assistance-for-advocates-stranded-in-uae/article71884045.ece"
+      },
+      "group_size": 1,
+      "label": "📰 NEWS",
+      "enrichment": "article"
     },
     {
       "event_id": "fc1d74aaf14e898b26960a7b",
@@ -767,7 +978,7 @@
         "corroboration: single independent source -> medium confidence",
         "event term: 'national security' in summary weight 42",
         "scale: state scope (delhi)",
-        "recency: fresh (5.5h ago) +4",
+        "recency: fresh (5.7h ago) +4",
         "category: defence-security (importance 1.3) +4.8",
         "geo: national significance (local/state event)",
         "dominant event 42, stack 18.8, score 42 -> HIGH"
